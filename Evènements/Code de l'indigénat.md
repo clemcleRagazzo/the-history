@@ -1,4 +1,3 @@
-		# Le régime de l'indigénat
 
 ## 1. Définition
 
