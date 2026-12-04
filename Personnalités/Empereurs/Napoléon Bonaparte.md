@@ -1,0 +1,258 @@
+## **Informations générales**
+
+- **Nom complet :** Napoléon Bonaparte
+- **Nom italien :** Napoleone Buonaparte
+- **Nom impérial :** Napoléon Ier
+- **Surnom :** Le Petit Caporal
+- **Naissance :** 15 août 1769, à Ajaccio, en Corse
+- **Mort :** 5 mai 1821, à Longwood, sur l'île de Sainte-Hélène
+- **Âge au décès :** 51 ans
+- **Nationalité :** Française
+- **Origine :** Corse
+- **Profession :** Militaire, général, homme d'État et empereur
+- **Religion :** Catholicisme
+- **Régimes politiques dirigés :** Consulat (1799-1804), Premier Empire (1804-1814, puis 1815)
+- **Père :** Charles Bonaparte (Carlo Buonaparte, 1746-1785)
+- **Mère :** Maria Letizia Ramolino (1750-1836)
+- **Première épouse : [[Joséphine de Beauharnais]] (mariage en 1796, divorce en 1810)
+- **Seconde épouse :** [[Marie-Louise d'Autriche]] (mariage en 1810)
+- **Enfants :**
+	- Napoléon II ([[Napoléon François Joseph Charles Bonaparte]], 1811-1832), fils de [[Marie-Louise d'Autriche]]
+	- Plusieurs enfants naturels, dont Charles Léon (1806-1881) et Alexandre Walewski (1810-1868).
+
+Napoléon naît dans une période de profonds bouleversements politiques en Europe. La monarchie française traverse une crise financière et sociale qui aboutira à la Révolution française de 1789. Les monarchies européennes, inquiètes de la propagation des idées révolutionnaires, entrent progressivement en guerre contre la France. Ces conflits vont profondément transformer le continent et permettre à Napoléon de gravir les échelons du pouvoir.
+
+## **Biographie**
+
+### **1. Jeunesse et formation militaire (1769-1793)**
+
+Napoléon Bonaparte naît le **15 août 1769** à Ajaccio, en Corse, quelques mois après que l'île est passée sous domination française. Sa famille appartient à la petite noblesse corse.
+
+Dès son enfance, Napoléon Bonaparte manifeste un intérêt particulier pour l'histoire, la géographie et les affaires militaires. À neuf ans, il quitte la Corse pour poursuivre ses études en France continentale. Il intègre le collège militaire de Brienne, puis l'École militaire de Paris, où il se spécialise dans l'artillerie.
+
+En 1785, à seulement seize ans, il devient sous-lieutenant d'artillerie.
+
+Lorsque la [[Révolution française]] éclate en 1789, Napoléon est encore un jeune officier. Il se montre initialement favorable aux idées révolutionnaires, notamment à la remise en cause des privilèges aristocratiques. Il s'intéresse également à l'indépendance de la Corse, mais ses relations avec le dirigeant nationaliste corse Pascal Paoli se détériorent. Cette rupture l'oblige à quitter l'île avec sa famille en 1793.
+
+La Révolution lui offre cependant des perspectives militaires inédites : l'armée française connaît une profonde réorganisation et les promotions deviennent davantage accessibles aux officiers talentueux.
+
+### **2. Les premières victoires et l'ascension militaire (1793-1795)**
+
+En septembre 1793, Napoléon participe au siège de Toulon, ville occupée par les royalistes et soutenue par les Britanniques.
+
+Grâce à ses compétences en artillerie, il propose une stratégie visant à prendre les positions permettant de contrôler le port. Le succès de cette opération contribue directement à la reconquête de la ville.
+
+Cette victoire lui apporte une reconnaissance importante. Il est nommé général de brigade à seulement 24 ans.
+
+Après plusieurs missions militaires, il se retrouve momentanément écarté de l'armée à la suite de changements politiques. En octobre 1795, alors que les royalistes tentent de renverser le gouvernement révolutionnaire à Paris, il est rappelé pour défendre la Convention nationale.
+
+Il organise la défense de la capitale et réprime l'insurrection du 13 Vendémiaire. Cette intervention lui vaut une nouvelle reconnaissance politique et militaire.
+
+Il obtient notamment le commandement de l'armée d'Italie.
+
+### **3. La campagne d'Italie et la gloire militaire (1796-1797)**
+
+En mars 1796, Napoléon épouse [[Joséphine de Beauharnais]]. Quelques jours plus tard, il prend le commandement de l'armée d'Italie.
+
+La situation de cette armée est difficile : les soldats manquent de moyens, de nourriture et d'équipements. Napoléon mise sur la rapidité des déplacements et la concentration de ses forces pour affronter séparément les armées autrichiennes et sardes.
+
+Il remporte successivement plusieurs victoires :
+
+- [[Bataille de Montenotte]] (avril 1796) : il sépare les forces autrichiennes et sardes, empêchant leur coordination.
+- [[Bataille de Lodi]] (mai 1796) : il franchit l'Adda et défait les Autrichiens. Cette victoire contribue à sa réputation auprès de ses soldats.
+- [[Bataille de Castiglione]] (août 1796) : il repousse une offensive autrichienne destinée à libérer Mantoue, assiégée par les Français.
+- [[Bataille d'Arcole]] (novembre 1796) : après plusieurs affrontements difficiles, il parvient à repousser les forces autrichiennes.
+- [[Bataille de Rivoli]] (janvier 1797) : il écrase une nouvelle tentative autrichienne de secourir Mantoue.
+
+La capitulation de Mantoue permet ensuite aux Français de progresser vers l'[[Autriche]]. Napoléon impose finalement la paix avec le [[traité de Campo-Formio]], signé en **octobre 1797**.
+
+Cette campagne transforme profondément sa réputation. Il devient l'un des généraux les plus populaires de France et acquiert une influence politique considérable.
+
+### **4. La campagne d'Égypte et le retour en France (1798-1799)**
+
+En **1798**, le Directoire décide d'envoyer Napoléon en Égypte. L'objectif est notamment de menacer les intérêts commerciaux britanniques en Méditerranée et leur route vers l'Inde.
+
+Napoléon débarque en Égypte après avoir pris Malte à 29 ans. Il remporte la [[Bataille des Pyramides]] en **juillet 1798** contre les Mamelouks, ce qui lui permet de prendre le contrôle du Caire. Ce sera d'ailleurs une preuve de faiblesse de l'empire ottoman durant cette période.
+
+La campagne d'[[Égypte]] met également en évidence les difficultés de l'[[Empire ottoman]]. Bien que l'[[Égypte]] soit officiellement une province ottomane, le pouvoir y est largement exercé par les [[Mamelouks]], une caste militaire qui bénéficie d'une importante autonomie. La défaite de ces derniers face aux Français révèle les faiblesses de l'administration et de la défense ottomanes dans cette région. L[['Empire ottoman]] finit par entrer en guerre contre la France pour tenter de reprendre le contrôle de l'Égypte.
+
+Cependant, la situation se dégrade rapidement. La flotte française est détruite par les Britanniques lors de la [[Bataille du Nil]] en août 1798, privant l'armée française d'une grande partie de ses possibilités de communication et de ravitaillement avec la France.
+
+Napoléon poursuit néanmoins sa campagne. En 1799, il mène une expédition en Syrie et tente notamment de prendre Saint-Jean-d'Acre, mais échoue devant les défenses de la ville.
+
+Il remporte ensuite la [[Bataille d'Aboukir]], en **1799**, contre les Ottomans, qui tentent de reprendre l'[[Égypte]].
+
+Pendant ce temps, la situation politique française devient instable. Le Directoire est fragilisé et les armées françaises rencontrent des difficultés en Europe.
+
+Napoléon décide finalement de rentrer en France en août 1799, laissant le commandement de l'armée d'[[Égypte]] à ses subordonnés.
+
+Son retour intervient au moment où plusieurs responsables politiques cherchent un général capable de soutenir un changement de régime.
+
+### **5. Le coup d'État et le Consulat (1799-1804)**
+
+Le **9 novembre 1799**, correspondant au 18 Brumaire de l'an VIII, Napoléon participe à un coup d'État qui renverse le Directoire.
+
+Il met en place le Consulat, un nouveau régime politique dans lequel il devient Premier consul. Bien que plusieurs consuls existent officiellement, Napoléon concentre rapidement l'essentiel du pouvoir entre ses mains.
+
+Il entreprend de réorganiser profondément la France :
+- Création de la [[Banque de France]] en 1800.
+- Réorganisation de l'administration territoriale autour des préfets.
+- Création des lycées pour former les futures élites.
+- Signature du [[Concordat de 1801]] avec le pape, rétablissant la paix religieuse.
+- Adoption du [[Code civil]] en 1804, qui unifie une grande partie du droit français.
+
+Sur le plan militaire, la guerre reprend contre l'Autriche.
+
+En 1800, Napoléon franchit les Alpes avec son armée et remporte la [[Bataille de Marengo]] en juin. Cette victoire permet de consolider les positions françaises en Italie et contribue à imposer la paix à l'Autriche.
+
+En 1802, il devient consul à vie.
+
+Le **2 décembre 1804**, Napoléon est sacré empereur des Français dans la cathédrale Notre-Dame de Paris, en présence du pape Pie VII. La cérémonie marque la naissance officielle du Premier Empire. Il n'a pas souhaité être couronné à Reims comme les rois le font traditionnellement pour s'éloigner la Monarchie d'Ancien Régime.
+
+Au moment du couronnement, Napoléon prend lui-même la couronne et la place sur sa tête, au lieu de laisser le pape accomplir ce geste. Il couronne ensuite [[Joséphine de Beauharnais]] impératrice. Ce geste, préparé à l'avance, possède une forte portée symbolique : Napoléon affirme qu'il ne tient pas son pouvoir de l'Église, mais de ses propres mérites, de ses conquêtes et de la nation française.
+
+Il prête également un serment constitutionnel dans lequel il promet notamment de préserver les acquis de la Révolution française. Napoléon cherche ainsi à associer la grandeur de la monarchie impériale aux principes issus de la Révolution.
+
+# 6. Indépendance de Haïti
+
+L'expédition française de Saint-Domingue constitue un échec majeur pour Napoléon. Lancée en 1802 sous le commandement du général Leclerc, elle vise à rétablir l'autorité française sur la colonie et à mettre fin à l'autonomie instaurée par Toussaint Louverture.
+
+Malgré l'arrestation de ce dernier, la résistance se poursuit sous la direction de Jean-Jacques Dessalines. La politique de Napoléon, notamment le rétablissement de l'esclavage dans certaines colonies, renforce la méfiance des insurgés.
+
+Après la défaite française à Vertières en novembre 1803, les Français abandonnent leurs dernières positions. Le **1er janvier 1804**, [[Déclaration d'indépendance d'Haïti]].
+
+Cet échec met fin aux ambitions coloniales françaises dans les Caraïbes et contribue à la décision de Napoléon de vendre la [[Louisiane]] aux États-Unis en 1803.
+
+### **7. L'apogée de l'Empire et les grandes victoires (1805-1807)**
+
+L'accession de Napoléon à l'Empire ne met pas fin aux tensions avec les monarchies européennes. La Grande-Bretagne, l'Autriche et la Russie forment une nouvelle coalition contre la France.
+
+En 1805, Napoléon prépare une invasion de l'Angleterre, mais doit abandonner ce projet face à la puissance navale britannique.
+
+La flotte franco-espagnole est écrasée par l'amiral [[Horatio Nelson]] lors de la [[Bataille de Trafalgar]], en octobre 1805. Cette défaite met définitivement fin aux ambitions françaises d'invasion de la Grande-Bretagne.
+
+Sur terre, Napoléon obtient cependant des succès considérables.
+
+Il contraint d'abord une importante armée autrichienne à capituler lors de la [[Bataille d'Ulm]], en octobre 1805. Il se tourne ensuite vers les forces austro-russes et remporte sa victoire la plus célèbre lors de la [[Bataille d'Austerlitz]], le **2 décembre 1805**.
+
+À la suite de sa défaite à Austerlitz, l'[[Autriche]] est contrainte de signer le [[Traité de Presbourg]], le **26 décembre 1805**. Elle doit céder plusieurs territoires à la France et à ses alliés, notamment la Vénétie au royaume d'Italie, ainsi que le Tyrol à la Bavière. Elle doit également reconnaître les nouveaux souverains de Bavière et de Wurtemberg, élevés au rang de rois grâce au soutien de Napoléon.
+
+Ce traité affaiblit considérablement l'influence autrichienne en Allemagne et renforce celle de Napoléon, qui étend son contrôle sur les États allemands.
+
+La victoire de Napoléon à Austerlitz et le [[Traité de Presbourg]] bouleversent profondément l'équilibre politique de l'Europe centrale.
+
+En juillet 1806, Napoléon crée la [[Confédération du Rhin]], regroupant plusieurs États allemands placés sous sa protection. Ces États quittent le [[Saint-Empire romain germanique]], poussant [[François II]] à renoncer officiellement à la couronne impériale le 6 août 1806. Cette disparition met fin à une institution politique qui existait depuis le Moyen Âge.
+
+En 1806, la [[Prusse]] entre à son tour en guerre contre la France. Napoléon remporte les batailles de [[Iéna]] et d'[[Auerstaedt]] en octobre 1806, provoquant l'effondrement de l'armée prussienne.
+
+Il poursuit ensuite les forces russes vers l'est. Après des combats particulièrement difficiles à [[Eylau]] en février 1807, il remporte une victoire décisive à [[Friedland]] en juin.
+
+Le [[traité de Tilsit]], signé en **juillet 1807** avec le tsar [[Alexandre Ier]], met temporairement fin aux hostilités entre la France et la Russie.
+
+À cette époque, Napoléon Bonaparte domine une grande partie de l'Europe continentale. Plusieurs territoires sont directement intégrés à l'Empire ou confiés à des membres de sa famille.
+
+### **8. L'Espagne, l'Autriche et les premières difficultés (1808-1811)**
+
+Malgré ses victoires, l'Empire commence à rencontrer de nouvelles difficultés.
+
+En 1808, Napoléon intervient en [[Espagne]] pour renforcer le contrôle français sur la péninsule Ibérique. Il impose son frère Joseph Bonaparte comme roi d'Espagne.
+
+Cette décision provoque une révolte populaire et déclenche la guerre d'indépendance espagnole, également appelée guerre d'Espagne. Les Français doivent affronter une résistance persistante, soutenue par les Britanniques.
+
+Cette guerre mobilise durablement des soldats et des ressources considérables.
+
+L'[[Autriche]] profite de ces difficultés pour reprendre les armes en 1809. Napoléon Bonaparte intervient personnellement et remporte la [[Bataille de Wagram]] en juillet 1809, après avoir subi une première défaite lors de la [[Bataille d'Essling]].
+
+L'Autriche est contrainte de signer la paix.
+
+En 1809, Napoléon décide de se séparer de [[Joséphine de Beauharnais]]. Malgré leur attachement mutuel, leur mariage ne leur a donné aucun enfant. Or, devenu empereur, Napoléon Bonaparte souhaite assurer la continuité de sa dynastie en ayant un héritier légitime.
+
+La naissance de son fils naturel Charles Léon en 1806, issu de sa relation avec Éléonore Denuelle, lui confirme qu'il est capable d'avoir des enfants. Il estime donc que [[Joséphine de Beauharnais]] ne pourra probablement pas lui donner d'héritier.
+
+La dissolution de leur mariage est prononcée en décembre 1809. [[Joséphine de Beauharnais]] conserve son titre d'impératrice et s'installe au château de Malmaison. Malgré cette séparation, Napoléon continue de lui témoigner de l'affection.
+
+Après sa séparation avec [[Joséphine de Beauharnais]], Napoléon Bonaparte cherche une nouvelle épouse capable de lui donner un héritier et de renforcer ses alliances diplomatiques. Son choix se porte sur [[Marie-Louise d'Autriche]], fille de l'empereur [[François Ier]]. Ce mariage présente également un intérêt politique majeur : l'[[Autriche]] est l'une des principales puissances européennes et l'une des adversaires historiques de Napoléon 1er.
+
+Le mariage est célébré par procuration à Vienne le **11 mars 1810**, Napoléon étant représenté par l'archiduc Charles. Marie-Louise quitte ensuite l'[[Autriche]] pour rejoindre la France. Le 27 mars, Napoléon la rencontre pour la première fois à Compiègne. Le mariage civil est célébré le 1er avril, puis le mariage religieux le lendemain, dans la chapelle du Louvre.
+
+En juillet 1810, un incendie se déclare lors d'un bal organisé à la résidence de l'ambassadeur d'Autriche à Paris, à l'occasion des festivités du mariage impérial. L'incendie provoque de nombreuses victimes et révèle les importantes défaillances des secours parisiens. Napoléon décide alors de réorganiser le système de lutte contre les incendies. Par décret du **18 septembre 1811**, il crée le bataillon de sapeurs-pompiers de Paris, un corps militaire et professionnel qui constitue l'ancêtre de l'actuelle **Brigade de sapeurs-pompiers de Paris**.
+
+Le 20 mars 1811, [[Marie-Louise d'Autriche]] donne naissance à leur fils, [[Napoléon François Joseph Charles]], qui reçoit le titre de roi de Rome. Napoléon dispose désormais d'un héritier légitime pour assurer la continuité de sa dynastie.
+
+À cette période, l'Empire semble toujours puissant, mais les conflits espagnols et les tensions diplomatiques avec la Russie fragilisent progressivement sa position.
+
+### **9. La campagne de Russie et le début de la chute (1812)**
+
+Les relations entre Napoléon 1er et le tsar [[Alexandre Ier]] se détériorent progressivement, notamment en raison des désaccords commerciaux liés au blocus continental, destiné à affaiblir économiquement la Grande-Bretagne.
+
+En juin 1812, Napoléon Bonaparte lance une immense armée, composée de soldats venus de nombreux territoires européens, dans une invasion de la Russie.
+
+Il remporte plusieurs succès, notamment lors de la [[Bataille de Smolensk]], puis de la [[Bataille de la Moskova]] (Borodino), en septembre 1812.
+
+Il entre ensuite dans [[Moscou]], espérant contraindre le tsar [[Alexandre 1er]] à négocier la paix.
+
+Cependant, les Russes refusent de capituler et incendient une grande partie de la ville. Napoléon attend inutilement une proposition de négociation.
+
+À l'approche de l'hiver, il décide finalement de battre en retraite.
+
+La retraite se transforme en catastrophe. Le froid, la faim, les maladies et les attaques russes déciment son armée. Le passage de la Bérézina, en novembre 1812, constitue l'un des épisodes les plus dramatiques de cette campagne.
+
+Napoléon Bonaparte parvient à ramener une fraction seulement de ses forces.
+
+Cette défaite marque un tournant majeur : les puissances européennes comprennent que l'Empire peut désormais être vaincu.
+
+### **10. La sixième coalition et la première abdication (1813-1814)**
+
+Après la catastrophe russe, la [[Prusse]] rejoint les adversaires de Napoléon 1er. La [[Russie]], la [[Grande-Bretagne]], la [[Suède]] et l'[[Autriche]] finissent également par s'unir contre lui.
+
+Napoléon Bonaparte parvient encore à remporter plusieurs victoires en 1813, notamment à [[Lützen]] et à [[Bautzen]].
+
+Cependant, les armées de la coalition disposent désormais de moyens humains et matériels supérieurs.
+
+En octobre 1813, Napoléon Bonaparte subit une défaite majeure lors de la [[Bataille de Leipzig]], également appelée bataille des Nations. Ses forces sont contraintes de reculer vers la France.
+
+En janvier 1814, les armées ennemies envahissent le territoire français.
+
+Napoléon mène alors une campagne défensive particulièrement remarquable, connue sous le nom de campagne de France. Malgré des victoires à [[Champaubert]], [[Montmirail]] et [[Montereau]], il ne parvient pas à empêcher les Alliés de prendre Paris.
+
+Le 6 avril 1814, il abdique sous la pression des puissances européennes.
+
+Il est exilé sur l'[[île d'Elbe]], en Méditerranée, où il conserve un titre de souveraineté et gouverne un petit territoire.
+
+La dynastie des Bourbons est restaurée en France avec Louis XVIII.
+
+### **11. Les Cent-Jours et Waterloo (1815)**
+
+L'exil de Napoléon 1er ne dure pas longtemps.
+
+Le 1er mars 1815, il débarque dans le sud de la France avec quelques centaines de soldats. Les troupes envoyées pour l'arrêter finissent par se rallier à lui.
+
+Il entre à Paris le **20 mars 1815**, tandis que Louis XVIII fuit le pays.
+
+Cette période est connue sous le nom des Cent-Jours.
+
+Les puissances européennes refusent son retour et forment une nouvelle coalition. Napoléon Bonaparte décide alors de prendre l'initiative en attaquant les armées britanniques et prussiennes présentes en Belgique.
+
+Le **16 juin 1815**, il remporte la [[Bataille de Ligny]] contre les Prussiens, mais ne parvient pas à détruire complètement leur armée.
+
+Deux jours plus tard, le 18 juin, il affronte les Britanniques et leurs alliés à la [[Bataille de Waterloo]].
+
+Les troupes françaises sont finalement vaincues, notamment grâce à l'arrivée de l'armée prussienne commandée par [[Gebhard Leberecht von Blücher]].
+
+Cette défaite met définitivement fin aux ambitions impériales de Napoléon 1er.
+
+Il abdique une seconde fois le **22 juin 1815**.
+
+### **12. L'exil et la mort à Sainte-Hélène (1815-1821)**
+
+Après sa seconde abdication, Napoléon Bonaparte espère pouvoir quitter l'Europe et rejoindre les États-Unis. Les Britanniques l'en empêchent et décident de l'exiler sur l'[[île de Sainte-Hélène]], une possession britannique située dans l'Atlantique Sud.
+
+Il y arrive en octobre 1815 et réside à Longwood House, sous surveillance britannique.
+
+Durant ses dernières années, il dicte ses souvenirs et revient sur ses campagnes militaires, son gouvernement et les événements qui ont marqué son règne.
+
+Il meurt le 5 mai 1821, à l'âge de 51 ans.
+
+L'autopsie conclut à un cancer de l'estomac, même si les circonstances exactes de sa mort ont longtemps fait l'objet de débats. Certains parlent d'empoisonnement...
+
+En 1840, ses cendres sont rapatriées en France sous le règne de [[Louis-Philippe Ier]]. Il repose depuis 1861 aux Invalides, à Paris.
