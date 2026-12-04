@@ -1,0 +1,76 @@
+## Le camp de Boulogne et le projet d'invasion de l'Angleterre
+
+Depuis plusieurs années, Napoléon prépare une invasion du Royaume-Uni.
+
+Une immense armée est rassemblée dans le nord de la France, principalement autour de Boulogne-sur-Mer. Des centaines de milliers d'hommes sont entraînés dans l'espoir de traverser la Manche et de débarquer en Angleterre.
+
+Mais la maîtrise des mers appartient aux Britanniques. La flotte française et ses alliés ne parviennent pas à garantir durablement la sécurité d'une traversée.
+
+La situation devient particulièrement critique après la bataille navale de Trafalgar, le **21 octobre 1805**, au cours de laquelle l'amiral britannique [[Horatio Nelson]] détruit une grande partie de la flotte franco-espagnole. [[Horatio Nelson]] meurt pendant la bataille, mais la victoire britannique est totale.
+
+L'invasion de l'Angleterre devient pratiquement impossible à court terme.
+
+[[Napoléon Bonaparte]] abandonne alors son projet immédiat et retourne son armée vers l'Europe centrale.
+
+Le **29 août 1805**, il donne l'ordre de marche. L'armée du camp de Boulogne devient la Grande Armée.
+
+Ce déplacement est remarquable : les troupes françaises, initialement préparées à une opération amphibie, sont réorganisées en plusieurs corps capables de marcher séparément, de se déplacer rapidement et de se réunir au moment décisif.
+
+[[Napoléon Bonaparte]] vient de transformer une armée destinée à envahir l'[[Angleterre]] en une immense machine de guerre continentale.
+
+
+## La campagne d'Allemagne et l'encerclement d'Ulm (septembre-octobre 1805)
+
+Le 10 septembre 1805, les Autrichiens envahissent la Bavière, alliée de la France.
+
+L'armée autrichienne, commandée par le général Karl Mack von Leiberich, espère prendre l'initiative et empêcher les Français d'intervenir efficacement.
+
+Mais Napoléon réagit rapidement.
+
+Au lieu de foncer directement vers les positions autrichiennes, il organise une vaste manœuvre d'enveloppement. Ses corps d'armée franchissent le Rhin puis progressent vers le Danube, en contournant les forces de Mack.
+
+Cette organisation est l'un des grands avantages de la Grande Armée : chaque corps peut se déplacer de manière relativement autonome, tout en étant capable de rejoindre les autres pour former une force considérable.
+
+Les Français remportent plusieurs engagements, notamment à Wertingen, Günzburg et Elchingen.
+
+Mack se retrouve progressivement enfermé dans Ulm, avec une grande partie de son armée.
+
+Le 20 octobre 1805, après avoir perdu l'essentiel de ses possibilités de manœuvre, le général autrichien capitule.
+
+Environ **25 000 à 27 000 soldats autrichiens** sont faits prisonniers lors de la capitulation et des opérations associées.
+
+La victoire est considérable : Napoléon vient de neutraliser une armée entière sans devoir livrer une grande bataille rangée.
+
+L'empereur français peut désormais marcher vers Vienne.
+
+## La prise de Vienne (novembre 1805)
+
+Le **13 novembre 1805**, les troupes françaises entrent dans [[Vienne]], capitale de l'[[Empire d'Autriche]].
+
+La ville est prise sans bataille majeure. Les Français s'emparent notamment de ses ponts sur le Danube, ce qui leur permet de poursuivre leur progression vers l'est.
+
+[[Napoléon Bonaparte]] s'installe dans la capitale ennemie. Il dispose désormais d'une position stratégique considérable, mais la guerre n'est pas terminée.
+
+L'armée russe, commandée par [[Mikhaïl Koutouzov]], poursuit son mouvement vers l'ouest. Elle a évité d'être enfermée dans les mêmes conditions que les Autrichiens à Ulm.
+
+Napoléon souhaite la battre avant qu'elle ne puisse être renforcée par d'autres contingents.
+
+Les Russes et les Autrichiens se regroupent progressivement en Moravie, dans la région de Brünn, aujourd'hui Brno, où se trouve également l'armée française.
+
+Les deux camps se rapprochent d'un affrontement majeur.
+
+### **Une situation dangereuse pour Napoléon**
+
+Malgré ses victoires, Napoléon n'est pas dans une situation aussi confortable qu'on pourrait le croire.
+
+Ses lignes de communication sont étirées. Ses soldats ont parcouru des centaines de kilomètres et les difficultés de ravitaillement commencent à se faire sentir.
+
+Une autre armée autrichienne demeure active en Italie, tandis que les Prussiens hésitent encore à rejoindre ouvertement la coalition.
+
+L'empereur doit donc obtenir une victoire rapide.
+
+Il a besoin de détruire la capacité militaire austro-russe avant que ses adversaires ne puissent réunir davantage de forces.
+
+C'est dans cette situation qu'il décide de provoquer les Alliés en leur donnant l'impression que l'armée française est vulnérable.
+
+Cette décision va jouer un rôle fondamental dans la bataille d'Austerlitz.
