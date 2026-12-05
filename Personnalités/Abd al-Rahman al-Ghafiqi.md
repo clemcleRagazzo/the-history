@@ -1,4 +1,4 @@
-# **Informations générales**
+# Informations générales
 - **Nom complet :** Abd al-Rahman ibn Abd Allah al-Ghafiqi
 - **Nom arabe :** عبد الرحمن الغافقي
 - **Naissance :** Date et lieu inconnus
@@ -7,11 +7,11 @@
 - **Dates de gouvernement :** 721, puis de 730 à 732
 - **Dynastie :** Omeyyades (califat omeyyade)
 - **Religion :** Islam
-- **Père :** Abd Allah al-Ghafiqi
-- **Prédécesseur :** Al-Haytham ibn Ubayd al-Kilabi, lors de son second gouvernement
-- **Successeur :** Abd al-Malik ibn Qatan al-Fihri
+- **Père :** [[Abd Allah al-Ghafiqi]]
+- **Prédécesseur :** [[Al-Haytham ibn Ubayd al-Kilabi]], lors de son second gouvernement
+- **Successeur :** [[Abd al-Malik ibn Qatan al-Fihri]]
 
-# **1. Les débuts et le premier gouvernement (721)**
+# 1. Les débuts et le premier gouvernement (721)
 
 Abd al-Rahman al-Ghafiqi est un dirigeant et chef militaire musulman dont les origines précises et la jeunesse sont peu documentées. Il appartient au monde politique et militaire du [[Califat omeyyade]], qui étend alors son influence sur une grande partie du Moyen-Orient et de l'Afrique du Nord.
 
@@ -21,7 +21,7 @@ En **721**, Abd al-Rahman prend la direction d'[[Al-Andalus]] après la mort du 
 
 Il conserve néanmoins une place importante dans l'administration et l'organisation militaire de la province.
 
-# **2. Son retour au pouvoir (730–732)**
+# 2. Son retour au pouvoir (730–732)
 
 En **730**, Abd al-Rahman al-Ghafiqi est de nouveau nommé gouverneur d'[[Al-Andalus]]. Cette nomination intervient dans un contexte de rivalités politiques et de tensions entre les différentes populations composant les armées musulmanes, notamment les Arabes et les Berbères.
 
@@ -55,9 +55,9 @@ Au cours de la bataille, Abd al-Rahman al-Ghafiqi trouve la mort. La disparition
 
 Cette défaite marque un coup d'arrêt à cette grande expédition militaire en territoire franc. Elle renforce considérablement le prestige de Charles Martel et contribue à sa réputation de chef militaire.
 
-La bataille est restée célèbre sous plusieurs appellations : [[Bataille de Poitiers]], [[Bataille de Tours]] ou encore _Bataille du Pavé des Martyrs_ dans certaines traditions musulmanes.
+La bataille est restée célèbre sous plusieurs appellations : [[Bataille de Poitiers]], [[Bataille de Poitiers|Bataille de Tours]] ou encore [[Bataille de Poitiers|Bataille du Pavé des Martyrs]] dans certaines traditions musulmanes.
 
-# **5. Héritage et conséquences**
+# 5. Héritage et conséquences
 
 La mort d'Abd al-Rahman al-Ghafiqi entraîne la fin de son gouvernement et ouvre une nouvelle période d'instabilité politique en [[Al-Andalus]].
 

@@ -1,13 +1,12 @@
-## **Présentation**
+# Présentation
 
 - **Date de signature :** 22 avril 1529
 - **Lieu :** Saragosse, royaume d'Aragon
-- **Signataires politiques :** monarchie espagnole de Charles Quint et monarchie portugaise de [[Jean III]]
+- **Signataires politiques :** monarchie espagnole de [[Charles Quint]] et monarchie portugaise de [[Jean III]]
 - **Nature :** traité diplomatique et contrat de cession de droits
 - **Enjeu principal :** régler le conflit entre l'Espagne et le Portugal concernant la possession des [[Îles Moluques]] et le commerce des épices en Asie.
-    
 
-## **Résumé — En bref**
+# Résumé — En bref
 
 Au début du XVIe siècle, l'Espagne et le Portugal cherchent à contrôler les routes maritimes et les richesses commerciales du monde. Les deux royaumes revendiquent notamment les [[Îles Moluques]], un archipel d'Asie du Sud-Est particulièrement important pour la production du [[Clou de girofle]].
 
@@ -19,7 +18,7 @@ Le traité prévoit également une possibilité de récupérer les droits cédé
 
 Encyclopaedia of Portuguese Expansion+1
 
-## **Contexte historique**
+# Contexte historique
 
 À la fin du XVe siècle, les royaumes ibériques développent leurs explorations maritimes pour accéder directement aux richesses d'Asie, notamment aux épices.
 
@@ -33,7 +32,7 @@ L'arrivée des Espagnols dans la région rend le conflit avec le Portugal partic
 
 Encyclopaedia of Portuguese Expansion+1
 
-## **Déroulement du traité**
+# Déroulement du traité
 
 1. **22 avril 1529 :** signature du traité à Saragosse.
     
@@ -73,10 +72,4 @@ Il illustre trois phénomènes majeurs :
 - La tentative de diviser géographiquement le monde en zones d'influence.
 - L'importance stratégique des épices dans l'économie du XVIe siècle.
 
-Il constitue le prolongement oriental du [[Traité de Tordesillas]] et participe à la structuration des empires coloniaux espagnol et portugais.   
-
-## **Sources**
-
-- José Luís Ferreira, _The Zaragoza Treaty_, Encyclopaedia of Portuguese Expansion, 2009 : [Lire l'article](https://eve.fcsh.unl.pt/en/node/5249?utm_source=chatgpt.com).
-    
-- Frances Gardiner Davenport (dir.), _European Treaties bearing on the History of the United States and its Dependencies to 1648_, 1917 : [Lire le texte du traité et son introduction](https://en.wikisource.org/wiki/European_Treaties_bearing_on_the_History_of_the_United_States_and_its_Dependencies_to_1648/Treaty_of_Saragossa?utm_source=chatgpt.com)
+Il constitue le prolongement oriental du [[Traité de Tordesillas]] et participe à la structuration des empires coloniaux espagnol et portugais. 

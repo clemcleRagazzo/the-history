@@ -1,4 +1,7 @@
-
+---
+aliases:
+  - Bataille de Tours
+---
 ## Informations générales
 - **Date :** Octobre 732 (date exacte discutée)
 - **Lieu :** Entre Poitiers et Tours, dans l'actuelle France (emplacement exact inconnu)
@@ -17,7 +20,7 @@ Au début du VIIIe siècle, le monde musulman connaît une importante expansion 
 
 En 711, les forces musulmanes franchissent le [[détroit de Gibraltar]] et entreprennent la conquête du royaume wisigothique de la péninsule Ibérique. Après plusieurs victoires, elles s'emparent progressivement de la majeure partie de la péninsule et fondent une nouvelle province du califat : [[Al-Andalus]].
 
-Les campagnes militaires se poursuivent au-delà des Pyrénées. En **719**, les forces omeyyades s'emparent de [[Narbonne]], ancienne cité wisigothique située en Septimanie. La ville devient un important point d'appui militaire pour leurs opérations en Gaule. La région, qui comprend notamment [[Carcassonne]], [[Nîmes]] et [[Béziers]], constitue désormais une zone stratégique pour poursuivre les incursions vers le nord.
+Les campagnes militaires se poursuivent au-delà des Pyrénées. En **719**, les forces omeyyades s'emparent de [[Narbonne]], ancienne cité wisigothique située en Septimanie. C'est la [[Prise de Narbonne]], en **719**. La ville devient un important point d'appui militaire pour leurs opérations en Gaule. La région, qui comprend notamment [[Carcassonne]], [[Nîmes]] et [[Béziers]], constitue désormais une zone stratégique pour poursuivre les incursions vers le nord.
 
 En **721**, le gouverneur omeyyade [[Al-Samh ibn Malik al-Khawlani]] lance une expédition contre l'Aquitaine et met le siège devant [[Toulouse]]. La ville est défendue par le duc [[Eudes d'Aquitaine]], qui rassemble des troupes et parvient à surprendre l'armée assiégeante. Les forces musulmanes subissent une lourde défaite et Al-Samh trouve la mort pendant les combats. C'est la [[Bataille de Toulouse]].
 
@@ -107,7 +110,7 @@ Cette interprétation mérite toutefois d'être nuancée.
 
 Les sources médiévales sont relativement peu nombreuses et ne permettent pas de connaître précisément les effectifs engagés, le déroulement complet du combat ou son emplacement exact. La date elle-même fait débat, même si 732 reste la datation traditionnelle.
 
-Par ailleurs, la victoire ne met pas fin à la présence musulmane dans le sud de la Gaule. Narbonne demeure notamment sous domination musulmane jusqu'en 759, date à laquelle Pépin le Bref parvient à reprendre la ville.
+Par ailleurs, la victoire ne met pas fin à la présence musulmane dans le sud de la Gaule. [[Narbonne]] demeure notamment sous domination musulmane jusqu'en 759, date à laquelle [[Pépin le Bref]] parvient à reprendre la ville.
 
 La bataille est donc davantage une victoire militaire et politique importante qu'un affrontement ayant, à lui seul, déterminé le destin de l'Europe.
 

@@ -1,4 +1,11 @@
-## **Informations générales**
+---
+aliases:
+  - Napoléon Bonaparte
+  - Napoléon Ier
+  - Napoléon 1er
+  - Empereur suprême
+---
+# **Informations générales**
 
 - **Nom complet :** Napoléon Bonaparte
 - **Nom italien :** Napoleone Buonaparte
@@ -64,7 +71,7 @@ Il remporte successivement plusieurs victoires :
 - [[Bataille d'Arcole]] (novembre 1796) : après plusieurs affrontements difficiles, il parvient à repousser les forces autrichiennes.
 - [[Bataille de Rivoli]] (janvier 1797) : il écrase une nouvelle tentative autrichienne de secourir Mantoue.
 
-La capitulation de Mantoue permet ensuite aux Français de progresser vers l'[[Autriche]]. Napoléon impose finalement la paix avec le [[traité de Campo-Formio]], signé en **octobre 1797**.
+La capitulation de Mantoue permet ensuite aux Français de progresser vers l'[[Autriche]]. Napoléon impose finalement la paix avec le [[Traité de Campo-Formio]], signé en **octobre 1797**.
 
 Cette campagne transforme profondément sa réputation. Il devient l'un des généraux les plus populaires de France et acquiert une influence politique considérable.
 
@@ -104,6 +111,10 @@ Il entreprend de réorganiser profondément la France :
 Sur le plan militaire, la guerre reprend contre l'Autriche.
 
 En 1800, Napoléon franchit les Alpes avec son armée et remporte la [[Bataille de Marengo]] en juin. Cette victoire permet de consolider les positions françaises en Italie et contribue à imposer la paix à l'Autriche.
+
+Le **9 février 1801**, la France et l'Autriche signent le [[Traité de Lunéville]]. Cet accord met officiellement fin à la guerre entre les deux puissances et confirme les dispositions du [[Traité de Campo-Formio]] de 1797. L'[[Autriche]] reconnaît notamment la frontière française sur le Rhin et renonce à ses prétentions sur plusieurs territoires italiens. La France consolide ainsi sa domination sur une grande partie de l'Europe occidentale et de l'Italie.
+
+En 1802, Napoléon devient consul à vie.
 
 En 1802, il devient consul à vie.
 

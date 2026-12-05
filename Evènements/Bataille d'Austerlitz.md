@@ -2,7 +2,7 @@
 - **Date :** 2 décembre 1805 (11 frimaire an XIV selon le calendrier républicain)
 - **Lieu :** Plateau de Pratzen, près d'Austerlitz, dans l'actuelle République tchèque (aujourd'hui Slavkov u Brna)
 - **Belligérants :** Empire français contre Empire d'Autriche et Empire russe
-- **Commandant français :** Napoléon Ier
+- **Commandant français :** Napoléon Bonaparte|Napoléon 1er
 - **Commandants alliés :** Alexandre Ier, empereur de Russie ; François II, empereur d'Autriche ; Mikhaïl Koutouzov, commandant en chef des forces alliées
 - **Principaux généraux français :** Maréchaux Soult, Lannes, Bernadotte, Davout et Murat
 - **Principaux généraux alliés :** Koutouzov, Bagration, Buxhöwden, Miloradovitch, Dokhtourov et le prince de Liechtenstein
@@ -13,7 +13,7 @@
 - **Pertes austro-russes :** Environ 27 000 hommes (tués, blessés, disparus ou capturés), selon les estimations retenues
 - **Conséquence immédiate :** Désintégration de la troisième coalition et signature de la paix avec l'Autriche
 - **Surnom :** Bataille des Trois Empereurs
-- **Importance historique :** Considérée comme l'une des plus grandes victoires militaires de Napoléon et un sommet de son génie stratégique
+- **Importance historique :** Considérée comme l'une des plus grandes victoires militaires de [[Napoléon Bonaparte|Napoléon 1er]] et un sommet de son génie stratégique
 
 ----
 
@@ -21,17 +21,17 @@
 
 ## La naissance de l'Empire français (1804)
 
-Le **18 mai 1804**, [[Napoléon Bonaparte]] devient officiellement empereur des Français sous le nom de Napoléon Ier. Après plusieurs années de pouvoir en tant que Premier consul, il transforme la République française en Empire.
+Le **18 mai 1804**, [[Napoléon Bonaparte|Napoléon 1er]] devient officiellement empereur des Français sous le nom de Napoléon Bonaparte|Napoléon 1er. Après plusieurs années de pouvoir en tant que Premier consul, il transforme la République française en Empire.
 
-Son sacre est célébré le **2 décembre 1804**, dans la cathédrale [[Notre-Dame de Paris]], en présence du pape [[Pie VII]].
+Son sacre est célébré le **2 décembre 1804**, dans la cathédrale [[Notre-Dame de Paris]], en présence du [[pape Pie VII]].
 
 La cérémonie est particulièrement symbolique. Napoléon prend lui-même la couronne et la pose sur sa tête, avant de couronner son épouse Joséphine. Le geste affirme son indépendance à l'égard de l'autorité pontificale : il ne tient pas son pouvoir du pape, mais de sa propre légitimité politique et militaire.
 
-À l'étranger, cette nouvelle puissance impériale inquiète les monarchies européennes. Les souverains craignent qu'une France dirigée par [[Napoléon Bonaparte]] ne cherche à étendre son influence sur l'ensemble du continent.
+À l'étranger, cette nouvelle puissance impériale inquiète les monarchies européennes. Les souverains craignent qu'une France dirigée par [[Napoléon Bonaparte|Napoléon 1er]] ne cherche à étendre son influence sur l'ensemble du continent.
 
 La méfiance est d'autant plus importante que la [[Révolution française]] a déjà renversé la monarchie, exécuté [[Louis XVI]] et profondément bouleversé l'ordre politique européen.
 
-[[Napoléon Bonaparte]], quant à lui, entend consolider les conquêtes françaises et organiser l'Europe autour de son Empire.
+[[Napoléon Bonaparte|Napoléon 1er]], quant à lui, entend consolider les conquêtes françaises et organiser l'Europe autour de son Empire.
 
 ## La [[troisième coalition]] (1805)
 
@@ -45,7 +45,7 @@ Elle rassemble principalement :
 - **L'Empire russe**, dirigé par Alexandre Ier, qui entend limiter l'influence française sur le continent.
 - **Le royaume de Naples et la Suède**, qui rejoignent également la coalition.
 
-Face à eux, [[Napoléon Bonaparte]] dispose de plusieurs alliés, notamment la Bavière, le Wurtemberg, le Bade, l'Espagne et les Pays-Bas.
+Face à eux, [[Napoléon Bonaparte|Napoléon 1er]] dispose de plusieurs alliés, notamment la Bavière, le Wurtemberg, le Bade, l'Espagne et les Pays-Bas.
 
 L'enjeu dépasse largement la défense des frontières françaises. Il s'agit de déterminer quelle puissance dominera l'Europe centrale.
 
@@ -74,7 +74,7 @@ Le terrain présente également des étangs et des zones marécageuses au sud du
 
 ### **Les commandants des deux armées**
 
-**[[Napoléon Bonaparte]]**
+**[[Napoléon Bonaparte|Napoléon 1er]]**
 
 Empereur des Français, 36 ans. Il commande personnellement la Grande Armée. Il a déjà remporté de nombreuses victoires en Italie, en Égypte et en Europe centrale. Il possède une excellente connaissance des opérations militaires et sait exploiter les erreurs de ses adversaires.
 
@@ -84,7 +84,7 @@ Empereur de Russie, 28 ans. Il est jeune, ambitieux et profondément hostile à 
 
 **[[François II]]**
 
-Empereur d'Autriche et dernier empereur du Saint-Empire romain germanique. Il est confronté à l'expansion française depuis plusieurs années. Il participe à la campagne, mais ne dirige pas personnellement les opérations tactiques.
+Empereur d'Autriche et dernier empereur du [[Saint-Empire romain germanique]]. Il est confronté à l'expansion française depuis plusieurs années. Il participe à la campagne, mais ne dirige pas personnellement les opérations tactiques.
 
 **[[Mikhaïl Koutouzov]]**
 
@@ -112,7 +112,7 @@ Général russe expérimenté, environ 60 ans. Il est le commandant en chef des 
 
 ## 1. Le piège de Napoléon : faire croire à une faiblesse française (28 novembre – 1er décembre 1805)
 
-À l'approche de la bataille, [[Napoléon Bonaparte]] comprend qu'il ne doit surtout pas laisser les Austro-Russes choisir librement le moment et les conditions de l'affrontement.
+À l'approche de la bataille, [[Napoléon Bonaparte|Napoléon 1er]] comprend qu'il ne doit surtout pas laisser les Austro-Russes choisir librement le moment et les conditions de l'affrontement.
 
 Il souhaite qu'ils attaquent.
 
@@ -124,7 +124,7 @@ Il abandonne notamment certaines positions, recule sur certains secteurs et lais
 
 Cette attitude est volontaire.
 
-[[Napoléon Bonaparte]] veut attirer les Alliés vers son aile droite, au sud du plateau de Pratzen. Il sait que cette zone est moins bien défendue et que les Alliés pourraient être tentés d'y concentrer leurs forces pour couper la route française vers Vienne.
+[[Napoléon Bonaparte|Napoléon 1er]] veut attirer les Alliés vers son aile droite, au sud du plateau de Pratzen. Il sait que cette zone est moins bien défendue et que les Alliés pourraient être tentés d'y concentrer leurs forces pour couper la route française vers Vienne.
 
 Il espère ainsi les pousser à dégarnir leur centre.
 
@@ -186,7 +186,7 @@ Le IIIe corps de [[Louis-Nicolas Davout]] est l'un des éléments les plus impor
 
 Ses hommes se trouvent encore loin du champ de bataille.
 
-[[Napoléon Bonaparte]] leur a ordonné de rejoindre le secteur sud pour renforcer la droite française.
+[[Napoléon Bonaparte|Napoléon 1er]] leur a ordonné de rejoindre le secteur sud pour renforcer la droite française.
 
 Les soldats doivent accomplir une marche extrêmement difficile.
 
@@ -198,7 +198,7 @@ Le rôle de [[Louis-Nicolas Davout]] est essentiel : sans son intervention, les 
 
 Les renforts français permettent de stabiliser la ligne autour de Telnitz et de Sokolnitz.
 
-Cette résistance donne à [[Napoléon Bonaparte]] le temps nécessaire pour déclencher son véritable mouvement offensif.
+Cette résistance donne à [[Napoléon Bonaparte|Napoléon 1er]] le temps nécessaire pour déclencher son véritable mouvement offensif.
 
 ## 6. L'abandon du plateau de Pratzen : l'ouverture tant attendue (vers 8 h 30)
 
@@ -228,7 +228,7 @@ Le plateau, qui constituait le centre du dispositif austro-russe quelques heures
 
 C'est le tournant stratégique de la bataille.
 
-[[Napoléon Bonaparte]] vient de prendre la position qui permet de séparer les forces ennemies.
+[[Napoléon Bonaparte|Napoléon 1er]] vient de prendre la position qui permet de séparer les forces ennemies.
 
 Les Alliés se retrouvent désormais avec une aile gauche engagée au sud et une aile droite au nord, tandis que les Français occupent leur centre.
 
@@ -248,7 +248,7 @@ Les Français doivent affronter des troupes russes déterminées, qui ne souhait
 
 Les deux camps utilisent leurs formations d'infanterie et leur artillerie pour tenter de contrôler les hauteurs.
 
-[[Napoléon Bonaparte]] envoie progressivement des renforts, notamment les troupes de Bernadotte et des éléments de la Garde impériale.
+[[Napoléon Bonaparte|Napoléon 1er]] envoie progressivement des renforts, notamment les troupes de Bernadotte et des éléments de la Garde impériale.
 
 La situation devient momentanément incertaine.
 
@@ -298,7 +298,7 @@ La cavalerie russe, notamment la Garde impériale, intervient dans une tentative
 
 Elle affronte les unités françaises, dont des éléments de la cavalerie de la Garde.
 
-[[Napoléon Bonaparte]] engage ses réserves d'élite.
+[[Napoléon Bonaparte|Napoléon 1er]] engage ses réserves d'élite.
 
 Le général [[Jean Rapp]], aide de camp de l'empereur, commande notamment les chasseurs à cheval et les mamelouks de la Garde impériale.
 
@@ -312,11 +312,11 @@ Les unités russes subissent de lourdes pertes et leur progression est arrêtée
 
 Rapp est blessé pendant les combats.
 
-Il revient auprès de [[Napoléon Bonaparte]] pour lui rendre compte de l'affrontement.
+Il revient auprès de [[Napoléon Bonaparte|Napoléon 1er]] pour lui rendre compte de l'affrontement.
 
 La tradition rapporte que l'empereur, en découvrant son état, aurait été particulièrement préoccupé par sa blessure.
 
-Cet épisode illustre le rôle de la Garde impériale : elle n'est pas seulement une unité destinée à protéger la personne de [[Napoléon Bonaparte]], mais également une réserve stratégique capable d'intervenir lorsque la bataille atteint un moment critique.
+Cet épisode illustre le rôle de la Garde impériale : elle n'est pas seulement une unité destinée à protéger la personne de [[Napoléon Bonaparte|Napoléon 1er]], mais également une réserve stratégique capable d'intervenir lorsque la bataille atteint un moment critique.
 
 ## 10. L'effondrement de l'aile gauche alliée (vers midi – début d'après-midi)
 
@@ -326,7 +326,7 @@ Les troupes de [[Friedrich von Buxhöwden]] ont progressé vers Telnitz et Sokol
 
 Premièrement, les Français résistent beaucoup plus efficacement que prévu.
 
-Deuxièmement, le plateau de Pratzen est tombé aux mains de [[Napoléon Bonaparte]]. Les forces alliées ne peuvent donc plus compter sur leur position centrale pour coordonner leurs mouvements.
+Deuxièmement, le plateau de Pratzen est tombé aux mains de [[Napoléon Bonaparte|Napoléon 1er]]. Les forces alliées ne peuvent donc plus compter sur leur position centrale pour coordonner leurs mouvements.
 
 Troisièmement, les Français disposent désormais de la possibilité d'attaquer le flanc et les arrières des colonnes alliées.
 
@@ -366,7 +366,7 @@ Des hommes tombent dans l'eau glacée. Certains sont incapables de remonter sur 
 
 La scène est particulièrement terrible : les soldats qui tentent de fuir les combats se retrouvent confrontés à un autre danger, celui de se noyer dans une eau glaciale.
 
-[[Napoléon Bonaparte]] aurait ensuite ordonné de tirer au canon sur les étangs afin de briser davantage la glace.
+[[Napoléon Bonaparte|Napoléon 1er]] aurait ensuite ordonné de tirer au canon sur les étangs afin de briser davantage la glace.
 
 Cet épisode est devenu l'une des images les plus célèbres de la bataille.
 
@@ -386,15 +386,15 @@ Les unités alliées se replient dans des directions différentes. Certaines con
 
 Les Français ont remporté la bataille.
 
-[[Napoléon Bonaparte]] a réussi à faire attaquer son aile droite, à attirer les forces adverses dans un secteur défavorable, puis à s'emparer du centre laissé vacant.
+[[Napoléon Bonaparte|Napoléon 1er]] a réussi à faire attaquer son aile droite, à attirer les forces adverses dans un secteur défavorable, puis à s'emparer du centre laissé vacant.
 
 La manœuvre a transformé une situation initialement dangereuse en une victoire stratégique écrasante.
 
 La bataille est terminée, mais ses conséquences politiques vont être considérables.
 
-## 13. [[Napoléon Bonaparte]] sur le champ de bataille : le discours aux soldats
+## 13. [[Napoléon Bonaparte|Napoléon 1er]] sur le champ de bataille : le discours aux soldats
 
-Après la victoire, [[Napoléon Bonaparte]] adresse une proclamation à ses soldats.
+Après la victoire, [[Napoléon Bonaparte|Napoléon 1er]] adresse une proclamation à ses soldats.
 
 Il veut souligner le caractère exceptionnel de leur succès et rappeler que cette victoire est le résultat de leur courage.
 
@@ -422,7 +422,7 @@ Le **6 décembre 1805**, un armistice est conclu entre la France et l'Autriche.
 
 Le **26 décembre 1805**, le **[[Traité de Presbourg]]** est signé.
 
-L'[[Autriche]] doit céder plusieurs territoires et reconnaître les changements politiques imposés par [[Napoléon Bonaparte]].
+L'[[Autriche]] doit céder plusieurs territoires et reconnaître les changements politiques imposés par [[Napoléon Bonaparte|Napoléon 1er]].
 
 Elle perd notamment :
 
@@ -434,9 +434,9 @@ L'[[Autriche]] doit également payer une importante indemnité de guerre.
 
 La [[Russie]], quant à elle, retire ses forces et poursuit la guerre contre la France à une date ultérieure.
 
-## La fin du Saint-Empire romain germanique (1806)
+## La fin du [[Saint-Empire romain germanique]] (1806)
 
-L'une des conséquences les plus importantes d'Austerlitz concerne le [[Saint-Empire]] romain germanique.
+L'une des conséquences les plus importantes d'Austerlitz concerne le [[Saint-Empire romain germanique]].
 
 Cette institution politique, qui existe depuis le Moyen Âge, rassemble de nombreux territoires d'Europe centrale sous une autorité impériale théorique.
 
@@ -448,13 +448,13 @@ Napoléon renforce son influence sur les princes allemands et prépare une nouve
 
 Le **12 juillet 1806**, plusieurs États allemands signent l'acte de la Confédération du Rhin, une alliance placée sous la protection de Napoléon.
 
-Le **6 août 180**6, [[François II]] renonce officiellement à la couronne impériale du [[Saint-Empire]].
+Le **6 août 180**6, [[François II]] renonce officiellement à la couronne impériale du [[Saint-Empire romain germanique]].
 
 Cette décision marque la disparition d'une institution politique vieille de plusieurs siècles.
 
 François II conserve toutefois son titre d'empereur d'[[Autriche]], qu'il avait adopté en **1804**.
 
-### **Le renforcement des États allemands alliés de [[Napoléon Bonaparte]]**
+### **Le renforcement des États allemands alliés de [[Napoléon Bonaparte|Napoléon 1er]]**
 
 La victoire française permet également de renforcer plusieurs États allemands.
 
@@ -464,13 +464,13 @@ Le **10 décembre 1805**, l'électeur de Bavière prend le titre de roi.
 
 Le **11 décembre**, l'électeur de Wurtemberg devient également roi.
 
-Ces transformations permettent à [[Napoléon Bonaparte]] de construire un ensemble d'États alliés qui dépendent largement de sa puissance militaire.
+Ces transformations permettent à [[Napoléon Bonaparte|Napoléon 1er]] de construire un ensemble d'États alliés qui dépendent largement de sa puissance militaire.
 
 L'Allemagne cesse progressivement d'être un espace politique dominé par l'[[Autriche]] et devient un territoire où l'influence française est prépondérante.
 
-### L'apogée militaire de [[Napoléon Bonaparte]]
+### L'apogée militaire de [[Napoléon Bonaparte|Napoléon 1er]]
 
-[[Austerlitz]] constitue l'un des plus grands succès militaires de [[Napoléon Bonaparte]].
+[[Austerlitz]] constitue l'un des plus grands succès militaires de [[Napoléon Bonaparte|Napoléon 1er]].
 
 En quelques mois, il a neutralisé l'armée autrichienne à Ulm, pris Vienne, puis détruit les principales forces austro-russes lors d'une bataille décisive.
 
@@ -504,7 +504,7 @@ L'expression « soleil d'Austerlitz » est devenue l'une des formules les plus c
 
 Elle fait référence au soleil qui apparaît au-dessus du champ de bataille au moment où les Français lancent leur attaque décisive sur le plateau de Pratzen.
 
-La tradition napoléonienne raconte que [[Napoléon Bonaparte]] aurait désigné le soleil à ses soldats pour leur annoncer que le jour serait le leur.
+La tradition napoléonienne raconte que [[Napoléon Bonaparte|Napoléon 1er]] aurait désigné le soleil à ses soldats pour leur annoncer que le jour serait le leur.
 
 Le phénomène météorologique est réel dans les récits de la bataille, mais les paroles exactes attribuées à l'empereur varient selon les témoignages.
 
