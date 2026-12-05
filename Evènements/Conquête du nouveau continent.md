@@ -248,7 +248,7 @@ En **1791**, une immense insurrection servile éclate. Les esclaves se soulèven
 
 Le conflit oppose les insurgés aux autorités françaises, mais également aux puissances étrangères qui cherchent à profiter de la situation. Après plusieurs années de guerre, la [[France]] finit par perdre le contrôle de sa colonie.
 
-Le **1er janvier 1804**, [[Haïti]] proclame son indépendance. C'est le premier État indépendant issu d'une révolte victorieuse d'esclaves et le deuxième État indépendant des Amériques après les États-Unis. C'est la [[Declaration d'indépendance d'Haïti]]
+Le **1er janvier 1804**, [[Haïti]] proclame son indépendance. C'est le premier État indépendant issu d'une révolte victorieuse d'esclaves et le deuxième État indépendant des Amériques après les États-Unis. C'est la [[Déclaration d'indépendance d'Haïti]]
 
 Quelques années plus tard, l'Europe connaît de nouveaux bouleversements. En 1808, [[Napoléon Bonaparte]] envahit l'Espagne et place son frère Joseph sur le trône. La monarchie espagnole est profondément déstabilisée et perd une grande partie de son autorité sur ses possessions américaines.
 

@@ -9,23 +9,23 @@
 - **Religion :** Christianisme
 - **Père :** Probablement Loup Ier de Vasconie, selon certaines généalogies
 - **Successeur :** Son fils Hunald Ier
-- **Territoires gouvernés :** Aquitaine, Vasconie et territoires du sud-ouest de la Gaule
+- **Territoires gouvernés :** [[Aquitaine]], [[Vasconie]] et territoires du sud-ouest de la Gaule
 
 Eudes d'Aquitaine est un duc qui gouverne un vaste territoire du sud-ouest de l'ancienne Gaule au début du VIIIe siècle. À une époque où le royaume franc est divisé et où l'autorité des maires du palais s'impose progressivement, il exerce une importante autonomie politique et militaire.
 
 Il doit notamment défendre ses territoires contre les ambitions des Francs, mais également contre l'expansion musulmane venue de la péninsule Ibérique.
 
-# **1. L'affirmation du duché d'Aquitaine (vers 700–715)**
+# 1. L'affirmation du duché d'Aquitaine (vers 700–715)
 
 Au début du VIIIe siècle, Eudes d'Aquitaine exerce son autorité sur l'[[Aquitaine]] et la [[Vasconie]], deux territoires situés dans le sud-ouest de la Gaule.
 
 L'[[Aquitaine]] conserve alors une importante autonomie vis-à-vis du royaume franc. Les ducs disposent de leurs propres forces militaires et administrent leurs territoires sans dépendre directement du pouvoir central franc.
 
-Eudes cherche à préserver cette indépendance face aux ambitions des maires du palais, notamment [[Pépin de Herstal]], puis son successeur [[Charles Martel]].
+Eudes d'Aquitaine cherche à préserver cette indépendance face aux ambitions des maires du palais, notamment [[Pépin de Herstal]], puis son successeur [[Charles Martel]].
 
 Son pouvoir repose sur les aristocraties locales et sur les alliances qu'il entretient avec les différentes populations de son duché, notamment les Vascons.
 
-# **2. La guerre contre les Francs et les conflits régionaux (715–721)**
+# 2. La guerre contre les Francs et les conflits régionaux (715–721)
 
 Après la mort de Pépin de Herstal en **714**, les royaumes francs connaissent une importante crise politique. Charles Martel doit progressivement s'imposer face à ses adversaires et rétablir son autorité sur les territoires francs.
 
@@ -37,7 +37,7 @@ Eudes doit également faire face à une nouvelle menace : l'expansion des forces
 
 # 3. La victoire de la [[Bataille de Toulouse]] (721)
 
-En **721**, Eudes doit faire face à une importante offensive musulmane. Une armée omeyyade, dirigée par le gouverneur d'[[Al-Andalus]] **[[Al-Samh ibn Malik al-Khawlani]]**, franchit les Pyrénées et vient assiéger Toulouse.
+En **721**, Eudes doit faire face à une importante offensive musulmane. Une armée omeyyade, dirigée par le gouverneur d'[[Al-Andalus]], **[[Al-Samh ibn Malik al-Khawlani]]**, franchit les Pyrénées et vient assiéger Toulouse.
 
 Eudes rassemble alors ses troupes aquitaines et organise la défense de la ville. Il parvient à surprendre l'armée assiégeante et remporte une victoire importante. [[Al-Samh ibn Malik al-Khawlani]] est tué au cours des combats et les forces musulmanes sont contraintes de battre en retraite.
 
@@ -45,7 +45,7 @@ Cette victoire, connue sous le nom de **[[Bataille de Toulouse]] (721)**, consti
 
 Eudes fait également connaître sa victoire au pape Grégoire II, qui lui avait envoyé des objets bénis en signe de soutien.
 
-# **4. Les relations avec Charles Martel et la nouvelle menace musulmane (721–732)**
+# 4. Les relations avec Charles Martel et la nouvelle menace musulmane (721–732)
 
 Malgré sa victoire, Eudes doit continuer à composer avec les ambitions de [[Charles Martel]], qui cherche à rétablir l'autorité franque sur les territoires périphériques.
 
@@ -63,7 +63,7 @@ Les deux hommes unissent alors leurs forces pour affronter l'armée omeyyade. En
 
 Cette victoire renforce considérablement la position de [[Charles Martel]], dont l'influence s'étend désormais davantage vers le sud
 
-# **5. La fin de son règne et l'affirmation des Francs (732–735)**
+# 5. La fin de son règne et l'affirmation des Francs (732–735)
 
 Après la [[Bataille de Poitiers]], Eudes conserve son titre de duc, mais sa position politique est fragilisée. L'intervention de [[Charles Martel]] en [[Aquitaine]] marque une étape supplémentaire dans la progression de l'autorité franque vers le sud.
 
@@ -75,7 +75,7 @@ Hunald conserve néanmoins le pouvoir ducal, à condition de reconnaître l'auto
 
 La soumission reste fragile : les descendants d'Eudes poursuivront les conflits contre les souverains francs, notamment sous le règne de [[Pépin le Bref]].
 
-## **Bilan et héritage**
+## Bilan et héritage
 
 Eudes d'Aquitaine aura gouverné pendant plusieurs décennies un territoire qui cherche à préserver son autonomie face aux royaumes francs.
 

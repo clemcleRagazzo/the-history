@@ -1,12 +1,12 @@
 **Localisation :** côte occidentale de la péninsule Malaise, en Malaisie actuelle.
 
-### **Présentation**
+# Présentation
 
 Malacca est un grand port commercial reliant l'océan Indien et les mers d'Asie orientale.
 
 Des marchands venus de nombreuses régions y échangent des épices, des textiles, des produits précieux et d'autres marchandises.
 
-### **Événement majeur**
+# Événement majeur
 
 En 1511, les Portugais, dirigés par [[Afonso de Albuquerque]], prennent la ville.
 
