@@ -80,13 +80,13 @@ La région de [[Septimanie]], correspondant approximativement à une partie du L
 
 À partir de **752**, Pépin le Bref entreprend une campagne pour reconquérir cette région. Il bénéficie progressivement du soutien d'une partie de l'aristocratie locale, notamment des élites d'origine wisigothique qui souhaitent se rapprocher du pouvoir franc.
 
-La [[Reconquête de Narbonne]] s'avère particulièrement long. La ville résiste plusieurs années grâce à ses fortifications et à ses relations avec les territoires musulmans de la péninsule Ibérique.
+La [[Conquête de Narbonne (752-759)]] s'avère particulièrement long. La ville résiste plusieurs années grâce à ses fortifications et à ses relations avec les territoires musulmans de la péninsule Ibérique.
 
 En **759**, les Francs parviennent finalement à prendre [[Narbonne]], notamment grâce à la coopération d'une partie de la population locale.
 
 Cette conquête permet à Pépin le Bref de repousser durablement la présence politique musulmane au nord des Pyrénées et d'intégrer la Septimanie au royaume franc.
 
-La [[Reconquête de Narbonne]] constitue une étape importante dans l'expansion méridionale du royaume carolingien. Elle prépare également les futures campagnes de [[Charlemagne]] au-delà des Pyrénées.
+La [[Conquête de Narbonne (752-759)]] constitue une étape importante dans l'expansion méridionale du royaume carolingien. Elle prépare également les futures campagnes de [[Charlemagne]] au-delà des Pyrénées.
 
 # 6. La conquête de l'Aquitaine (760–768)
 

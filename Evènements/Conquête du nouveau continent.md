@@ -1,10 +1,10 @@
 En cette fin du XVe siècle, deux royaumes de la péninsule Ibérique nourrissent de grandes ambitions maritimes : l'Espagne et le Portugal. Tous deux convoitent les richesses de l'Orient, notamment les épices et la soie, dont le commerce passe par de nombreux intermédiaires avant d'atteindre l'Europe. Chaque étape augmente leur prix et réduit les bénéfices des marchands européens.
 
-La conquête européenne du Nouveau Monde débute en **1492**, avec l'expédition de [[Christophe Colomb]], navigateur génois convaincu qu'il est possible de rejoindre l'Asie en naviguant vers l'ouest. À cette époque, les Européens recherchent de nouvelles routes commerciales vers l'Orient, notamment pour accéder aux précieuses épices, à la soie et aux autres marchandises asiatiques. Les routes terrestres et maritimes traditionnelles sont coûteuses et complexes, notamment en raison de l'expansion de l'[[Empire Ottoman]]. Parallèlement, les Portugais développent leur propre voie maritime en contournant l'Afrique.
+La conquête européenne du Nouveau Monde débute en **1492**, avec l'expédition de [[Christophe Colomb (1451-20 mai 1506)]], navigateur génois convaincu qu'il est possible de rejoindre l'Asie en naviguant vers l'ouest. À cette époque, les Européens recherchent de nouvelles routes commerciales vers l'Orient, notamment pour accéder aux précieuses épices, à la soie et aux autres marchandises asiatiques. Les routes terrestres et maritimes traditionnelles sont coûteuses et complexes, notamment en raison de l'expansion de l'[[Empire Ottoman]]. Parallèlement, les Portugais développent leur propre voie maritime en contournant l'Afrique.
 
 Les Portugais ont déjà entrepris de contourner l'Afrique pour rejoindre directement l'Asie par la mer. L'Espagne, quant à elle, sort tout juste de près de huit siècles de conflits liés à la [[Reconquista]]. En janvier 1492, les Rois catholiques, [[Isabelle Ire de Castille]] et [[Ferdinand II d'Aragon]], prennent [[Grenade]], dernier royaume musulman de la péninsule Ibérique. La monarchie espagnole peut désormais consacrer davantage de moyens à ses ambitions maritimes.
 
-C'est dans ce contexte qu'un navigateur génois, [[Christophe Colomb]], soumet aux souverains espagnols un projet audacieux : rejoindre l'Asie en naviguant vers l'ouest, à travers l'océan Atlantique.
+C'est dans ce contexte qu'un navigateur génois, [[Christophe Colomb (1451-20 mai 1506)]], soumet aux souverains espagnols un projet audacieux : rejoindre l'Asie en naviguant vers l'ouest, à travers l'océan Atlantique.
 
 Son projet a pourtant été rejeté à plusieurs reprises. Contrairement à une idée reçue, les savants européens savent déjà que la Terre est ronde. Ils estiment simplement que l'Asie est beaucoup trop éloignée pour être atteinte par cette route. Et ils ont raison : Colomb sous-estime considérablement la circonférence terrestre et la distance qui le sépare de l'Asie - Son chemin sans croiser l'Amérique aurait été jusqu'à 4 fois plus long que ses prévisions. Mais heureusement pour lui, un immense territoire inconnu des Européens se trouve sur son chemin. 
 
@@ -14,7 +14,7 @@ Après une escale aux îles Canaries, l'expédition reprend sa route vers l'oues
 
 Finalement, dans la nuit du **11 au 12 octobre 1492**, après plus de cinq semaines de navigation dans l'Atlantique, une terre est aperçue à l'horizon.
 
-Il s'agit de [[Guanahani]], une île de l'archipel des [[Bahamas]], habitée par les Lucayens, un peuple autochtone appartenant aux Taïnos. [[Christophe Colomb]] y débarque le 12 octobre et prend possession de l'île au nom de la Couronne espagnole. Il la baptise [[San Salvador]]. Persuadé d'avoir atteint les Indes orientales, il considère avoir trouvé une nouvelle route vers l'Asie. C'est cette conviction qui conduira les Européens à appeler arbitrairement, les « Indiens », cette population qu'ils rencontrent.
+Il s'agit de [[Guanahani]], une île de l'archipel des [[Bahamas]], habitée par les Lucayens, un peuple autochtone appartenant aux Taïnos. [[Christophe Colomb (1451-20 mai 1506)]] y débarque le 12 octobre et prend possession de l'île au nom de la Couronne espagnole. Il la baptise [[San Salvador]]. Persuadé d'avoir atteint les Indes orientales, il considère avoir trouvé une nouvelle route vers l'Asie. C'est cette conviction qui conduira les Européens à appeler arbitrairement, les « Indiens », cette population qu'ils rencontrent.
 
 L'expédition poursuit ensuite son exploration de l'archipel. Le **28 octobre 1492**, Colomb atteint une île bien plus vaste : [[Cuba]]. Il la baptise [[Juana]], en hommage au prince Jean, héritier des souverains espagnols, et commence à en explorer les côtes septentrionales.
 
@@ -30,17 +30,17 @@ Il y découvre des populations taïnos, organisées en plusieurs chefferies. Les
 
 Le navigateur revient en Espagne en mars 1493. Son expédition suscite un immense intérêt à la cour. Il rapporte notamment des témoignages sur les terres rencontrées, des objets et quelques habitants autochtones. Les souverains espagnols décident alors d'organiser une nouvelle expédition, bien plus importante, afin d'explorer et de coloniser ces territoires.
 
-Le **25 septembre 1493**, [[Christophe Colomb]] repart avec une flotte de dix-sept navires et environ 1 200 hommes. Cette fois, il ne s'agit plus seulement d'explorer : l'objectif est d'établir durablement la présence espagnole. À son arrivée à [[Hispaniola]], il découvre que [[La Navidad]] a été détruite et que les hommes laissés sur place ont disparu.
+Le **25 septembre 1493**, [[Christophe Colomb (1451-20 mai 1506)]] repart avec une flotte de dix-sept navires et environ 1 200 hommes. Cette fois, il ne s'agit plus seulement d'explorer : l'objectif est d'établir durablement la présence espagnole. À son arrivée à [[Hispaniola]], il découvre que [[La Navidad]] a été détruite et que les hommes laissés sur place ont disparu.
 
 Il fonde alors un nouvel établissement, [[La Isabela]], en 1494. Les difficultés s'accumulent cependant : maladies, manque de nourriture, conflits avec les populations locales et tensions entre les colons. La colonisation s'accompagne rapidement de violences et de la mise au travail forcé des Taïnos, notamment pour rechercher de l'or et exploiter les terres.
 
 En 1494, l'Espagne et le Portugal signent le [[Traité de Tordesillas]]. Les deux puissances souhaitent éviter que leurs ambitions maritimes ne débouchent sur un conflit. Elles conviennent de partager les territoires à découvrir au moyen d'une ligne imaginaire tracée dans l'Atlantique : les terres situées à l'ouest reviennent à l'Espagne, celles situées à l'est au Portugal. Cette délimitation contribuera notamment à expliquer la présence portugaise au Brésil.
 
-En 1498, lors de son troisième voyage, [[Christophe Colomb]] atteint pour la première fois le continent sud-américain, dans la région de l'actuel [[Venezuela]]. Il comprend progressivement qu'il explore des territoires bien plus vastes que de simples îles, mais ne reconnaît toujours pas pleinement l'existence d'un nouveau continent.
+En 1498, lors de son troisième voyage, [[Christophe Colomb (1451-20 mai 1506)]] atteint pour la première fois le continent sud-américain, dans la région de l'actuel [[Venezuela]]. Il comprend progressivement qu'il explore des territoires bien plus vastes que de simples îles, mais ne reconnaît toujours pas pleinement l'existence d'un nouveau continent.
 
 Ses relations avec les colons espagnols se détériorent. Accusé de mauvaise administration, il est arrêté en 1500 et renvoyé en Espagne. Il effectuera encore un quatrième voyage entre 1502 et 1504, explorant notamment les côtes de l'Amérique centrale, sans parvenir à trouver le passage maritime vers l'Asie qu'il recherche.
 
-[[Christophe Colomb]] meurt en 1506, toujours convaincu d'avoir atteint les abords de l'Asie.
+[[Christophe Colomb (1451-20 mai 1506)]] meurt en 1506, toujours convaincu d'avoir atteint les abords de l'Asie.
 
 Pendant ce temps, d'autres navigateurs explorent les nouvelles terres. L'Italien [[Amerigo Vespucci]] participe à plusieurs expéditions le long des côtes sud-américaines et contribue à faire reconnaître qu'il s'agit d'un continent distinct de l'Asie. En 1507, le cartographe allemand Martin Waldseemüller utilise le nom d'« America » sur une carte du monde, en hommage à Vespucci.
 
@@ -159,7 +159,7 @@ L'[[Empire inca]] a perdu son indépendance, même si les populations andines co
 
 Face à lui, le théologien [[Juan Ginés de Sepúlveda]] défend une position opposée. S'appuyant notamment sur les écrits d'Aristote, il estime que certains peuples sont naturellement destinés à être gouvernés par d'autres, qu'il considère comme plus civilisés. Il justifie ainsi la domination espagnole par la nécessité de combattre les pratiques qu'il juge barbares, de protéger les innocents et de permettre la diffusion du christianisme.
 
-Pour examiner ces positions, le roi [[Charles Quint]] organise en 1550 et 1551 une grande confrontation intellectuelle à [[Valladolid]], en Espagne. Cette assemblée, connue sous le nom de [[Controverse de Valladolid]], réunit des théologiens et des juristes chargés de débattre de la légitimité de la conquête et du traitement réservé aux populations américaines.
+Pour examiner ces positions, le roi [[Charles Quint]] organise en 1550 et 1551 une grande confrontation intellectuelle à [[Valladolid]], en Espagne. Cette assemblée, connue sous le nom de [[Controverse de Valladolid (1550-1551)]], réunit des théologiens et des juristes chargés de débattre de la légitimité de la conquête et du traitement réservé aux populations américaines.
 
 Les discussions opposent principalement les arguments de Las Casas à ceux de Sepúlveda. La question dépasse largement le cadre religieux : les Indiens possèdent-ils les mêmes droits naturels que les Européens ? Peuvent-ils être soumis par la force ? La conversion au christianisme justifie-t-elle une conquête militaire ?
 

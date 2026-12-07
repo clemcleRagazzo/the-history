@@ -1,4 +1,4 @@
-# **Informations générales**
+# Informations générales
 
 - **Date :** Vers l'été 719 (certaines sources retiennent 720)
 - **Lieu :** [[Narbonne]], en [[Septimanie]] (actuelle France)
@@ -8,9 +8,9 @@
 - **Issue :** Victoire omeyyade
 - **Conséquence immédiate :** Prise de Narbonne et établissement d'une présence militaire musulmane durable en Septimanie
 
-# **Contexte historique**
+# Contexte historique
 
-## **L'effondrement du royaume wisigothique**
+## L'effondrement du royaume wisigothique
 
 Au début du VIIIe siècle, la péninsule Ibérique est dominée par le royaume wisigothique, dont la capitale est Tolède.
 
@@ -20,7 +20,7 @@ La conquête se poursuit rapidement dans la péninsule Ibérique. Cependant, cer
 
 La [[Septimanie]], région située au nord des Pyrénées et correspondant approximativement au Languedoc actuel, constitue le dernier grand territoire wisigothique au nord de la péninsule Ibérique.
 
-## **La progression musulmane vers les Pyrénées**
+## La progression musulmane vers les Pyrénées
 
 Après la conquête de l'essentiel de la péninsule Ibérique, les gouverneurs musulmans cherchent à étendre leur domination au-delà des Pyrénées.
 
@@ -30,7 +30,7 @@ Narbonne représente un objectif particulièrement important. Ancienne capitale 
 
 Sa conquête permettrait aux forces musulmanes de disposer d'une base militaire pour poursuivre leur progression en Gaule.
 
-## **[[Al-Samh ibn Malik al-Khawlani]]**
+## [[Al-Samh ibn Malik al-Khawlani]]
 
 En **719**, [[Al-Samh ibn Malik al-Khawlani]] devient gouverneur d'[[Al-Andalus]], territoire musulman correspondant à la majeure partie de la péninsule Ibérique.
 
@@ -76,7 +76,7 @@ Après avoir consolidé ses positions dans la région, [[Al-Samh ibn Malik al-Kh
 
 En **721**, ses forces assiègent la ville, qui est alors défendue par [[Eudes d'Aquitaine]], duc d'Aquitaine.
 
-Celui-ci rassemble une armée et vient porter secours à [[Toulouse]]. Les forces musulmanes subissent une lourde défaite lors de la [[Bataille de Toulouse]], au cours de laquelle [[Al-Samh ibn Malik al-Khawlani]] trouve la mort.
+Celui-ci rassemble une armée et vient porter secours à [[Toulouse]]. Les forces musulmanes subissent une lourde défaite lors de la [[Bataille de Toulouse (721]], au cours de laquelle [[Al-Samh ibn Malik al-Khawlani]] trouve la mort.
 
 Son lieutenant, [[Abd al-Rahman al-Ghafiqi]], organise le repli des troupes survivantes vers [[Narbonne]] et la péninsule Ibérique.
 
@@ -88,7 +88,7 @@ Son lieutenant, [[Abd al-Rahman al-Ghafiqi]], organise le repli des troupes surv
 
 **Le développement des opérations militaires vers la Gaule :** [[Narbonne]] sert de point de départ à plusieurs campagnes en direction de l'[[Aquitaine]] et de la vallée du Rhône. Cette implantation facilite les incursions musulmanes dans les territoires francs.
 
-**La [[Bataille de Toulouse]] (721) :** La mort d'Al-Samh et la défaite de ses troupes devant [[Toulouse]] interrompent temporairement leur progression. [[Narbonne]] demeure toutefois sous domination musulmane.
+**La [[Bataille de Toulouse (721]] (721) :** La mort d'Al-Samh et la défaite de ses troupes devant [[Toulouse]] interrompent temporairement leur progression. [[Narbonne]] demeure toutefois sous domination musulmane.
 
 **La future confrontation avec les Francs :** La présence musulmane en Septimanie devient un enjeu stratégique pour les souverains francs. [[Charles Martel]] entreprendra plusieurs campagnes contre ces territoires, notamment en **737**, sans parvenir à reprendre Narbonne.
 

@@ -48,7 +48,7 @@ Il prépare ainsi la disparition du [[Saint-Empire romain germanique]], qui inte
 
 ## 1. Les rivalités européennes après la Révolution française
 
-Depuis la [[Révolution française]] de 1789, les monarchies européennes voient dans la France révolutionnaire, puis napoléonienne, une menace pour leur équilibre politique.
+Depuis la [[Révolution française (1789-1793)]] de 1789, les monarchies européennes voient dans la France révolutionnaire, puis napoléonienne, une menace pour leur équilibre politique.
 
 Les guerres révolutionnaires opposent successivement la France à plusieurs coalitions de puissances européennes.
 
@@ -89,7 +89,7 @@ Cette victoire permet à Napoléon de progresser vers Vienne, capitale de l'Autr
 
 L'empereur François II et une partie de ses forces se replient alors vers la Moravie, où ils peuvent rejoindre l'armée russe.
 
-# 4. La bataille d'Austerlitz (2 décembre 1805)
+# 4. La [[Bataille d'Austerlitz (2 décembre 1805)]] 
 
 Le **2 décembre 1805**, les armées françaises affrontent les forces austro-russes près d'[[Austerlitz]], dans l'actuelle République tchèque.
 
@@ -261,11 +261,11 @@ L'empereur exerce une autorité symbolique et politique sur les États membres, 
 
 Les transformations territoriales imposées par Napoléon affaiblissent davantage cette organisation.
 
-Le 12 juillet 1806, seize États allemands signent l'acte de la Confédération du Rhin, une alliance politique et militaire placée sous la protection de Napoléon.
+Le **12 juillet 1806**, seize États allemands signent l'acte de la [[Confédération du Rhin (1806-1813)]], une alliance politique et militaire placée sous la protection de Napoléon.
 
-Le 1er août 1806, ses membres annoncent leur séparation du [[Saint-Empire romain germanique]].
+Le **1er août 1806**, ses membres annoncent leur séparation du [[Saint-Empire romain germanique]].
 
-Le 6 août 1806, François II renonce officiellement à la dignité d'empereur du Saint-Empire romain germanique et déclare sa dissolution.
+Le **6 août 1806**, François II renonce officiellement à la dignité d'empereur du Saint-Empire romain germanique et déclare sa dissolution.
 
 Il conserve toutefois son titre d'empereur d'Autriche, qu'il avait adopté en 1804.
 
@@ -314,4 +314,4 @@ Il illustre plusieurs phénomènes historiques importants :
 - **La construction d'un système d'alliances :** Napoléon renforce la Bavière, le Wurtemberg et le Bade, qui deviennent des partenaires essentiels de sa politique européenne.
 - **La fin progressive de l'ordre politique médiéval :** la disparition du [[Saint-Empire romain germanique]] en 1806 marque la fin d'une institution qui avait existé pendant près de mille ans.
 
-Le traité constitue ainsi un jalon essentiel entre les conquêtes napoléoniennes de 1805 et la création de la [[Confédération du Rhin]], en 1806.
+Le traité constitue ainsi un jalon essentiel entre les conquêtes napoléoniennes de 1805 et la création de la [[Confédération du Rhin (1806-1813)]], en 1806.

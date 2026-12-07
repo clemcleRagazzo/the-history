@@ -47,7 +47,7 @@ La Révolution haïtienne se déroule pendant une période de bouleversements po
 
 - Roi de France de 1774 à 1792.
 - Règne au début de la Révolution haïtienne.
-- Son pouvoir est progressivement affaibli par la [[Révolution française]] de 1789.
+- Son pouvoir est progressivement affaibli par la [[Révolution française (1789-1793)]] de 1789.
 - La monarchie est abolie le 21 septembre 1792.
 - Il est exécuté le 21 janvier 1793.
 

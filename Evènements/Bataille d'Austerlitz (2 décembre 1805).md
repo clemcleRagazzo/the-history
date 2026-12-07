@@ -1,11 +1,11 @@
-## **Informations générales**
+# Informations générales
 - **Date :** 2 décembre 1805 (11 frimaire an XIV selon le calendrier républicain)
 - **Lieu :** Plateau de Pratzen, près d'Austerlitz, dans l'actuelle République tchèque (aujourd'hui Slavkov u Brna)
 - **Belligérants :** Empire français contre Empire d'Autriche et Empire russe
 - **Commandant français :** Napoléon Bonaparte|Napoléon 1er
 - **Commandants alliés :** Alexandre Ier, empereur de Russie ; François II, empereur d'Autriche ; Mikhaïl Koutouzov, commandant en chef des forces alliées
-- **Principaux généraux français :** Maréchaux Soult, Lannes, Bernadotte, Davout et Murat
-- **Principaux généraux alliés :** Koutouzov, Bagration, Buxhöwden, Miloradovitch, Dokhtourov et le prince de Liechtenstein
+- **Principaux généraux français :** Maréchaux [[Jean-de-Dieu Soult]], [[Jean Lannes]], [[Jean-Baptiste Bernadotte]], [[Louis-Nicolas Davout]] et [[Joachim Murat]]
+- **Principaux généraux alliés :** [[Mikhaïl Koutouzov]], [[Piotr Ivanovitch Bagration]], [[Friedrich von Buxhöwden]], [[Mikhaïl Miloradovitch]], [[Dmitri Dokhtourov]] et le prince de Liechtenstein [[Jean Ier Joseph]]
 - **Effectifs français :** Environ 73 000 hommes et 157 canons
 - **Effectifs austro-russes :** Environ 85 000 hommes et 318 canons
 - **Issue :** Victoire décisive française
@@ -29,7 +29,7 @@ La cérémonie est particulièrement symbolique. Napoléon prend lui-même la co
 
 À l'étranger, cette nouvelle puissance impériale inquiète les monarchies européennes. Les souverains craignent qu'une France dirigée par [[Napoléon Bonaparte|Napoléon 1er]] ne cherche à étendre son influence sur l'ensemble du continent.
 
-La méfiance est d'autant plus importante que la [[Révolution française]] a déjà renversé la monarchie, exécuté [[Louis XVI]] et profondément bouleversé l'ordre politique européen.
+La méfiance est d'autant plus importante que la [[Révolution française (1789-1793)]] a déjà renversé la monarchie, exécuté [[Louis XVI]] et profondément bouleversé l'ordre politique européen.
 
 [[Napoléon Bonaparte|Napoléon 1er]], quant à lui, entend consolider les conquêtes françaises et organiser l'Europe autour de son Empire.
 
@@ -51,7 +51,7 @@ L'enjeu dépasse largement la défense des frontières françaises. Il s'agit de
 
 Napoléon comprend qu'il ne peut pas laisser les armées austro-russes réunir tranquillement leurs forces. Il doit les battre avant qu'elles ne puissent coordonner leurs opérations.
 
-C'est le début de la [[Campagne d'Austerlizt]].
+C'est le début de la [[Campagne d'Austerlitz]].
 
 ## Le théâtre des opérations
 
@@ -103,7 +103,7 @@ Général russe expérimenté, environ 60 ans. Il est le commandant en chef des 
 
 - **[[Mikhaïl Koutouzov]]** **:** commandant en chef de l'armée alliée.
 - **[[Franz von Weyrother]]** **:** principal concepteur du plan d'attaque allié.
-- **[[Piotr Bagration]]** **:** commande une importante force sur l'aile droite alliée.
+- **[[Piotr Ivanovitch Bagration]]** **:** commande une importante force sur l'aile droite alliée.
 - **[[Friedrich von Buxhöwden]]** **:** commande les colonnes alliées destinées à attaquer le secteur sud.
 - **[[Michael von Kienmayer]]** **:** commande une partie de l'avant-garde alliée.
 - **[[Johann von Liechtenstein]]** **:** dirige notamment des forces de cavalerie.
@@ -258,11 +258,11 @@ Mais leur tentative de reconquête échoue.
 
 Les Français conservent le plateau et peuvent désormais menacer les deux ailes adverses.
 
-## 8. Au nord : [[Jean Lannes]] et [[Joachim Murat]] affrontent [[Piotr Bagration]]
+## 8. Au nord : [[Jean Lannes]] et [[Joachim Murat]] affrontent [[Piotr Ivanovitch Bagration]]
 
 Pendant que [[Jean-de-Dieu Soult]] combat sur les hauteurs de Pratzen, une autre bataille se déroule au nord.
 
-Le maréchal [[Jean Lannes]] affronte les forces russes commandées par le général [[Piotr Bagration]].
+Le maréchal [[Jean Lannes]] affronte les forces russes commandées par le général [[Piotr Ivanovitch Bagration]].
 
 Les deux hommes sont des commandants expérimentés.
 
@@ -280,7 +280,7 @@ Les affrontements sont particulièrement intenses.
 
 La cavalerie française et russe s'affronte à plusieurs reprises, dans des charges qui contribuent à désorganiser les lignes adverses.
 
-[[Piotr Bagration]] finit par comprendre que sa position devient difficile à maintenir.
+[[Piotr Ivanovitch Bagration]] finit par comprendre que sa position devient difficile à maintenir.
 
 Il organise une retraite relativement ordonnée.
 
@@ -420,7 +420,7 @@ L'[[Autriche]], profondément affaiblie, ne peut plus poursuivre la guerre dans 
 
 Le **6 décembre 1805**, un armistice est conclu entre la France et l'Autriche.
 
-Le **26 décembre 1805**, le **[[Traité de Presbourg]]** est signé.
+Le **26 décembre 1805**, le **[[Traité de Presbourg (26 décembre 1805)]]** est signé.
 
 L'[[Autriche]] doit céder plusieurs territoires et reconnaître les changements politiques imposés par [[Napoléon Bonaparte|Napoléon 1er]].
 
@@ -446,7 +446,7 @@ Après sa défaite, son autorité sur les États allemands devient de plus en pl
 
 Napoléon renforce son influence sur les princes allemands et prépare une nouvelle organisation politique du territoire.
 
-Le **12 juillet 1806**, plusieurs États allemands signent l'acte de la Confédération du Rhin, une alliance placée sous la protection de Napoléon.
+Le **12 juillet 1806**, plusieurs États allemands signent l'acte de la [[Confédération du Rhin (1806-1813)]], une alliance placée sous la protection de Napoléon.
 
 Le **6 août 180**6, [[François II]] renonce officiellement à la couronne impériale du [[Saint-Empire romain germanique]].
 

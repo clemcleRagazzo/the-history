@@ -1,5 +1,4 @@
-1550-1551
-## Contexte historique
+# Contexte historique
 
 Depuis le début du XVIe siècle, la conquête espagnole des Amériques provoque de nombreuses violences contre les populations autochtones. Les conquérants s'emparent de territoires, imposent le travail forcé et cherchent à convertir les habitants au christianisme. Le système des [[Encomiendas]] permet notamment à des colons espagnols de percevoir le tribut et d'exiger du travail des populations indigènes placées sous leur autorité.
 
@@ -9,7 +8,7 @@ En 1537, le pape Paul III affirme dans la bulle _Sublimis Deus_ que les populati
 
 La question dépasse désormais les seuls mauvais traitements : il s'agit de déterminer si la conquête elle-même est légitime, et dans quelles conditions un souverain chrétien peut faire la guerre à des peuples non chrétiens.
 
-## L'organisation du débat
+# L'organisation du débat
 
 Vers 1544, le théologien et humaniste espagnol [[Juan Ginés de Sepúlveda]] rédige le _Democrates secundus_, un ouvrage dans lequel il défend la légitimité de certaines guerres contre les populations américaines. Sa publication est contestée, notamment par Las Casas, qui considère ses arguments comme une justification de la violence coloniale.
 
@@ -20,50 +19,48 @@ La réunion se tient à [[Valladolid]], en Espagne, au collège dominicain de Sa
 Les deux principaux protagonistes sont :
 
 - **[[Bartolomé de Las Casas]]** : religieux dominicain, ancien colon et défenseur des populations indigènes.
-    
 - **[[Juan Ginés de Sepúlveda]]** : humaniste, théologien et chroniqueur royal, favorable à la légitimité de certaines formes de domination espagnole.
-    
 
 Le dominicain [[Domingo de Soto]] joue également un rôle important dans les délibérations, notamment en résumant les arguments présentés aux membres de l'assemblée.
 
 Il ne s'agit pas d'un procès au sens moderne du terme. Les deux hommes présentent leurs arguments devant une commission de juges, au cours de plusieurs séances. Ils ne se retrouvent d'ailleurs pas nécessairement face à face pendant leurs exposés respectifs.
 
-## Les arguments de Juan Ginés de Sepúlveda
+# Les arguments de [[Juan Ginés de Sepúlveda]]
 
 Sepúlveda estime que la domination espagnole peut être justifiée par des principes religieux, moraux et politiques.
 
 Il développe principalement quatre arguments :
 
-**1. Une hiérarchie entre les peuples**
+## 1. Une hiérarchie entre les peuples
 
 En s'appuyant notamment sur la philosophie d'Aristote, Sepúlveda considère que certaines sociétés sont naturellement destinées à gouverner d'autres sociétés qu'il juge moins civilisées. Il présente les populations américaines comme inférieures sur le plan politique et culturel, et estime que leur soumission peut être bénéfique pour elles.
 
-**2. La condamnation de certaines pratiques religieuses**
+## 2. La condamnation de certaines pratiques religieuses
 
 Il invoque notamment les sacrifices humains et certaines pratiques qu'il considère comme contraires à la loi naturelle. Selon lui, les Espagnols peuvent intervenir par la force pour mettre fin à ces pratiques et protéger leurs victimes.
 
-**3. La protection des innocents**
+## 3. La protection des innocents
 
 Sepúlveda considère que la guerre peut être légitime lorsqu'elle permet de protéger des populations victimes de violences ou de sacrifices humains.
 
-**4. La diffusion du christianisme**
+## 4. La diffusion du christianisme
 
 Il estime enfin que la conquête peut faciliter l'évangélisation des populations américaines. La domination espagnole permettrait, selon lui, de créer les conditions nécessaires à leur conversion.
 
 Ses arguments ne reposent donc pas uniquement sur la volonté de conquérir des territoires : il cherche à établir une justification morale et religieuse de la guerre.
 
-## Les arguments de Bartolomé de Las Casas
+# Les arguments de Bartolomé de Las Casas
 
 Las Casas rejette cette conception de la conquête. Il considère que les populations indigènes sont des êtres humains rationnels, capables de gouverner leurs sociétés, de posséder des biens et de pratiquer leur propre religion.
 
 Il développe plusieurs arguments opposés à ceux de Sepúlveda.
 
-**1. Les peuples indigènes sont des êtres humains libres**
+## 1. Les peuples indigènes sont des êtres humains libres
 
 Las Casas souligne que les sociétés américaines possèdent leurs propres institutions, leurs traditions, leurs lois et leurs formes d'organisation politique. Leurs différences culturelles ne constituent pas une preuve d'infériorité naturelle.
 
 Les Amérindiens ont donc les mêmes droits fondamentaux que les autres peuples, notamment le droit à la liberté et à la propriété.
 
-**2. La guerre ne peut pas être justifiée par la différence religieuse**
+## 2. La guerre ne peut pas être justifiée par la différence religieuse
 
 Le fait de ne pas être chrétien ne constitue pas un motif légitime pour attaquer un peuple.

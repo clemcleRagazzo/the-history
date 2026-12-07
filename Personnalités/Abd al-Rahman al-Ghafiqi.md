@@ -2,7 +2,7 @@
 - **Nom complet :** Abd al-Rahman ibn Abd Allah al-Ghafiqi
 - **Nom arabe :** عبد الرحمن الغافقي
 - **Naissance :** Date et lieu inconnus
-- **Mort :** Octobre 732, lors de la [[Bataille de Poitiers]], en actuelle France
+- **Mort :** Octobre 732, lors de la [[Bataille de Poitiers (octobre 732)]], en actuelle France
 - **Fonction :** Gouverneur (wali) d'[[Al-Andalus]]
 - **Dates de gouvernement :** 721, puis de 730 à 732
 - **Dynastie :** Omeyyades (califat omeyyade)
@@ -17,7 +17,7 @@ Abd al-Rahman al-Ghafiqi est un dirigeant et chef militaire musulman dont les or
 
 Au début du VIIIe siècle, les armées omeyyades achèvent la conquête de la péninsule Ibérique, anciennement dominée par les [[Wisigoths]]. Le territoire conquis prend le nom d'[[Al-Andalus]] et devient une province du califat.
 
-En **721**, Abd al-Rahman prend la direction d'[[Al-Andalus]] après la mort du gouverneur [[Al-Samh ibn Malik al-Khawlani]], tué lors de la [[Bataille de Toulouse]]. Son gouvernement est cependant de courte durée : il est remplacé après environ un an et huit mois.
+En **721**, Abd al-Rahman prend la direction d'[[Al-Andalus]] après la mort du gouverneur [[Al-Samh ibn Malik al-Khawlani]], tué lors de la [[Bataille de Toulouse (721]]. Son gouvernement est cependant de courte durée : il est remplacé après environ un an et huit mois.
 
 Il conserve néanmoins une place importante dans l'administration et l'organisation militaire de la province.
 
@@ -41,7 +41,7 @@ Face à cette situation, [[Eudes d'Aquitaine]] se retrouve dans une position par
 
 Cette demande conduit à un rapprochement entre les deux dirigeants, qui unissent leurs forces face à l'armée omeyyade.
 
-# 4. La [[Bataille de Poitiers]] (732)
+# 4. La [[Bataille de Poitiers (octobre 732)]] (732)
 
 Après sa victoire en [[Aquitaine]], Abd al-Rahman al-Ghafiqi poursuit son avancée vers le nord. Ses troupes progressent notamment en direction de [[Poitiers]] et de [[Tours]], où se trouve la basilique Saint-Martin, un important centre religieux et un lieu particulièrement riche.
 
@@ -55,7 +55,7 @@ Au cours de la bataille, Abd al-Rahman al-Ghafiqi trouve la mort. La disparition
 
 Cette défaite marque un coup d'arrêt à cette grande expédition militaire en territoire franc. Elle renforce considérablement le prestige de Charles Martel et contribue à sa réputation de chef militaire.
 
-La bataille est restée célèbre sous plusieurs appellations : [[Bataille de Poitiers]], [[Bataille de Poitiers|Bataille de Tours]] ou encore [[Bataille de Poitiers|Bataille du Pavé des Martyrs]] dans certaines traditions musulmanes.
+La bataille est restée célèbre sous plusieurs appellations : [[Bataille de Poitiers (octobre 732)]], [[Bataille de Poitiers (octobre 732)|Bataille de Tours]] ou encore [[Bataille de Poitiers (octobre 732)|Bataille du Pavé des Martyrs]] dans certaines traditions musulmanes.
 
 # 5. Héritage et conséquences
 
@@ -67,4 +67,4 @@ Pour [[Charles Martel]], cette victoire constitue une étape majeure dans l'affi
 
 Pour [[Eudes d'Aquitaine]], l'alliance avec [[Charles Martel]] marque un tournant dans ses relations avec le pouvoir franc. Son duché perd progressivement une partie de son autonomie au profit des Pippinides.
 
-Abd al-Rahman al-Ghafiqi demeure ainsi l'un des principaux adversaires militaires de [[Charles Martel]]. Leurs noms sont durablement associés à la [[Bataille de Poitiers]], affrontement qui occupe une place importante dans l'histoire médiévale de l'Europe occidentale.
+Abd al-Rahman al-Ghafiqi demeure ainsi l'un des principaux adversaires militaires de [[Charles Martel]]. Leurs noms sont durablement associés à la [[Bataille de Poitiers (octobre 732)]], affrontement qui occupe une place importante dans l'histoire médiévale de l'Europe occidentale.

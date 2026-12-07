@@ -133,7 +133,7 @@ Napoléon souhaite reprendre l'initiative face aux puissances européennes et r�
 
 Cette prise de pouvoir est essentielle pour comprendre le traité de Lunéville : contrairement à Campo-Formio, négocié par Bonaparte en tant que général, le traité de Lunéville est conclu sous son autorité de chef de l'État.
 
-## 5. La campagne d'Italie et la [[bataille de Marengo]] (1800)
+## 5. La [[Campagne d'Italie (1796-1797)]] et la [[Bataille de Marengo (1800)]]
 
 En **1800**, Napoléon organise une nouvelle campagne militaire en Italie.
 
@@ -402,29 +402,29 @@ La France renforce ainsi sa présence dans le nord de l'Italie et consolide ses 
 
 ## À long terme (1805-1815)
 
-### Le [[Traité de Presbourg]] (1805)
+### Le [[Traité de Presbourg (26 décembre 1805)]] (1805)
 
 La paix de Lunéville ne constitue pas une garantie de stabilité durable.
 
 En 1805, l'[[Autriche]] rejoint une nouvelle coalition contre [[Napoléon Bonaparte|Napoléon 1er]].
 
-La guerre de la [[Troisième Coalition]] se termine par la victoire française d'Austerlitz, puis par le [[Traité de Presbourg]] du **26 décembre 1805**.
+La guerre de la [[Troisième Coalition]] se termine par la victoire française d'Austerlitz, puis par le [[Traité de Presbourg (26 décembre 1805)]] du **26 décembre 1805**.
 
 L'[[Autriche]] doit alors céder de nouveaux territoires et abandonner une partie de ses possessions en [[Italie]] et en [[Allemagne]].
 
-Le [[Traité de Presbourg]] prolonge ainsi les transformations territoriales déjà engagées à [[Campo-Formio]] et à [[Lunéville]].
+Le [[Traité de Presbourg (26 décembre 1805)]] prolonge ainsi les transformations territoriales déjà engagées à [[Campo-Formio]] et à [[Lunéville]].
 
 ### La disparition du [[Saint-Empire romain germanique]] (1806)
 
 Le [[Saint-Empire romain germanique]] disparaît officiellement le **6 août 1806**.
 
-Cette disparition intervient après la création de la [[Confédération du Rhin]], alliance de plusieurs États allemands placés sous la protection de [[Napoléon Bonaparte|Napoléon 1er]].
+Cette disparition intervient après la création de la [[Confédération du Rhin (1806-1813)]], alliance de plusieurs États allemands placés sous la protection de [[Napoléon Bonaparte|Napoléon 1er]].
 
 [[François II]] renonce alors à sa dignité d'empereur du Saint-Empire.
 
 Le traité de Lunéville avait déjà profondément réduit le territoire et l'influence de l'Empire, notamment avec la reconnaissance de la rive gauche du Rhin comme possession française.
 
-La réorganisation de **1803**, puis la création de la [[Confédération du Rhin]] en **1806**, achèvent de transformer son organisation politique.
+La réorganisation de **1803**, puis la création de la [[Confédération du Rhin (1806-1813)]] en **1806**, achèvent de transformer son organisation politique.
 
 ### Le [[congrès de Vienne]] (1814-1815)
 
@@ -440,7 +440,7 @@ Les États allemands qui avaient bénéficié de la redistribution de 1803 conse
 
 Le [[Saint-Empire romain germanique]], quant à lui, n'est pas rétabli.
 
-À sa place, la [[Confédération germanique]] est créée en **1815**.
+À sa place, la [[Confédération germanique (1815-1866)]] est créée en **1815**.
 
 # Importance historique
 

@@ -8,7 +8,7 @@ Cette décision remet directement en question l'autorité politique du roi.
 
 ## Pourquoi la salle du Jeu de paume ?
 
-Le 20 juin 1789, les députés découvrent que leur salle habituelle, l'hôtel des Menus-Plaisirs, est fermée et gardée par des soldats, sur ordre royal.
+Le **20 juin 1789**, les députés découvrent que leur salle habituelle, l'hôtel des Menus-Plaisirs, est fermée et gardée par des soldats, sur ordre royal.
 
 Officiellement, cette fermeture s'inscrit dans la préparation d'une séance royale. Mais elle intervient surtout dans un contexte de confrontation entre [[Louis XVI]] et la nouvelle [[Assemblée nationale]].
 

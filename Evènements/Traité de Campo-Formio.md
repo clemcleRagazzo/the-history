@@ -55,7 +55,7 @@ La [[Grande-Bretagne]] reste également en guerre contre la France.
 
 ## 1. La Révolution française et la guerre contre les monarchies européennes (1789-1795)
 
-La [[Révolution française]] de 1789 bouleverse profondément l'ordre politique européen.
+La [[Révolution française (1789-1793)]] de 1789 bouleverse profondément l'ordre politique européen.
 
 La chute de la monarchie française, l'abolition des privilèges et l'exécution de [[Louis XVI]] en **janvier 1793** inquiètent les souverains européens.
 
@@ -358,9 +358,9 @@ La République cisalpine est notamment renversée temporairement par les forces 
 
 Le traité de Campo-Formio perd alors une grande partie de sa portée politique et territoriale.
 
-### **Le [[Traité de Lunéville]] (1801)**
+### **Le [[Traité de Lunéville (1801)]] (1801)**
 
-La guerre se termine finalement par le [[Traité de Lunéville]], signé le **9 février 1801** entre la France et l'Autriche.
+La guerre se termine finalement par le [[Traité de Lunéville (1801)]], signé le **9 février 1801** entre la France et l'Autriche.
 
 Cet accord confirme notamment :
 
@@ -387,7 +387,7 @@ La réorganisation politique entreprise après [[Campo-Formio]] aboutit donc pro
 
 Les possessions obtenues par l'[[Autriche]] à [[Campo-Formio]] ne restent pas définitivement entre ses mains.
 
-En 1805, le [[Traité de Presbourg]] lui impose de céder notamment la Vénétie, l'Istrie et la Dalmatie vénitienne.
+En 1805, le [[Traité de Presbourg (26 décembre 1805)]] lui impose de céder notamment la Vénétie, l'Istrie et la Dalmatie vénitienne.
 
 Les territoires italiens changent ainsi plusieurs fois de souveraineté au cours des guerres napoléoniennes.
 
@@ -427,4 +427,4 @@ Il illustre plusieurs phénomènes historiques importants :
 
 Le traité constitue ainsi un jalon essentiel entre les guerres révolutionnaires et la construction de l'Europe napoléonienne.
 
-Il annonce également les transformations territoriales qui seront confirmées par le [[Traité de Lunéville]] en 1801, puis remaniées par le [[Traité de Presbourg]] en 1805.
+Il annonce également les transformations territoriales qui seront confirmées par le [[Traité de Lunéville (1801)]] en 1801, puis remaniées par le [[Traité de Presbourg (26 décembre 1805)]] en 1805.

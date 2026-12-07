@@ -95,7 +95,7 @@ Eudes remporte une victoire militaire majeure. Il parvient à repousser une exp�
 
 **Le maintien de la présence omeyyade en Gaule :** Malgré cette défaite, les Omeyyades conservent Narbonne et plusieurs positions en Septimanie. La victoire d'[[Eudes d'Aquitaine]] ne met donc pas fin à leur présence au nord des Pyrénées.
 
-**La préparation indirecte de la [[Bataille de Poitiers]] :** Onze ans plus tard, [[Eudes d'Aquitaine]] doit de nouveau affronter une importante offensive omeyyade. Après avoir subi une défaite contre [[Abd al-Rahman al-Ghafiqi]] en 732, il sollicite cette fois l'aide de Charles Martel. La bataille de Toulouse constitue ainsi un épisode important pour comprendre les événements qui conduisent à la [[Bataille de Poitiers]].
+**La préparation indirecte de la [[Bataille de Poitiers (octobre 732)]] :** Onze ans plus tard, [[Eudes d'Aquitaine]] doit de nouveau affronter une importante offensive omeyyade. Après avoir subi une défaite contre [[Abd al-Rahman al-Ghafiqi]] en 732, il sollicite cette fois l'aide de Charles Martel. La bataille de Toulouse constitue ainsi un épisode important pour comprendre les événements qui conduisent à la [[Bataille de Poitiers (octobre 732)]].
 
 ## Une victoire oubliée derrière celle de Poitiers
 

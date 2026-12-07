@@ -35,13 +35,13 @@ Toutefois, les relations avec [[Charles Martel]] restent conflictuelles. Les deu
 
 Eudes doit également faire face à une nouvelle menace : l'expansion des forces musulmanes d'Al-Andalus, qui franchissent les Pyrénées et progressent dans le sud de la Gaule.
 
-# 3. La victoire de la [[Bataille de Toulouse]] (721)
+# 3. La victoire de la [[Bataille de Toulouse (721]] (721)
 
 En **721**, Eudes doit faire face à une importante offensive musulmane. Une armée omeyyade, dirigée par le gouverneur d'[[Al-Andalus]], **[[Al-Samh ibn Malik al-Khawlani]]**, franchit les Pyrénées et vient assiéger Toulouse.
 
 Eudes rassemble alors ses troupes aquitaines et organise la défense de la ville. Il parvient à surprendre l'armée assiégeante et remporte une victoire importante. [[Al-Samh ibn Malik al-Khawlani]] est tué au cours des combats et les forces musulmanes sont contraintes de battre en retraite.
 
-Cette victoire, connue sous le nom de **[[Bataille de Toulouse]] (721)**, constitue un succès militaire majeur pour Eudes. Elle permet de préserver temporairement l'Aquitaine face à l'expansion omeyyade.
+Cette victoire, connue sous le nom de **[[Bataille de Toulouse (721]] (721)**, constitue un succès militaire majeur pour Eudes. Elle permet de préserver temporairement l'Aquitaine face à l'expansion omeyyade.
 
 Eudes fait également connaître sa victoire au pape Grégoire II, qui lui avait envoyé des objets bénis en signe de soutien.
 
@@ -59,13 +59,13 @@ En **732**, une armée omeyyade dirigée par **[[Abd al-Rahman al-Ghafiqi]]**, g
 
 Face à cette menace, il décide de solliciter l'aide de son ancien adversaire, [[Charles Martel]].
 
-Les deux hommes unissent alors leurs forces pour affronter l'armée omeyyade. En octobre 732, les Francs remportent la **[[Bataille de Poitiers]]**, également appelée bataille de Tours. [[Abd al-Rahman al-Ghafiqi]] est tué et son armée se retire.
+Les deux hommes unissent alors leurs forces pour affronter l'armée omeyyade. En octobre 732, les Francs remportent la **[[Bataille de Poitiers (octobre 732)]]**, également appelée bataille de Tours. [[Abd al-Rahman al-Ghafiqi]] est tué et son armée se retire.
 
 Cette victoire renforce considérablement la position de [[Charles Martel]], dont l'influence s'étend désormais davantage vers le sud
 
 # 5. La fin de son règne et l'affirmation des Francs (732–735)
 
-Après la [[Bataille de Poitiers]], Eudes conserve son titre de duc, mais sa position politique est fragilisée. L'intervention de [[Charles Martel]] en [[Aquitaine]] marque une étape supplémentaire dans la progression de l'autorité franque vers le sud.
+Après la [[Bataille de Poitiers (octobre 732)]], Eudes conserve son titre de duc, mais sa position politique est fragilisée. L'intervention de [[Charles Martel]] en [[Aquitaine]] marque une étape supplémentaire dans la progression de l'autorité franque vers le sud.
 
 En **735**, Eudes meurt. Son décès ouvre une nouvelle période de tensions entre les Aquitains et les Francs.
 
@@ -79,7 +79,7 @@ La soumission reste fragile : les descendants d'Eudes poursuivront les conflits 
 
 Eudes d'Aquitaine aura gouverné pendant plusieurs décennies un territoire qui cherche à préserver son autonomie face aux royaumes francs.
 
-Il est notamment connu pour sa victoire contre les Omeyyades lors de la [[Bataille de Toulouse]] en **721**, plusieurs années avant la célèbre [[Bataille de Poitiers]].
+Il est notamment connu pour sa victoire contre les Omeyyades lors de la [[Bataille de Toulouse (721]] en **721**, plusieurs années avant la célèbre [[Bataille de Poitiers (octobre 732)]].
 
 Son alliance avec Charles Martel en **732** illustre les rivalités politiques de l'époque : malgré leurs conflits territoriaux, les deux dirigeants sont capables de s'unir face à une menace commune.
 

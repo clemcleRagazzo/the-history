@@ -18,7 +18,7 @@ Face à l'impossibilité de résoudre la crise, [[Louis XVI]] convoque les [[Ét
 
 # Introduction
 
-Je pense qu'on peut dire que la [[Révolution française]] commence avec les [[États généraux de 1789]], convoqués pour résoudre le problème de faillite financière du [[Royaume de France]].
+Je pense qu'on peut dire que la [[Révolution française (1789-1793)]] commence avec les [[États généraux de 1789]], convoqués pour résoudre le problème de faillite financière du [[Royaume de France]].
 
 [[États généraux de 1789]]
-[[Serment du jeu de paume]]
+[[Serment du jeu de paume (17 juin 1789)]]

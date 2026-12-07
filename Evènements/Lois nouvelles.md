@@ -98,7 +98,7 @@ Elles montrent également les limites du pouvoir royal : malgré son autorité t
 
 Le maintien des encomiendas illustre cette contradiction. La Couronne affirme vouloir protéger les populations indigènes, mais elle doit composer avec les intérêts économiques et politiques des colons dont dépend en partie la stabilité de son empire.
 
-Les Lois nouvelles participent enfin à un débat plus large sur la légitimité de la conquête. Elles s'inscrivent dans le contexte intellectuel et religieux qui conduit à la [[Controverse de Valladolid]] de 1550-1551, où s'affrontent notamment [[Bartolomé de Las Casas]] et [[Juan Ginés de Sepúlveda]].
+Les Lois nouvelles participent enfin à un débat plus large sur la légitimité de la conquête. Elles s'inscrivent dans le contexte intellectuel et religieux qui conduit à la [[Controverse de Valladolid (1550-1551)]] de 1550-1551, où s'affrontent notamment [[Bartolomé de Las Casas]] et [[Juan Ginés de Sepúlveda]].
 
 **Les Lois nouvelles représentent une tentative majeure de limiter les abus de la colonisation espagnole. Mais elles révèlent aussi qu'une réforme juridique ne suffit pas lorsque les intérêts économiques et les rapports de force locaux s'opposent à son application.**
 

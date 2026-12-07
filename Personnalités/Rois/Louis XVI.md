@@ -16,7 +16,7 @@ Louis XVI devient roi de France en 1774, à l'âge de 19 ans, après la mort de 
 
 Il tente de moderniser le royaume en mettant en place plusieurs réformes économiques et fiscales, notamment avec l'aide de ministres comme [[Turgot]] et [[Necker]]. Cependant, ces réformes rencontrent une forte opposition de la noblesse et des privilégiés.
 
-En 1789, la crise financière et les tensions sociales provoquent la [[Révolution française]]. Les États généraux sont convoqués et la monarchie absolue est progressivement remise en cause. Louis XVI accepte d'abord une monarchie constitutionnelle, mais ses relations avec les révolutionnaires se détériorent, notamment après sa tentative de fuite à Varennes en 1791.
+En 1789, la crise financière et les tensions sociales provoquent la [[Révolution française (1789-1793)]]. Les États généraux sont convoqués et la monarchie absolue est progressivement remise en cause. Louis XVI accepte d'abord une monarchie constitutionnelle, mais ses relations avec les révolutionnaires se détériorent, notamment après sa tentative de fuite à Varennes en 1791.
 
 Le 10 août 1792, la monarchie est renversée et Louis XVI est emprisonné. Il est jugé pour trahison par la Convention nationale, puis condamné à mort.
 

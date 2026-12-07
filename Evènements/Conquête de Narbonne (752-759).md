@@ -15,7 +15,7 @@
 
 Au début du VIIIe siècle, les armées musulmanes venues d'Afrique du Nord entreprennent la conquête de la péninsule Ibérique. Après avoir renversé le royaume wisigothique, elles poursuivent leur progression vers le nord des Pyrénées.
 
-En **719**, les troupes musulmanes dirigées par [[Al-Samh ibn Malik al-Khawlani]] s'emparent de [[Narbonne]], alors l'une des principales villes de l'ancienne Gaule wisigothique, lors de la [[Prise de Narbonne]].
+En **719**, les troupes musulmanes dirigées par [[Al-Samh ibn Malik al-Khawlani]] s'emparent de [[Narbonne]], alors l'une des principales villes de l'ancienne Gaule wisigothique, lors de la [[Prise de Narbonne (719-720)]].
 
 La ville devient un important centre de pouvoir musulman en [[Septimanie]], région correspondant approximativement au [[Languedoc]] actuel. Elle constitue également une base stratégique pour les expéditions militaires vers le nord.
 
@@ -27,7 +27,7 @@ La présence musulmane au nord des Pyrénées ne se limite donc pas à des incur
 
 À partir des années 720, [[Charles Martel]] cherche à contenir l'expansion musulmane dans le sud du royaume franc.
 
-La victoire de la [[Bataille de Poitiers]] en **732** constitue un événement important dans cette lutte, mais elle ne met pas fin à la présence musulmane en [[Septimanie]].
+La victoire de la [[Bataille de Poitiers (octobre 732)]] en **732** constitue un événement important dans cette lutte, mais elle ne met pas fin à la présence musulmane en [[Septimanie]].
 
 En **737**, [[Charles Martel]] entreprend une nouvelle campagne militaire dans le sud de la Gaule. Il reprend notamment Avignon, puis progresse en direction de [[Narbonne]].
 

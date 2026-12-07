@@ -1,3 +1,31 @@
+---
+aliases:
+  - Campagne de 1805
+  - Campagne de la Troisième Coalition
+---
+# Informations générales
+
+- **Nom :** Campagne d'Austerlitz
+- **Autre appellation :** Campagne de 1805 / Campagne de la Troisième Coalition
+- **Période :** Septembre – décembre 1805
+- **Théâtre des opérations :** Europe centrale, principalement l'Allemagne, l'Autriche et la Moravie
+- **Belligérants :**
+    - Empire français et ses alliés (Bavière, Wurtemberg, Bade)
+    - Empire d'Autriche et Empire russe
+- **Coalition adverse :** [[Troisième Coalition]]
+- **Commandants français :** [[Napoléon Bonaparte]], [[Louis-Alexandre Berthier]], [[Joachim Murat]], [[Jean-de-Dieu Soult]], [[Michel Ney]], [[Jean Lannes]].
+- **Commandants alliés :** Mikhaïl Koutouzov, [[Alexandre Ier de Russie]], [[François II d'Autriche]], [[Karl Mack von Leiberich]].
+- **Forces françaises :** Grande Armée
+- **Principales opérations :** [[Campagne d'Allemagne]], [[encerclement d'Ulm]], [[prise de Vienne (novembre 1805)]], [[Bataille d'Austerlitz (2 décembre 1805)]].
+- **Bataille décisive :** [[Bataille d'Austerlitz (2 décembre 1805)]].
+- **Issue :** Victoire décisive de l'[[Empire français]].
+- **Conséquences principales :**
+    - Capitulation de l'Autriche et signature du [[Traité de Presbourg (26 décembre 1805)]].
+    - Retrait de l'Autriche de la Troisième Coalition.
+    - Renforcement de la domination française en Europe centrale.
+    - Affaiblissement durable du [[Saint-Empire romain germanique]], qui disparaît en 1806.
+    - Renforcement du prestige militaire et politique de Napoléon Bonaparte.
+
 ## Le camp de Boulogne et le projet d'invasion de l'Angleterre
 
 Depuis plusieurs années, Napoléon prépare une invasion du Royaume-Uni.
@@ -19,13 +47,13 @@ Ce déplacement est remarquable : les troupes françaises, initialement prépar�
 [[Napoléon Bonaparte]] vient de transformer une armée destinée à envahir l'[[Angleterre]] en une immense machine de guerre continentale.
 
 
-## La campagne d'Allemagne et l'encerclement d'Ulm (septembre-octobre 1805)
+## La [[campagne d'Allemagne]] et l'[[encerclement d'Ulm]] (septembre-octobre 1805)
 
-Le 10 septembre 1805, les Autrichiens envahissent la Bavière, alliée de la France.
+Le **10 septembre 1805**, les Autrichiens envahissent la Bavière, alliée de la France.
 
-L'armée autrichienne, commandée par le général Karl Mack von Leiberich, espère prendre l'initiative et empêcher les Français d'intervenir efficacement.
+L'armée autrichienne, commandée par le général [[Karl Mack von Leiberich]], espère prendre l'initiative et empêcher les Français d'intervenir efficacement.
 
-Mais Napoléon réagit rapidement.
+Mais Napoléon Bonaparte réagit rapidement.
 
 Au lieu de foncer directement vers les positions autrichiennes, il organise une vaste manœuvre d'enveloppement. Ses corps d'armée franchissent le Rhin puis progressent vers le Danube, en contournant les forces de Mack.
 
@@ -35,7 +63,7 @@ Les Français remportent plusieurs engagements, notamment à Wertingen, Günzbur
 
 Mack se retrouve progressivement enfermé dans Ulm, avec une grande partie de son armée.
 
-Le 20 octobre 1805, après avoir perdu l'essentiel de ses possibilités de manœuvre, le général autrichien capitule.
+Le **20 octobre 1805**, après avoir perdu l'essentiel de ses possibilités de manœuvre, le général autrichien capitule.
 
 Environ **25 000 à 27 000 soldats autrichiens** sont faits prisonniers lors de la capitulation et des opérations associées.
 
@@ -43,7 +71,7 @@ La victoire est considérable : Napoléon vient de neutraliser une armée entiè
 
 L'empereur français peut désormais marcher vers Vienne.
 
-## La prise de Vienne (novembre 1805)
+## La [[prise de Vienne (novembre 1805)]]
 
 Le **13 novembre 1805**, les troupes françaises entrent dans [[Vienne]], capitale de l'[[Empire d'Autriche]].
 
@@ -59,9 +87,9 @@ Les Russes et les Autrichiens se regroupent progressivement en Moravie, dans la 
 
 Les deux camps se rapprochent d'un affrontement majeur.
 
-### **Une situation dangereuse pour Napoléon**
+## Une situation dangereuse pour [[Napoléon Bonaparte|Napoléon 1er]]
 
-Malgré ses victoires, Napoléon n'est pas dans une situation aussi confortable qu'on pourrait le croire.
+Malgré ses victoires, [[Napoléon Bonaparte|Napoléon 1er]] n'est pas dans une situation aussi confortable qu'on pourrait le croire.
 
 Ses lignes de communication sont étirées. Ses soldats ont parcouru des centaines de kilomètres et les difficultés de ravitaillement commencent à se faire sentir.
 
@@ -73,4 +101,4 @@ Il a besoin de détruire la capacité militaire austro-russe avant que ses adver
 
 C'est dans cette situation qu'il décide de provoquer les Alliés en leur donnant l'impression que l'armée française est vulnérable.
 
-Cette décision va jouer un rôle fondamental dans la bataille d'Austerlitz.
+Cette décision va jouer un rôle fondamental dans la [[Bataille d'Austerlitz (2 décembre 1805)]].
