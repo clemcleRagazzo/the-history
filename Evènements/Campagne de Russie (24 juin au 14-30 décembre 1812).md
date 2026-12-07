@@ -12,7 +12,7 @@
 - **Commandants russes :** [[Alexandre Ier de Russie]], [[Mikhaïl Barclay de Tolly]], [[Piotr Ivanovitch Bagration]], [[Mikhaïl Koutouzov]], [[Mikhaïl Miloradovitch]], [[Matveï Platov]].
 - **Forces françaises :** Grande Armée.
 - **Principales opérations :** Franchissement du Niémen, campagne de Lituanie et de Biélorussie, [[Bataille de Smolensk (16-18 août 1812)]] et de la [[Bataille de la Moskova (7 septembre 1812)]], prise de Moscou, retraite de Russie, franchissement de la Bérézina.
-- **Bataille décisive :** Aucune victoire décisive française. La [[bataille de la Moskova (7 septembre 1812)]] constitue le principal affrontement de la campagne.
+- **Bataille décisive :** Aucune victoire décisive française. La [[Bataille de la Moskova (7 septembre 1812)]] constitue le principal affrontement de la campagne.
 - **Issue :** Défaite stratégique de l'Empire français et destruction d'une grande partie de la Grande Armée.
 - **Conséquences principales :**
     - Destruction d'une grande partie des effectifs de la Grande Armée.
