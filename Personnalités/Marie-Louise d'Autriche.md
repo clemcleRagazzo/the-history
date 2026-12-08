@@ -101,7 +101,7 @@ Après son abdication, Napoléon Ier est exilé sur l'[[île d'Elbe]], en Médit
 
 Elle retrouve alors son père, [[François Ier d'Autriche]], tandis que leur enfant demeure à la cour impériale de Vienne. Les autorités autrichiennes lui attribuent le comte [[Adam Albert de Neipperg]], général autrichien chargé de l'accompagner durant son séjour. Leur relation évolue progressivement et devient amoureuse. Malgré plusieurs échanges et les demandes de Napoléon pour qu'elle le rejoigne à l'île d'Elbe, Marie-Louise ne quitte pas l'Autriche. 
 
-En 1815, lorsque Napoléon revient en France pour reprendre le pouvoir durant les [[Cent-Jours]], elle ne le rejoint toujours pas et reste auprès de son fils à Vienne. Après la défaite française à la [[Bataille de Waterloo (18 juin 1805)]], et la seconde abdication de Napoléon, leur séparation devient définitive. Napoléon part en exil sur l'[[île de Sainte-Hélène]], tandis que Marie-Louise conserve la garde de leur fils, qui grandit sous la tutelle de la cour autrichienne. Napoléon ne reverra ni son épouse ni son fils.
+En 1815, lorsque Napoléon revient en France pour reprendre le pouvoir durant les [[Cent-Jours (1815)]], elle ne le rejoint toujours pas et reste auprès de son fils à Vienne. Après la défaite française à la [[Bataille de Waterloo (18 juin 1805)]], et la seconde abdication de Napoléon, leur séparation devient définitive. Napoléon part en exil sur l'[[île de Sainte-Hélène]], tandis que Marie-Louise conserve la garde de leur fils, qui grandit sous la tutelle de la cour autrichienne. Napoléon ne reverra ni son épouse ni son fils.
 
 Marie-Louise d'Autriche souhaite initialement retrouver son époux et envisage même de le rejoindre dans son exil. [[Napoléon Bonaparte|Napoléon 1er]] lui demande cependant de retourner auprès de sa famille en Autriche, espérant qu'elle pourra contribuer à préserver ses intérêts et ceux de leur fils.
 
@@ -111,15 +111,15 @@ Pour accompagner Marie-Louise d'Autriche, les autorités autrichiennes lui attri
 
 Leur relation évolue progressivement vers une histoire amoureuse. Marie-Louise d'Autriche abandonne finalement son projet de retrouver Napoléon.
 
-En mars 1815, [[Napoléon Bonaparte|Napoléon 1er]] quitte l'[[île d'Elbe]] et revient en [[France]]. Il reprend le pouvoir pendant la période des [[Cent-Jours]].
+En mars 1815, [[Napoléon Bonaparte|Napoléon 1er]] quitte l'[[île d'Elbe]] et revient en [[France]]. Il reprend le pouvoir pendant la période des [[Cent-Jours (1815)]].
 
 Marie-Louise d'Autriche ne le rejoint pas et demeure en Autriche avec son fils.
 
-La défaite française à la [[Bataille de Waterloo]], le 18 juin 1815, met définitivement fin aux ambitions impériales de Napoléon.
+La défaite française à la [[Bataille de Waterloo (18 juin 1805)]], le 18 juin 1815, met définitivement fin aux ambitions impériales de Napoléon.
 
-## 6. Le [[congrès de Vienne]] et le [[duché de Parme]] (1814-1816)
+## 6. Le [[Congrès de Vienne (1814-1815)]] et le [[duché de Parme]] (1814-1816)
 
-Après la chute de [[Napoléon Bonaparte|Napoléon 1er]], les grandes puissances européennes se réunissent lors du [[Congrès de Vienne]], entre 1814 et 1815.
+Après la chute de [[Napoléon Bonaparte|Napoléon 1er]], les grandes puissances européennes se réunissent lors du [[Congrès de Vienne (1814-1815)]], entre 1814 et 1815.
 
 L'objectif est de réorganiser l'Europe après les guerres napoléoniennes et de rétablir un équilibre entre les grandes monarchies.
 
@@ -209,6 +209,6 @@ Le **17 décembre 1847**, Marie-Louise d'Autriche meurt à Parme, à l'âge de 5
 
 Sa dépouille est transférée à [[Vienne]], où elle est inhumée dans la crypte impériale des Capucins, nécropole traditionnelle de la maison de Habsbourg.
 
-Après sa mort, le duché de Parme revient à la maison de Bourbon-Parme, conformément aux dispositions territoriales du [[Congrès de Vienne]].
+Après sa mort, le duché de Parme revient à la maison de Bourbon-Parme, conformément aux dispositions territoriales du [[Congrès de Vienne (1814-1815)]].
 
 Son règne prend ainsi fin après plus de trente années passées à la tête de cette principauté italienne.

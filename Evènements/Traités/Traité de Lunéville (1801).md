@@ -80,7 +80,7 @@ En 1798, plusieurs puissances européennes s'allient contre la République fran�
 
 La Deuxième Coalition rassemble principalement :
 
-- Le [[Royaume-Uni]], dirigé par [[George III]].
+- Le [[Royaume-Uni]], dirigé par [[George III d'Angleterre]].
 - L'[[Empire d'Autriche]], dirigé par [[François II]].
 - L'[[Empire russe]], dirigé par [[Paul Ier]], puis [[Alexandre Ier]].
 - Le [[royaume de Naples]].
@@ -426,7 +426,7 @@ Le traité de Lunéville avait déjà profondément réduit le territoire et l'i
 
 La réorganisation de **1803**, puis la création de la [[Confédération du Rhin (1806-1813)]] en **1806**, achèvent de transformer son organisation politique.
 
-### Le [[congrès de Vienne]] (1814-1815)
+### Le [[Congrès de Vienne (1814-1815)]] (1814-1815)
 
 Après la chute de [[Napoléon Bonaparte|Napoléon 1er]], les grandes puissances européennes se réunissent au congrès de Vienne afin de réorganiser le continent.
 

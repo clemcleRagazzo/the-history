@@ -17,7 +17,7 @@ Abd al-Rahman al-Ghafiqi est un dirigeant et chef militaire musulman dont les or
 
 Au début du VIIIe siècle, les armées omeyyades achèvent la conquête de la péninsule Ibérique, anciennement dominée par les [[Wisigoths]]. Le territoire conquis prend le nom d'[[Al-Andalus]] et devient une province du califat.
 
-En **721**, Abd al-Rahman prend la direction d'[[Al-Andalus]] après la mort du gouverneur [[Al-Samh ibn Malik al-Khawlani]], tué lors de la [[Bataille de Toulouse (721]]. Son gouvernement est cependant de courte durée : il est remplacé après environ un an et huit mois.
+En **721**, Abd al-Rahman prend la direction d'[[Al-Andalus]] après la mort du gouverneur [[Al-Samh ibn Malik al-Khawlani]], tué lors de la [[Bataille de Toulouse (721)]]. Son gouvernement est cependant de courte durée : il est remplacé après environ un an et huit mois.
 
 Il conserve néanmoins une place importante dans l'administration et l'organisation militaire de la province.
 

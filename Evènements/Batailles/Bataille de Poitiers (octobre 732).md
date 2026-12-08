@@ -22,7 +22,7 @@ En 711, les forces musulmanes franchissent le [[détroit de Gibraltar]] et entre
 
 Les campagnes militaires se poursuivent au-delà des Pyrénées. En **719**, les forces omeyyades s'emparent de [[Narbonne]], ancienne cité wisigothique située en Septimanie. C'est la [[Prise de Narbonne (719-720)]], en **719**. La ville devient un important point d'appui militaire pour leurs opérations en Gaule. La région, qui comprend notamment [[Carcassonne]], [[Nîmes]] et [[Béziers]], constitue désormais une zone stratégique pour poursuivre les incursions vers le nord.
 
-En **721**, le gouverneur omeyyade [[Al-Samh ibn Malik al-Khawlani]] lance une expédition contre l'Aquitaine et met le siège devant [[Toulouse]]. La ville est défendue par le duc [[Eudes d'Aquitaine]], qui rassemble des troupes et parvient à surprendre l'armée assiégeante. Les forces musulmanes subissent une lourde défaite et Al-Samh trouve la mort pendant les combats. C'est la [[Bataille de Toulouse (721]].
+En **721**, le gouverneur omeyyade [[Al-Samh ibn Malik al-Khawlani]] lance une expédition contre l'Aquitaine et met le siège devant [[Toulouse]]. La ville est défendue par le duc [[Eudes d'Aquitaine]], qui rassemble des troupes et parvient à surprendre l'armée assiégeante. Les forces musulmanes subissent une lourde défaite et Al-Samh trouve la mort pendant les combats. C'est la [[Bataille de Toulouse (721)]].
 
 Cette victoire constitue un coup d'arrêt important à l'expansion omeyyade en Aquitaine. Elle ne met cependant pas fin aux incursions en Gaule.
 

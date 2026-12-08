@@ -158,7 +158,7 @@ En 1806, la [[Prusse]] entre à son tour en guerre contre la France. Napoléon r
 
 Il poursuit ensuite les forces russes vers l'est. Après des combats particulièrement difficiles à [[Eylau]] en février 1807, il remporte une victoire décisive à [[Friedland]] en juin.
 
-Le [[Traité de Tilsit (7 juillet 1807)]], signé avec le tsar [[Alexandre Ier de Russie]], met temporairement fin aux hostilités entre la [[France]] et la [[Russie]].
+Le [[Traité de Tilsit (7 et 9 juillet 1807)]], signé avec le tsar [[Alexandre Ier de Russie]], met temporairement fin aux hostilités entre la [[France]] et la [[Russie]].
 
 À cette époque, Napoléon Bonaparte domine une grande partie de l'Europe continentale. Plusieurs territoires sont directement intégrés à l'Empire ou confiés à des membres de sa famille.
 
@@ -240,7 +240,7 @@ La chute de l'Empire marque également un effondrement dans la vie personnelle d
 
 Napoléon doit ainsi affronter ses dernières années sans celle qu'il avait choisie pour partager son trône, ni l'enfant qu'il destinait à lui succéder. Cette solitude donne une dimension particulièrement tragique à la fin de son parcours : après avoir cherché à maîtriser le destin de l'Europe, il ne parvient même plus à préserver sa propre famille.
 
-## 11. Les [[Cent-Jours]] et la [[Bataille de Waterloo (18 juin 1805)]]
+## 11. Les [[Cent-Jours (1815)]] et la [[Bataille de Waterloo (18 juin 1805)]]
 
 L'exil de [[Napoléon 1er]] ne dure pas longtemps.
 
@@ -248,11 +248,11 @@ Le **1er mars 1815**, il débarque dans le sud de la France avec quelques centai
 
 Il entre à Paris le **20 mars 1815**, tandis que [[Louis XVIII]] fuit le pays.
 
-Cette période est connue sous le nom des [[Cent-Jours]].
+Cette période est connue sous le nom des [[Cent-Jours (1815)]].
 
 Les puissances européennes refusent son retour et forment une nouvelle coalition. Napoléon Bonaparte décide alors de prendre l'initiative en attaquant les armées britanniques et prussiennes présentes en Belgique.
 
-Le **16 juin 1815**, il remporte la [[Bataille de Ligny]] contre les Prussiens, mais ne parvient pas à détruire complètement leur armée.
+Le **16 juin 1815**, il remporte la [[Bataille de Ligny (16 juin 1815)]] contre les Prussiens, mais ne parvient pas à détruire complètement leur armée.
 
 Deux jours plus tard, le 18 juin, il affronte les Britanniques et leurs alliés à la [[Bataille de Waterloo (18 juin 1805)]].
 

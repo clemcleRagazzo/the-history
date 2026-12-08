@@ -53,7 +53,7 @@ La [[Grande-Bretagne]] reste également en guerre contre la France.
 
 # **Contexte historique**
 
-## 1. La Révolution française et la guerre contre les monarchies européennes (1789-1795)
+## 1. La [[Révolution française (1789-1793)]] et la guerre contre les monarchies européennes (1789-1795)
 
 La [[Révolution française (1789-1793)]] de 1789 bouleverse profondément l'ordre politique européen.
 

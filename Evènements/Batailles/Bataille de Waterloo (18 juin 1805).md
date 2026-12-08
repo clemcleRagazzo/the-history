@@ -51,7 +51,7 @@ Une nouvelle alliance se constitue : la **[[Septième Coalition]]**.
 
 Elle rassemble principalement :
 
-- **Le Royaume-Uni :** dirigé par le prince régent [[George IV]], il finance et soutient militairement la coalition.
+- **Le Royaume-Uni :** dirigé par le prince régent [[George IV de Grande Bretagne]], il finance et soutient militairement la coalition.
 - **Le royaume de Prusse :** dirigé par le roi [[Frédéric-Guillaume III]], il souhaite mettre définitivement fin à la puissance militaire française.
 - **L'Empire d'Autriche :** dirigé par [[François Ier d'Autriche]], il refuse le retour de [[Napoléon Bonaparte|Napoléon 1er]].
 - **L'Empire russe :** dirigé par [[Alexandre Ier]], il participe également à la mobilisation contre la France.
@@ -175,7 +175,7 @@ Le Ier corps de [[Jean-Baptiste Drouet d'Erlon]], qui aurait pu intervenir dans 
 
 Cette confusion prive les Français d'un renfort potentiellement important.
 
-## 3. La [[Bataille de Ligny]] : Napoléon bat les Prussiens (16 juin 1815)
+## 3. La [[Bataille de Ligny (16 juin 1815)]] : Napoléon bat les Prussiens (16 juin 1815)
 
 Pendant que Ney combat aux Quatre-Bras, Napoléon dirige personnellement l'attaque contre l'armée prussienne de [[Gebhard Leberecht von Blücher]].
 
@@ -558,7 +558,7 @@ Mais à Waterloo, plusieurs éléments se retournent contre lui.
 
 - **La division des armées :** les Français n'ont pas réussi à empêcher les armées de Wellington et de Blücher de coopérer.
 - **La résistance alliée :** [[Arthur Wellesley|Wellington]] a organisé une défense capable de résister pendant plusieurs heures aux attaques françaises.
-- **L'intervention prussienne :** [[Gebhard Leberecht von Blücher]] a réussi à rejoindre le champ de bataille malgré sa défaite à [[Bataille de Ligny]].
+- **L'intervention prussienne :** [[Gebhard Leberecht von Blücher]] a réussi à rejoindre le champ de bataille malgré sa défaite à [[Bataille de Ligny (16 juin 1815)]].
 - **L'engagement de la Garde impériale :** la dernière offensive française n'a pas réussi à briser les lignes alliées.
 - **Les difficultés de commandement :** les ordres contradictoires et les problèmes de coordination ont limité l'efficacité de plusieurs unités françaises.
 

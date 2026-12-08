@@ -80,7 +80,7 @@ La Révolution haïtienne se déroule pendant une période de bouleversements po
 
 ### Au Royaume-Uni
 
-**[[George III]] (1738 – 1820)**
+**[[George III d'Angleterre]] (1738 – 1820)**
 
 - Roi de Grande-Bretagne de 1760 à 1820.
 - Son pays cherche à profiter des troubles de Saint-Domingue pour affaiblir la France.

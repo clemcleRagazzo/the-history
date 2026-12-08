@@ -5,7 +5,7 @@
 - **Période :** Juin – décembre 1812
 - **Théâtre des opérations :** Europe orientale, principalement le [[Grand-Duché de Varsovie]], la Lituanie, la Biélorussie et la Russie occidentale.
 - **Belligérants :**
-    - [[Empire français]] et ses alliés (États allemands de la [[Confédération du Rhin]], [[Royaume d'Italie]], [[Royaume de Naples]], [[Duché de Varsovie]], [[Autriche]] et [[Prusse]] sous contrainte d'alliance).
+    - [[Empire français]] et ses alliés (États allemands de la [[Confédération du Rhin (1806-1813)]], [[Royaume d'Italie]], [[Royaume de Naples]], [[Duché de Varsovie]], [[Autriche]] et [[Prusse]] sous contrainte d'alliance).
     - [[Empire russe]].
 - **Coalition adverse :** Russie impériale, soutenue indirectement par le [[Royaume-Uni]] et les autres puissances opposées à [[Napoléon Bonaparte|Napoléon 1er]].
 - **Commandants français :** [[Napoléon Bonaparte|Napoléon Ier]], [[Louis-Alexandre Berthier]], [[Joachim Murat]], [[Michel Ney]], [[Louis-Nicolas Davout]], [[Eugène de Beauharnais]], [[Jérôme Bonaparte]], [[Charles Étienne Gudin]], [[Claude Victor-Perrin]].
@@ -31,7 +31,7 @@ Après les victoires françaises de 1805 et 1806, l'empereur met en place le **b
 
 Le [[Royaume-Uni]] dépend fortement de son commerce maritime. [[Napoléon Bonaparte|Napoléon 1er]] espère donc provoquer son effondrement économique en l'isolant du continent.
 
-La Russie rejoint officiellement ce dispositif après la signature du **[[Traité de Tilsit (7 juillet 1807)]]**,, qui met fin à la guerre entre les deux puissances.
+La Russie rejoint officiellement ce dispositif après la signature du **[[Traité de Tilsit (7 et 9 juillet 1807)]]**,, qui met fin à la guerre entre les deux puissances.
 
 Cependant, cette alliance reste fragile.
 

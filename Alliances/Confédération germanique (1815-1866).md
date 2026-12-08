@@ -2,7 +2,7 @@
 
 - **Nom complet :** Confédération germanique
 - **Nom allemand :** Deutscher Bund
-- **Création :** **8 juin 1815**, par l'Acte fédératif de l'Allemagne, dans le cadre du [[congrès de Vienne]]
+- **Création :** **8 juin 1815**, par l'Acte fédératif de l'Allemagne, dans le cadre du [[Congrès de Vienne (1814-1815)]]
 - **Entrée en vigueur :** 1815
 - **Disparition :** 1866
 - **Nature :** Union politique et militaire d'États allemands

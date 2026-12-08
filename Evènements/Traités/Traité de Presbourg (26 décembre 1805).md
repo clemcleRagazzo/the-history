@@ -48,7 +48,7 @@ Il prépare ainsi la disparition du [[Saint-Empire romain germanique]], qui inte
 
 ## 1. Les rivalités européennes après la Révolution française
 
-Depuis la [[Révolution française (1789-1793)]] de 1789, les monarchies européennes voient dans la France révolutionnaire, puis napoléonienne, une menace pour leur équilibre politique.
+Depuis la [[Révolution française (1789-1793)]], les monarchies européennes voient dans la France révolutionnaire, puis napoléonienne, une menace pour leur équilibre politique.
 
 Les guerres révolutionnaires opposent successivement la France à plusieurs coalitions de puissances européennes.
 
@@ -66,7 +66,7 @@ En 1805, plusieurs puissances européennes s'allient contre Napoléon.
 
 La Troisième Coalition rassemble principalement :
 
-- Le [[Royaume-Uni]], dirigé par [[George III]].
+- Le [[Royaume-Uni]], dirigé par [[George III d'Angleterre]].
 - L'[[Empire d'Autriche]], dirigé par [[François II]].
 - L'[[Empire russe]], dirigé par [[Alexandre Ier]].
 - Le royaume de Suède, qui rejoint également la coalition.

@@ -31,7 +31,7 @@ Charles Martel entretient des relations conflictuelles avec **[[Eudes d'Aquitain
 
 Les deux dirigeants s'opposent notamment sur le contrôle de l'Aquitaine et sur l'autorité que les maires du palais francs cherchent à imposer dans les territoires méridionaux.
 
-En **721**, Eudes remporte une victoire importante contre les forces omeyyades lors de la [[Bataille de Toulouse (721]], en **721**. Cette victoire renforce son prestige et son autorité dans le sud-ouest.
+En **721**, Eudes remporte une victoire importante contre les forces omeyyades lors de la [[Bataille de Toulouse (721)]], en **721**. Cette victoire renforce son prestige et son autorité dans le sud-ouest.
 
 En **731**, Charles Martel intervient militairement en Aquitaine et affaiblit la position du duc. L'année suivante, Eudes subit une défaite face aux troupes omeyyades dirigées par [[Abd al-Rahman al-Ghafiqi]], notamment autour de Bordeaux. Contraint de rechercher des alliés, il sollicite alors l'aide de Charles Martel.
 

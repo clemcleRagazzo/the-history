@@ -1,3 +1,8 @@
+---
+aliases:
+  - Confédération du Rhin
+---
+
 ## **Informations générales**
 
 - **Nom complet :** Confédération des États du Rhin
@@ -15,7 +20,7 @@
 - **Régime politique :** Confédération de monarchies et de principautés
 - **Alliance militaire :** Alliance avec l'Empire français
 - **Prédécesseur :** Saint-Empire romain germanique (pour une grande partie de ses territoires)
-- **Successeur :** Confédération germanique (1815), créée lors du congrès de Vienne
+- **Successeur :** Confédération germanique (1815), créée lors du [[Congrès de Vienne (1814-1815)]]
 
 La Confédération du Rhin est une organisation politique et militaire créée par [[Napoléon Bonaparte|Napoléon Ier]] en **1806**, après ses victoires contre les puissances européennes. Elle rassemble plusieurs États allemands placés sous sa protection et son influence.
 
@@ -119,4 +124,4 @@ Sa création provoque également la disparition du [[Saint-Empire romain germani
 - **Affaiblissement de l'[[Autriche]] et de la [[Prusse]] :** la [[France]] consolide sa position en Europe centrale et limite l'influence de ses principaux rivaux.
 - **Développement du sentiment national allemand :** la domination française contribue progressivement à faire émerger des mouvements favorables à l'unité et à l'indépendance allemandes.
 - **Disparition de la Confédération du Rhin :** après les défaites napoléoniennes, notamment lors de la [[bataille de Leipzig]] en **octobre 1813**, plusieurs membres abandonnent l'alliance française. La Confédération du Rhin cesse alors de fonctionner.
-- **Création de la [[Confédération germanique (1815-1866)]] :** en 1815, le [[congrès de Vienne]] établit une nouvelle organisation des États allemands, qui remplace la Confédération du Rhin.
+- **Création de la [[Confédération germanique (1815-1866)]] :** en 1815, le [[Congrès de Vienne (1814-1815)]] établit une nouvelle organisation des États allemands, qui remplace la Confédération du Rhin.

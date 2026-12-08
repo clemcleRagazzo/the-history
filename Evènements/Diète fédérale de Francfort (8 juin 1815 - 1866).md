@@ -29,7 +29,7 @@ Elle est chargée de coordonner les affaires politiques et militaires de la Conf
 
 ## 1. La création de la Diète fédérale
 
-Après la chute de [[Napoléon Bonaparte|Napoléon Ier]], le [[congrès de Vienne]] organise une nouvelle structure politique pour les États allemands : la [[Confédération germanique (1815-1866)]].
+Après la chute de [[Napoléon Bonaparte|Napoléon Ier]], le [[Congrès de Vienne (1814-1815)]] organise une nouvelle structure politique pour les États allemands : la [[Confédération germanique (1815-1866)]].
 
 L'Acte fédératif du **8 juin 1815** prévoit la création d'une assemblée permanente chargée de gérer les affaires communes de la Confédération.
 
