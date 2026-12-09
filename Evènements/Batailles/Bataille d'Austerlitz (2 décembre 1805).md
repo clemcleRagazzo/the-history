@@ -78,13 +78,13 @@ Le terrain présente également des étangs et des zones marécageuses au sud du
 
 Empereur des Français, 36 ans. Il commande personnellement la Grande Armée. Il a déjà remporté de nombreuses victoires en Italie, en Égypte et en Europe centrale. Il possède une excellente connaissance des opérations militaires et sait exploiter les erreurs de ses adversaires.
 
-**[[Alexandre Ier]]**
+**[[Alexandre Ier de Russie]]**
 
 Empereur de Russie, 28 ans. Il est jeune, ambitieux et profondément hostile à l'expansion française. Il accompagne personnellement son armée et entend participer à la victoire contre Napoléon. Son inexpérience militaire constitue toutefois un handicap.
 
-**[[François II]]**
+**[[François II du Saint-Empire]]**
 
-Empereur d'Autriche et dernier empereur du [[Saint-Empire romain germanique]]. Il est confronté à l'expansion française depuis plusieurs années. Il participe à la campagne, mais ne dirige pas personnellement les opérations tactiques.
+Empereur d'Autriche et dernier empereur du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]]. Il est confronté à l'expansion française depuis plusieurs années. Il participe à la campagne, mais ne dirige pas personnellement les opérations tactiques.
 
 **[[Mikhaïl Koutouzov]]**
 
@@ -434,25 +434,25 @@ L'[[Autriche]] doit également payer une importante indemnité de guerre.
 
 La [[Russie]], quant à elle, retire ses forces et poursuit la guerre contre la France à une date ultérieure.
 
-## La fin du [[Saint-Empire romain germanique]] (1806)
+## La fin du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] (1806)
 
-L'une des conséquences les plus importantes d'Austerlitz concerne le [[Saint-Empire romain germanique]].
+L'une des conséquences les plus importantes d'Austerlitz concerne le [[Saint-Empire romain germanique (2 février 962-6 août 1806)]].
 
 Cette institution politique, qui existe depuis le Moyen Âge, rassemble de nombreux territoires d'Europe centrale sous une autorité impériale théorique.
 
-[[François II]] en est le dernier empereur.
+[[François II du Saint-Empire]] en est le dernier empereur.
 
 Après sa défaite, son autorité sur les États allemands devient de plus en plus fragile.
 
 Napoléon renforce son influence sur les princes allemands et prépare une nouvelle organisation politique du territoire.
 
-Le **12 juillet 1806**, plusieurs États allemands signent l'acte de la [[Confédération du Rhin (1806-1813)]], une alliance placée sous la protection de Napoléon.
+Le **12 juillet 1806**, plusieurs États allemands signent l'acte de la [[Confédération du Rhin (12 juillet 1806-1813)]], une alliance placée sous la protection de Napoléon.
 
-Le **6 août 180**6, [[François II]] renonce officiellement à la couronne impériale du [[Saint-Empire romain germanique]].
+Le **6 août 180**6, [[François II du Saint-Empire]] renonce officiellement à la couronne impériale du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]].
 
 Cette décision marque la disparition d'une institution politique vieille de plusieurs siècles.
 
-François II conserve toutefois son titre d'empereur d'[[Autriche]], qu'il avait adopté en **1804**.
+[[François II du Saint-Empire]] conserve toutefois son titre d'empereur d'[[Autriche]], qu'il avait adopté en **1804**.
 
 ### **Le renforcement des États allemands alliés de [[Napoléon Bonaparte|Napoléon 1er]]**
 

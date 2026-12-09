@@ -12,7 +12,7 @@
 - **Présidence :** Empereur d'Autriche, [[François Ier d'Autriche]]
 - **Principales puissances :** Empire d'Autriche et royaume de Prusse
 - **Organe politique :** [[Diète fédérale de Francfort (8 juin 1815 - 1866)]]
-- **Prédécesseur :** [[Confédération du Rhin (1806-1813)]], dans le contexte de la réorganisation de l'Allemagne après la chute de Napoléon
+- **Prédécesseur :** [[Confédération du Rhin (12 juillet 1806-1813)]], dans le contexte de la réorganisation de l'Allemagne après la chute de Napoléon
 - **Successeur :** [[Confédération de l'Allemagne du Nord]] (1867), puis Empire allemand (1871)
 
 La Confédération germanique est une union politique créée en **1815** par les États allemands à la suite de la chute de [[Napoléon Bonaparte|Napoléon Ier]]. Elle est établie par le congrès de Vienne afin de réorganiser l'Europe après les guerres napoléoniennes et de garantir la sécurité des territoires allemands.
@@ -29,7 +29,7 @@ Après la défaite de [[Napoléon Bonaparte|Napoléon Ier]] en 1814-1815, les gr
 
 Leur objectif est de rétablir un équilibre politique en Europe, de restaurer les dynasties renversées et d'empêcher qu'une nouvelle puissance ne domine le continent.
 
-L'Allemagne constitue un enjeu important de ces négociations. Le [[Saint-Empire romain germanique]] ayant disparu en 1806 et la [[Confédération du Rhin (1806-1813)]] ayant été dissoute en **1813**, il devient nécessaire de définir une nouvelle organisation pour les États allemands.
+L'Allemagne constitue un enjeu important de ces négociations. Le [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] ayant disparu en 1806 et la [[Confédération du Rhin (12 juillet 1806-1813)]] ayant été dissoute en **1813**, il devient nécessaire de définir une nouvelle organisation pour les États allemands.
 
 Les puissances européennes choisissent de créer une confédération plutôt que de réunifier l'Allemagne en un seul État.
 

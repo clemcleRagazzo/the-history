@@ -40,7 +40,7 @@ L'anecdote possède également un aspect particulièrement intéressant : la pai
 
 Les hommes brûlent donc une partie de leur propre confort pour célébrer leur empereur.
 
-Le peintre et officier Louis-François Lejeune, présent pendant la campagne, a notamment rapporté le caractère exceptionnel de cette illumination.
+Le peintre et officier [[Louis-François Lejeune]], présent pendant la campagne, a notamment rapporté le caractère exceptionnel de cette illumination.
 
 **La réaction des Alliés :** depuis leurs positions, les Austro-Russes aperçoivent les lumières françaises. Selon certains récits, ils interprètent d'abord ces illuminations comme le signe d'un incendie ou d'un départ imminent des Français. Ils pensent que les français brûlent leurs camps. D'autres comprennent qu'il s'agit d'une célébration.
 

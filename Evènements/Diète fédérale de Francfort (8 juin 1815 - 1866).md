@@ -59,8 +59,8 @@ La Diète fédérale de Francfort fonctionne donc davantage comme un congrès di
 
 La Diète possède deux modalités principales de réunion :
 
-- **Le Conseil restreint (****_Engerer Rat_****) :** composé de 17 voix, il traite les affaires courantes et prépare les décisions importantes.
-- **L'Assemblée plénière (****_Plenum_****) :** elle rassemble les représentants de tous les États et intervient notamment pour les décisions fondamentales, les questions militaires et l'admission de nouveaux membres.
+- **Le Conseil restreint (**_Engerer Rat_**) :** composé de 17 voix, il traite les affaires courantes et prépare les décisions importantes.
+- **L'Assemblée plénière (**_Plenum_**) :** elle rassemble les représentants de tous les États et intervient notamment pour les décisions fondamentales, les questions militaires et l'admission de nouveaux membres.
 
 Les voix ne sont pas réparties de manière strictement égale : les grands États disposent de davantage de poids dans certaines décisions.
 

@@ -27,7 +27,7 @@ aliases:
 
 Après ses victoires contre l'Autriche, la Prusse et la Russie, [[Napoléon Bonaparte|Napoléon 1er]] domine une grande partie de l'Europe continentale.
 
-La [[Confédération du Rhin (1806-1813)]] rassemble plusieurs États allemands sous son influence. L'Italie est également largement contrôlée par des souverains liés à l'Empire français.
+La [[Confédération du Rhin (12 juillet 1806-1813)]] rassemble plusieurs États allemands sous son influence. L'Italie est également largement contrôlée par des souverains liés à l'Empire français.
 
 En 1807, après sa victoire contre la Russie à [[Friedland (1807)]], Napoléon rencontre l'empereur russe [[Alexandre Ier]] lors des [[Traités de Tilsit (1807)]].
 
@@ -53,7 +53,7 @@ Napoléon considère cette attitude comme une remise en cause de son autorité e
 
 D'autres tensions aggravent la situation :
 
-- Le mariage de Napoléon avec [[Marie-Louise d'Autriche]] en **1810** éloigne davantage la France de la Russie.
+- Le mariage de Napoléon avec [[Marie-Louise d'Autriche (12 décembre 1791-17 décembre 1847)]] en **1810** éloigne davantage la France de la Russie.
 - L'influence française sur le [[duché de Varsovie]] inquiète les Russes, qui craignent une reconstitution de la Pologne à leurs dépens.
 - Les deux empires renforcent progressivement leurs armées à proximité de leurs frontières.
 

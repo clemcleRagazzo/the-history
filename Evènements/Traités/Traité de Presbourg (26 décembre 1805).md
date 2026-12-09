@@ -1,8 +1,8 @@
-Le traité de Presbourg, signé le **26 décembre 1805**, est un accord de paix conclu entre l'[[Empire français]] de [[Napoléon Bonaparte]] et l'[[Empire d'Autriche]] de [[François II]], à la suite de la victoire française lors de la guerre de la [[Troisième Coalition]].
+Le traité de Presbourg, signé le **26 décembre 1805**, est un accord de paix conclu entre l'[[Empire français]] de [[Napoléon Bonaparte]] et l'[[Empire d'Autriche]] de [[François II du Saint-Empire]], à la suite de la victoire française lors de la guerre de la [[Troisième Coalition]].
 
-Il marque un tournant dans les rapports de force en Europe centrale : l'[[Autriche]] perd plusieurs territoires, voit son influence dans le [[Saint-Empire romain germanique]] considérablement réduite et doit reconnaître les changements territoriaux provoqués par les conquêtes napoléoniennes.
+Il marque un tournant dans les rapports de force en Europe centrale : l'[[Autriche]] perd plusieurs territoires, voit son influence dans le [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] considérablement réduite et doit reconnaître les changements territoriaux provoqués par les conquêtes napoléoniennes.
 
-Le traité contribue également à la disparition prochaine du [[Saint-Empire romain germanique]] et à la réorganisation politique de l'Allemagne autour de Napoléon.
+Le traité contribue également à la disparition prochaine du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] et à la réorganisation politique de l'Allemagne autour de Napoléon.
 
 ## **Présentation**
 
@@ -10,7 +10,7 @@ Le traité contribue également à la disparition prochaine du [[Saint-Empire ro
 - **Lieu :** Presbourg, aujourd'hui Bratislava, en Slovaquie.
 - **Signataires politiques :**
     - [[Napoléon Ier]], empereur des Français et roi d'Italie.
-    - [[François II]], empereur du [[Saint-Empire romain germanique]] et empereur d'[[Autriche]].
+    - [[François II du Saint-Empire]], empereur du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] et, [[François Ier d'Autriche]] empereur d'[[Autriche]].
 - **Représentants diplomatiques :**
     - Pour la [[France]] : [[Charles-Maurice de Talleyrand-Périgord]].
     - Pour l'[[Autriche]] : le prince [[Jean de Liechtenstein]] et le comte [[Ignace de Gyulai]].
@@ -42,7 +42,7 @@ En contrepartie, l'[[Autriche]] conserve son existence en tant qu'empire et obti
 
 Le traité permet à Napoléon de renforcer son système d'alliances en Allemagne et de réduire considérablement l'influence des Habsbourg dans cette région.
 
-Il prépare ainsi la disparition du [[Saint-Empire romain germanique]], qui intervient quelques mois plus tard, en **août 1806**.
+Il prépare ainsi la disparition du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]], qui intervient quelques mois plus tard, en **août 1806**.
 
 # Contexte historique
 
@@ -67,7 +67,7 @@ En 1805, plusieurs puissances européennes s'allient contre Napoléon.
 La Troisième Coalition rassemble principalement :
 
 - Le [[Royaume-Uni]], dirigé par [[George III d'Angleterre]].
-- L'[[Empire d'Autriche]], dirigé par [[François II]].
+- L'[[Empire d'Autriche]], dirigé par [[François Ier d'Autriche]].
 - L'[[Empire russe]], dirigé par [[Alexandre Ier]].
 - Le royaume de Suède, qui rejoint également la coalition.
 
@@ -95,14 +95,14 @@ Le **2 décembre 1805**, les armées françaises affrontent les forces austro-ru
 
 Cette bataille, également appelée bataille des Trois Empereurs, oppose :
 - [[Napoléon Bonaparte|Napoléon 1er]], empereur des Français.
-- [[François II]], empereur d'Autriche.
-- [[Alexandre Ier]], tsar de Russie.
+- [[François Ier d'Autriche]], empereur d'Autriche.
+- [[Alexandre Ier de Russie]], tsar de Russie.
 
 [[Napoléon Bonaparte|Napoléon 1er]] exploite les mouvements de ses adversaires et parvient à désorganiser leur dispositif militaire.
 
 La victoire française est décisive. Les armées austro-russes subissent une défaite qui compromet sérieusement la poursuite de la campagne.
 
-[[François II]] comprend qu'il ne peut plus continuer la guerre dans des conditions favorables. Il rencontre [[Napoléon Bonaparte|Napoléon 1er]] le **4 décembre 1805** et accepte le principe de négociations de paix.
+[[François II du Saint-Empire]] comprend qu'il ne peut plus continuer la guerre dans des conditions favorables. Il rencontre [[Napoléon Bonaparte|Napoléon 1er]] le **4 décembre 1805** et accepte le principe de négociations de paix.
 
 La [[Russie]], quant à elle, retire progressivement ses forces du théâtre des opérations.
 
@@ -112,7 +112,7 @@ La défaite d'[[Austerlitz]] constitue donc le point de départ direct des négo
 
 ## **1. Les négociations diplomatiques**
 
-À la suite de la défaite autrichienne, les négociations s'ouvrent entre les représentants de Napoléon et ceux de [[François II]].
+À la suite de la défaite autrichienne, les négociations s'ouvrent entre les représentants de Napoléon et ceux de [[François II du Saint-Empire]].
 
 La [[France]] est représentée par [[Charles-Maurice de Talleyrand-Périgord]], ministre des Relations extérieures de [[Napoléon Bonaparte|Napoléon 1er]].
 
@@ -140,7 +140,7 @@ Les possessions concernées comprennent notamment :
 - Les Bouches de Cattaro.
 - Plusieurs îles et possessions de l'Adriatique.
 
-L'article 5 prévoit également que [[François II]] reconnaît [[Napoléon Bonaparte|Napoléon 1er]] comme roi d'Italie.
+L'article 5 prévoit également que [[François II du Saint-Empire]] reconnaît [[Napoléon Bonaparte|Napoléon 1er]] comme roi d'Italie.
 
 Il est toutefois prévu que les couronnes de France et d'Italie soient séparées à l'avenir et ne puissent plus être réunies sur une même tête, conformément à l'engagement pris par Napoléon lors de son couronnement italien.
 
@@ -184,11 +184,11 @@ Le traité reconnaît officiellement les titres royaux des souverains de Bavièr
 
 Les électeurs de Bavière et de Wurtemberg avaient pris le titre de roi dans le contexte des transformations politiques provoquées par Napoléon.
 
-[[François II]] doit désormais reconnaître ces nouveaux titres.
+[[François II du Saint-Empire]] doit désormais reconnaître ces nouveaux titres.
 
 Cette reconnaissance possède une importance politique majeure.
 
-Les souverains de Bavière et du Wurtemberg ne sont plus simplement des princes électeurs dépendant de l'ordre politique traditionnel du [[Saint-Empire romain germanique]] : ils obtiennent une souveraineté considérablement renforcée sur leurs territoires.
+Les souverains de Bavière et du Wurtemberg ne sont plus simplement des princes électeurs dépendant de l'ordre politique traditionnel du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] : ils obtiennent une souveraineté considérablement renforcée sur leurs territoires.
 
 L'article 14 précise notamment qu'ils doivent jouir de la plénitude de la souveraineté sur leurs possessions, sans que l'empereur d'Autriche puisse s'y opposer au nom de ses anciennes prérogatives impériales.
 
@@ -251,9 +251,9 @@ Le traité est signé le **26 décembre 1805** par [[Charles-Maurice de Talleyra
 
 ## À moyen terme (1806-1809)
 
-### La disparition du [[Saint-Empire romain germanique]]
+### La disparition du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]]
 
-Le traité de Presbourg accélère la désagrégation du [[Saint-Empire romain germanique]].
+Le traité de Presbourg accélère la désagrégation du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]].
 
 Depuis le Moyen Âge, cette structure politique rassemble une multitude de royaumes, principautés, duchés, villes libres et territoires ecclésiastiques d'Europe centrale, principalement dans les régions correspondant aujourd'hui à l'[[Allemagne]], à l'[[Autriche]] et à leurs voisins.
 
@@ -261,15 +261,15 @@ L'empereur exerce une autorité symbolique et politique sur les États membres, 
 
 Les transformations territoriales imposées par Napoléon affaiblissent davantage cette organisation.
 
-Le **12 juillet 1806**, seize États allemands signent l'acte de la [[Confédération du Rhin (1806-1813)]], une alliance politique et militaire placée sous la protection de Napoléon.
+Le **12 juillet 1806**, seize États allemands signent l'acte de la [[Confédération du Rhin (12 juillet 1806-1813)]], une alliance politique et militaire placée sous la protection de Napoléon.
 
-Le **1er août 1806**, ses membres annoncent leur séparation du [[Saint-Empire romain germanique]].
+Le **1er août 1806**, ses membres annoncent leur séparation du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]].
 
 Le **6 août 1806**, François II renonce officiellement à la dignité d'empereur du Saint-Empire romain germanique et déclare sa dissolution.
 
 Il conserve toutefois son titre d'empereur d'Autriche, qu'il avait adopté en 1804.
 
-Le traité de Presbourg n'a donc pas directement supprimé le [[Saint-Empire romain germanique]], mais il a contribué à créer les conditions politiques de sa disparition.
+Le traité de Presbourg n'a donc pas directement supprimé le [[Saint-Empire romain germanique (2 février 962-6 août 1806)]], mais il a contribué à créer les conditions politiques de sa disparition.
 
 ### La [[révolte du Tyrol]] en 1809
 
@@ -309,9 +309,9 @@ Il ne représente pas uniquement la conclusion d'une guerre entre la France et l
 Il illustre plusieurs phénomènes historiques importants :
 
 - **La domination militaire comme instrument diplomatique :** la victoire d'Austerlitz permet à Napoléon d'imposer une réorganisation territoriale favorable à la France.
-- **La transformation de l'Allemagne :** les anciens équilibres du [[Saint-Empire romain germanique]] sont progressivement remplacés par des États plus importants et plus autonomes.
+- **La transformation de l'Allemagne :** les anciens équilibres du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] sont progressivement remplacés par des États plus importants et plus autonomes.
 - **L'affaiblissement de la maison de Habsbourg :** l'Autriche perd une partie de son influence traditionnelle en Italie et dans le sud de l'Allemagne.
 - **La construction d'un système d'alliances :** Napoléon renforce la Bavière, le Wurtemberg et le Bade, qui deviennent des partenaires essentiels de sa politique européenne.
-- **La fin progressive de l'ordre politique médiéval :** la disparition du [[Saint-Empire romain germanique]] en 1806 marque la fin d'une institution qui avait existé pendant près de mille ans.
+- **La fin progressive de l'ordre politique médiéval :** la disparition du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] en 1806 marque la fin d'une institution qui avait existé pendant près de mille ans.
 
-Le traité constitue ainsi un jalon essentiel entre les conquêtes napoléoniennes de 1805 et la création de la [[Confédération du Rhin (1806-1813)]], en 1806.
+Le traité constitue ainsi un jalon essentiel entre les conquêtes napoléoniennes de 1805 et la création de la [[Confédération du Rhin (12 juillet 1806-1813)]], en 1806.

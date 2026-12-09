@@ -98,9 +98,9 @@ La Bavière, le Wurtemberg et le Bade deviennent des alliés privilégiés de la
 
 Cette réorganisation inquiète particulièrement la Prusse, qui voit apparaître à ses frontières une série d'États liés à [[Napoléon Bonaparte|Napoléon 1er]].
 
-## 2. La création de la [[Confédération du Rhin (1806-1813)|Confédération du Rhin]], en 1806
+## 2. La création de la [[Confédération du Rhin (12 juillet 1806-1813)|Confédération du Rhin]], en 1806
 
-Le **12 juillet 1806**, plusieurs États allemands signent l'acte de la [[Confédération du Rhin (1806-1813)]].
+Le **12 juillet 1806**, plusieurs États allemands signent l'acte de la [[Confédération du Rhin (12 juillet 1806-1813)]].
 
 Cette nouvelle organisation rassemble notamment la Bavière, le Wurtemberg, le Bade et plusieurs autres principautés allemandes.
 
@@ -110,9 +110,9 @@ Les États membres quittent officiellement le Saint-Empire romain germanique et 
 
 Cette création bouleverse l'équilibre politique allemand.
 
-Le [[Saint-Empire romain germanique]] perd une grande partie de ses territoires et de son autorité.
+Le [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] perd une grande partie de ses territoires et de son autorité.
 
-Le **6 août 1806**, [[François II d'Autriche]] renonce à la couronne impériale et met officiellement fin au [[Saint-Empire romain germanique]].
+Le **6 août 1806**, [[François II du Saint-Empire]] renonce à la couronne impériale et met officiellement fin au [[Saint-Empire romain germanique (2 février 962-6 août 1806)]].
 
 La [[Prusse]] se retrouve alors face à une nouvelle organisation allemande dominée par Napoléon.
 
@@ -435,13 +435,13 @@ Sa création permet à Napoléon de contrôler indirectement une grande partie d
 
 Elle contribue également à encercler les territoires prussiens restants.
 
-## 8. La reconnaissance de la [[Confédération du Rhin (1806-1813)]]
+## 8. La reconnaissance de la [[Confédération du Rhin (12 juillet 1806-1813)]]
 
-Le traité franco-russe prévoit que la Russie reconnaît officiellement la [[Confédération du Rhin (1806-1813)]].
+Le traité franco-russe prévoit que la Russie reconnaît officiellement la [[Confédération du Rhin (12 juillet 1806-1813)]].
 
 Cette reconnaissance est importante pour Napoléon.
 
-Depuis sa création en **juillet 1806**, la [[Confédération du Rhin (1806-1813)]] constitue le principal instrument de son influence politique et militaire en Allemagne.
+Depuis sa création en **juillet 1806**, la [[Confédération du Rhin (12 juillet 1806-1813)]] constitue le principal instrument de son influence politique et militaire en Allemagne.
 
 [[Alexandre Ier de Russie]] accepte de reconnaître les souverains qui en sont membres, ainsi que les transformations territoriales qui accompagnent son développement.
 
@@ -536,7 +536,7 @@ Cette stabilité reste toutefois fragile, car les deux puissances conservent des
 - **Création du [[royaume de Westphalie]] :** Jérôme Bonaparte devient roi d'un nouvel État allemand placé sous influence française.
 - **Indépendance de Dantzig :** la ville est détachée de la Prusse et devient une ville libre sous protection franco-prussienne et saxonne.
 - **Extension du Blocus continental :** la Russie rejoint le système économique destiné à isoler le Royaume-Uni.
-- **Consolidation de la [[Confédération du Rhin (1806-1813)|Confédération du Rhin]] :** la Russie reconnaît officiellement cette organisation politique allemande.
+- **Consolidation de la [[Confédération du Rhin (12 juillet 1806-1813)|Confédération du Rhin]] :** la Russie reconnaît officiellement cette organisation politique allemande.
 - **Occupation française de la Prusse :** les troupes françaises restent présentes jusqu'à l'exécution des obligations imposées au royaume.
 
 ### Les réformes prussiennes (1807-1813)
@@ -588,7 +588,7 @@ Les relations entre [[Napoléon Bonaparte|Napoléon 1er]] et [[Alexandre Ier de 
 
 [[Napoléon Bonaparte|Napoléon 1er]] cherche alors à renforcer ses relations avec l'Autriche.
 
-En 1810, il épouse [[Marie-Louise d'Autriche]], fille de l'empereur [[François Ier d'Autriche]].
+En 1810, il épouse [[Marie-Louise d'Autriche (12 décembre 1791-17 décembre 1847)]], fille de l'empereur [[François Ier d'Autriche]].
 
 Ce mariage établit un lien dynastique entre les Bonaparte et les Habsbourg.
 
@@ -651,7 +651,7 @@ Il marque l'apogée de la puissance française en Europe et témoigne de la capa
 Il illustre plusieurs phénomènes historiques importants :
 
 - **L'hégémonie française en Europe :** Napoléon étend son influence de l'Espagne aux frontières de la Russie.
-- **La transformation de l'Allemagne :** la création du [[royaume de Westphalie]] et le renforcement de la [[Confédération du Rhin (1806-1813)]] modifient profondément l'organisation politique allemande.
+- **La transformation de l'Allemagne :** la création du [[royaume de Westphalie]] et le renforcement de la [[Confédération du Rhin (12 juillet 1806-1813)]] modifient profondément l'organisation politique allemande.
 - **La question polonaise :** la création du duché de Varsovie réintroduit un État polonais sur la carte européenne, sans restaurer l'ancien royaume.
 - **L'affaiblissement de la Prusse :** l'une des principales puissances militaires européennes est contrainte de céder d'importants territoires.
 - **Le rapprochement franco-russe :** deux empires aux intérêts différents tentent de construire un nouvel équilibre continental.

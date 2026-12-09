@@ -1,6 +1,6 @@
 ---
 aliases:
-  - Napoléon Bonaparte
+  - Napoléon
   - Napoléon Ier
   - Napoléon 1er
   - Empereur suprême
@@ -22,9 +22,9 @@ aliases:
 - **Père :** Charles Bonaparte (Carlo Buonaparte, 1746-1785)
 - **Mère :** Maria Letizia Ramolino (1750-1836)
 - **Première épouse : [[Joséphine de Beauharnais]] (mariage en 1796, divorce en 1810)
-- **Seconde épouse :** [[Marie-Louise d'Autriche]] (mariage en 1810)
+- **Seconde épouse :** [[Marie-Louise d'Autriche (12 décembre 1791-17 décembre 1847)]] (mariage en 1810)
 - **Enfants :**
-	- Napoléon II ([[Napoléon François Joseph Charles Bonaparte]], 1811-1832), fils de [[Marie-Louise d'Autriche]]
+	- Napoléon II ([[Napoléon François Joseph Charles Bonaparte]], 1811-1832), fils de [[Marie-Louise d'Autriche (12 décembre 1791-17 décembre 1847)]]
 	- Plusieurs enfants naturels, dont Charles Léon (1806-1881) et Alexandre Walewski (1810-1868).
 
 Napoléon naît dans une période de profonds bouleversements politiques en Europe. La monarchie française traverse une crise financière et sociale qui aboutira à la Révolution française de 1789. Les monarchies européennes, inquiètes de la propagation des idées révolutionnaires, entrent progressivement en guerre contre la France. Ces conflits vont profondément transformer le continent et permettre à Napoléon de gravir les échelons du pouvoir.
@@ -152,7 +152,7 @@ Ce traité affaiblit considérablement l'influence autrichienne en Allemagne et 
 
 La victoire de Napoléon à Austerlitz et le [[Traité de Presbourg (26 décembre 1805)]] bouleversent profondément l'équilibre politique de l'Europe centrale.
 
-En juillet 1806, Napoléon crée la [[Confédération du Rhin (1806-1813)]], regroupant plusieurs États allemands placés sous sa protection. Ces États quittent le [[Saint-Empire romain germanique]], poussant [[François II]] à renoncer officiellement à la couronne impériale le 6 août 1806. Cette disparition met fin à une institution politique qui existait depuis le Moyen Âge.
+En juillet 1806, Napoléon crée la [[Confédération du Rhin (12 juillet 1806-1813)]], regroupant plusieurs États allemands placés sous sa protection. Ces États quittent le [[Saint-Empire romain germanique (2 février 962-6 août 1806)]], poussant [[François II du Saint-Empire]] à renoncer officiellement à la couronne impériale le 6 août 1806. Cette disparition met fin à une institution politique qui existait depuis le Moyen Âge.
 
 En 1806, la [[Prusse]] entre à son tour en guerre contre la France. Napoléon remporte les batailles de [[Iéna]] et d'[[Auerstaedt]] en octobre 1806, provoquant l'effondrement de l'armée prussienne.
 
@@ -182,7 +182,7 @@ La naissance de son fils naturel [[Charles Léon]] en 1806, issu de sa relation 
 
 La dissolution de leur mariage est prononcée en décembre 1809. [[Joséphine de Beauharnais]] conserve son titre d'impératrice et s'installe au château de Malmaison. Malgré cette séparation, Napoléon continue de lui témoigner de l'affection.
 
-Après sa séparation avec [[Joséphine de Beauharnais]], Napoléon Bonaparte cherche une nouvelle épouse capable de lui donner un héritier et de renforcer ses alliances diplomatiques. Son choix se porte sur [[Marie-Louise d'Autriche]], fille de l'empereur [[François Ier d'Autriche]]. Ce mariage présente également un intérêt politique majeur : l'[[Autriche]] est l'une des principales puissances européennes et l'une des adversaires historiques de Napoléon 1er.
+Après sa séparation avec [[Joséphine de Beauharnais]], Napoléon Bonaparte cherche une nouvelle épouse capable de lui donner un héritier et de renforcer ses alliances diplomatiques. Son choix se porte sur [[Marie-Louise d'Autriche (12 décembre 1791-17 décembre 1847)]], fille de l'empereur [[François Ier d'Autriche]]. Ce mariage présente également un intérêt politique majeur : l'[[Autriche]] est l'une des principales puissances européennes et l'une des adversaires historiques de Napoléon 1er.
 
 Le mariage est célébré par procuration à Vienne le **11 mars 1810**, Napoléon étant représenté par l'archiduc Charles. Marie-Louise quitte ensuite l'[[Autriche]] pour rejoindre la France. Le 27 mars, Napoléon la rencontre pour la première fois à Compiègne. Le mariage civil est célébré le 1er avril, puis le mariage religieux le lendemain, dans la chapelle du Louvre.
 
@@ -190,7 +190,7 @@ Au début de leur union, Napoléon et Marie-Louise entretiennent une relation re
 
 En juillet 1810, un incendie se déclare lors d'un bal organisé à la résidence de l'ambassadeur d'Autriche à Paris, à l'occasion des festivités du mariage impérial. L'incendie provoque de nombreuses victimes et révèle les importantes défaillances des secours parisiens. Napoléon décide alors de réorganiser le système de lutte contre les incendies. Par décret du **18 septembre 1811**, il crée le bataillon de sapeurs-pompiers de Paris, un corps militaire et professionnel qui constitue l'ancêtre de l'actuelle **Brigade de sapeurs-pompiers de Paris**.
 
-Le 20 mars 1811, [[Marie-Louise d'Autriche]] donne naissance à leur fils, [[Napoléon François Joseph Charles]], qui reçoit le titre de roi de Rome. Napoléon dispose désormais d'un héritier légitime pour assurer la continuité de sa dynastie.
+Le 20 mars 1811, [[Marie-Louise d'Autriche (12 décembre 1791-17 décembre 1847)]] donne naissance à leur fils, [[Napoléon François Joseph Charles]], qui reçoit le titre de roi de Rome. Napoléon dispose désormais d'un héritier légitime pour assurer la continuité de sa dynastie.
 
 À cette période, l'Empire semble toujours puissant, mais les conflits espagnols et les tensions diplomatiques avec la Russie fragilisent progressivement sa position.
 
@@ -236,7 +236,7 @@ La dynastie des Bourbons est restaurée en France avec [[Louis XVIII]].
 
 Cela marque la chute de l'Empire français.
 
-La chute de l'Empire marque également un effondrement dans la vie personnelle de Napoléon 1er. Celui qui avait épousé [[Marie-Louise d'Autriche]] pour assurer la pérennité de sa dynastie se retrouve séparé de son épouse et de son fils. Malgré ses espoirs de retrouver sa famille, [[Marie-Louise d'Autriche]] construit désormais une nouvelle existence en Autriche, puis dans le duché de Parme, aux côtés de [[Adam Albert de Neipperg]]. Celui-ci avait décoré Napoléon 1er de la légion d'honneur en 1810, et avait été affecté à la protection de [[Marie-Louise d'Autriche]], par le père de celle-ci, [[François II d'Autriche]].
+La chute de l'Empire marque également un effondrement dans la vie personnelle de Napoléon 1er. Celui qui avait épousé [[Marie-Louise d'Autriche (12 décembre 1791-17 décembre 1847)]] pour assurer la pérennité de sa dynastie se retrouve séparé de son épouse et de son fils. Malgré ses espoirs de retrouver sa famille, [[Marie-Louise d'Autriche (12 décembre 1791-17 décembre 1847)]] construit désormais une nouvelle existence en Autriche, puis dans le duché de Parme, aux côtés de [[Adam Albert de Neipperg]]. Celui-ci avait décoré Napoléon 1er de la légion d'honneur en 1810, et avait été affecté à la protection de [[Marie-Louise d'Autriche (12 décembre 1791-17 décembre 1847)]], par le père de celle-ci, [[François Ier d'Autriche]].
 
 Napoléon doit ainsi affronter ses dernières années sans celle qu'il avait choisie pour partager son trône, ni l'enfant qu'il destinait à lui succéder. Cette solitude donne une dimension particulièrement tragique à la fin de son parcours : après avoir cherché à maîtriser le destin de l'Europe, il ne parvient même plus à préserver sa propre famille.
 

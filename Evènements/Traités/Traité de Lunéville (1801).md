@@ -1,5 +1,5 @@
 
-Le traité de Lunéville, signé le **9 février 1801**, est un accord de paix conclu entre la République française et l'empereur [[François II]], qui représente également le Saint-Empire romain germanique.
+Le traité de Lunéville, signé le **9 février 1801**, est un accord de paix conclu entre la République française et l'empereur [[François II du Saint-Empire]], qui représente également le [[Saint-Empire romain germanique (2 février 962-6 août 1806)]].
 
 Il met fin à la guerre entre la [[France]] et l'[[Autriche]] dans le cadre de la Deuxième Coalition, après plusieurs victoires françaises, notamment à Marengo et à Hohenlinden.
 
@@ -13,7 +13,7 @@ Il constitue une étape majeure dans l'expansion territoriale de la France révo
 - **Lieu :** Lunéville, département de la Meurthe, République française.
 - **Signataires politiques :**
 	- République française, représentée par le Premier consul [[Napoléon Bonaparte]].
-	- [[François II]], empereur du [[Saint-Empire romain germanique]] et empereur d'Autriche.
+	- [[François II du Saint-Empire]], empereur du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] et [[François Ier d'Autriche]], empereur d'Autriche.
 - **Principaux négociateurs :**
     - Pour la France : [[Joseph Bonaparte]], frère de Napoléon et conseiller d'État.
     - Pour l'Autriche : [[Louis de Cobenzl]], diplomate et chancelier autrichien.
@@ -24,7 +24,7 @@ Il constitue une étape majeure dans l'expansion territoriale de la France révo
 - **Enjeu principal :** mettre fin à la guerre entre la France et l'Autriche, confirmer les conquêtes françaises et établir un nouvel équilibre territorial en Europe.
 - **Conséquence majeure :** reconnaissance de la rive gauche du Rhin comme territoire français et consolidation de l'influence française en Italie et en Europe centrale.
 
-**Précision historique :** [[François II]] signe le traité à la fois en son nom personnel et au nom du [[Saint-Empire romain germanique]]. Il ne faut donc pas considérer Lunéville comme un simple traité bilatéral entre la France et l'Autriche : il engage également le corps germanique, sous réserve de sa ratification.
+**Précision historique :** [[François II du Saint-Empire]] signe le traité à la fois en son nom personnel et au nom du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]]. Il ne faut donc pas considérer Lunéville comme un simple traité bilatéral entre la France et l'Autriche : il engage également le corps germanique, sous réserve de sa ratification.
 
 ## **Résumé — En bref**
 
@@ -81,7 +81,7 @@ En 1798, plusieurs puissances européennes s'allient contre la République fran�
 La Deuxième Coalition rassemble principalement :
 
 - Le [[Royaume-Uni]], dirigé par [[George III d'Angleterre]].
-- L'[[Empire d'Autriche]], dirigé par [[François II]].
+- L'[[Empire d'Autriche]], dirigé par [[François Ier d'Autriche]].
 - L'[[Empire russe]], dirigé par [[Paul Ier]], puis [[Alexandre Ier]].
 - Le [[royaume de Naples]].
 - L'[[Empire ottoman]].
@@ -199,9 +199,9 @@ Les négociations aboutissent à la signature du traité le **9 février 1801**.
 
 L'article VI constitue l'une des dispositions les plus importantes du traité.
 
-François II reconnaît officiellement que la France possède en pleine souveraineté les territoires situés sur la rive gauche du Rhin et appartenant auparavant au [[Saint-Empire romain germanique]].
+François II reconnaît officiellement que la France possède en pleine souveraineté les territoires situés sur la rive gauche du Rhin et appartenant auparavant au [[Saint-Empire romain germanique (2 février 962-6 août 1806)]].
 
-Le Rhin devient ainsi officiellement la frontière entre la République française et le [[Saint-Empire romain germanique]].
+Le Rhin devient ainsi officiellement la frontière entre la République française et le [[Saint-Empire romain germanique (2 février 962-6 août 1806)]].
 
 Cette disposition confirme une ambition française déjà présente dans les négociations de [[Campo-Formio]].
 
@@ -227,7 +227,7 @@ Elle fait du Rhin une frontière politique officielle, et non plus simplement un
 
 ## 3. Les compensations territoriales des princes allemands
 
-La cession de la rive gauche du Rhin entraîne la disparition de nombreuses possessions appartenant à des princes du [[Saint-Empire romain germanique]].
+La cession de la rive gauche du Rhin entraîne la disparition de nombreuses possessions appartenant à des princes du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]].
 
 Plusieurs souverains perdent ainsi des territoires, parfois entièrement.
 
@@ -239,7 +239,7 @@ Le principe est particulièrement important : les territoires ecclésiastiques e
 
 La répartition précise n'est pas entièrement déterminée par le traité de Lunéville. Elle doit être organisée lors des négociations ultérieures.
 
-Cette disposition prépare directement la grande réorganisation territoriale du [[Saint-Empire romain germanique]] en **1803**.
+Cette disposition prépare directement la grande réorganisation territoriale du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] en **1803**.
 
 ## 4. La réorganisation des territoires italiens
 
@@ -384,7 +384,7 @@ Dans ce contexte, la sécularisation consiste à transférer les territoires et 
 
 Les archevêchés, évêchés et abbayes qui possédaient auparavant leurs propres territoires perdent ainsi une grande partie de leur pouvoir temporel.
 
-Cette transformation bouleverse profondément la structure politique du [[Saint-Empire romain germanique]].
+Cette transformation bouleverse profondément la structure politique du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]].
 
 Elle réduit considérablement le nombre d'entités politiques qui le composent et renforce les États territoriaux les plus importants.
 
@@ -414,17 +414,17 @@ L'[[Autriche]] doit alors céder de nouveaux territoires et abandonner une parti
 
 Le [[Traité de Presbourg (26 décembre 1805)]] prolonge ainsi les transformations territoriales déjà engagées à [[Campo-Formio]] et à [[Lunéville]].
 
-### La disparition du [[Saint-Empire romain germanique]] (1806)
+### La disparition du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] (1806)
 
-Le [[Saint-Empire romain germanique]] disparaît officiellement le **6 août 1806**.
+Le [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] disparaît officiellement le **6 août 1806**.
 
-Cette disparition intervient après la création de la [[Confédération du Rhin (1806-1813)]], alliance de plusieurs États allemands placés sous la protection de [[Napoléon Bonaparte|Napoléon 1er]].
+Cette disparition intervient après la création de la [[Confédération du Rhin (12 juillet 1806-1813)]], alliance de plusieurs États allemands placés sous la protection de [[Napoléon Bonaparte|Napoléon 1er]].
 
-[[François II]] renonce alors à sa dignité d'empereur du Saint-Empire.
+[[François II du Saint-Empire]] renonce alors à sa dignité d'empereur du Saint-Empire.
 
 Le traité de Lunéville avait déjà profondément réduit le territoire et l'influence de l'Empire, notamment avec la reconnaissance de la rive gauche du Rhin comme possession française.
 
-La réorganisation de **1803**, puis la création de la [[Confédération du Rhin (1806-1813)]] en **1806**, achèvent de transformer son organisation politique.
+La réorganisation de **1803**, puis la création de la [[Confédération du Rhin (12 juillet 1806-1813)]] en **1806**, achèvent de transformer son organisation politique.
 
 ### Le [[Congrès de Vienne (1814-1815)]] (1814-1815)
 
@@ -438,7 +438,7 @@ Cependant, les transformations territoriales opérées en Allemagne ne sont pas 
 
 Les États allemands qui avaient bénéficié de la redistribution de 1803 conservent souvent leurs nouveaux territoires.
 
-Le [[Saint-Empire romain germanique]], quant à lui, n'est pas rétabli.
+Le [[Saint-Empire romain germanique (2 février 962-6 août 1806)]], quant à lui, n'est pas rétabli.
 
 À sa place, la [[Confédération germanique (1815-1866)]] est créée en **1815**.
 
@@ -457,6 +457,6 @@ Il illustre plusieurs phénomènes historiques importants :
 - **L'expansion de l'influence française :** les républiques sœurs deviennent des partenaires institutionnels et politiques de la France.
 - **L'ascension de [[Napoléon Bonaparte|Napoléon 1er]] :** la victoire diplomatique renforce la légitimité du Consulat et prépare les transformations politiques des années suivantes.
 
-Le traité constitue ainsi un jalon essentiel entre les conquêtes révolutionnaires, la réorganisation du [[Saint-Empire romain germanique]] et la construction de l'Europe napoléonienne.
+Le traité constitue ainsi un jalon essentiel entre les conquêtes révolutionnaires, la réorganisation du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] et la construction de l'Europe napoléonienne.
 
 Il marque également une transition importante : la [[France]] ne cherche plus uniquement à défendre ses frontières révolutionnaires, elle participe désormais directement à la réorganisation politique de l'ensemble du continent.

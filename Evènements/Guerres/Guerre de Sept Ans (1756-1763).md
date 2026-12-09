@@ -354,7 +354,7 @@ La guerre se poursuit malgré l'épuisement financier et militaire des puissance
 
 ### Europe
 
-**15 – 16 juillet 1761 – [****[Bataille de Vellinghausen]]**
+**15 – 16 juillet 1761 – [[Bataille de Vellinghausen]]**
 
 Les forces alliées de Ferdinand de Brunswick battent les Français commandés par [[Victor-François de Broglie]] et [[Charles de Rohan-Soubise]]. La victoire empêche les Français de progresser davantage dans le Hanovre.
 

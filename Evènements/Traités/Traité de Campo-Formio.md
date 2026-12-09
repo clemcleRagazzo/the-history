@@ -1,5 +1,5 @@
 
-Le traité de Campo-Formio, signé le **17 octobre 1797**, est un accord de paix conclu entre la République française et la monarchie des Habsbourg, représentée par [[François II]], empereur du [[Saint-Empire romain germanique]].
+Le traité de Campo-Formio, signé le **17 octobre 1797**, est un accord de paix conclu entre la République française et la monarchie des Habsbourg, représentée par [[François II du Saint-Empire]], empereur du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]].
 
 Il met fin à la guerre entre la France et l'Autriche, dans le cadre de la Première Coalition, après plusieurs années de conflits et une campagne militaire particulièrement victorieuse menée par le général [[Napoléon Bonaparte]] en Italie.
 
@@ -13,7 +13,7 @@ Il constitue surtout l'un des premiers grands succès diplomatiques de Bonaparte
 - **Lieu :** Campo-Formio, près d'Udine, dans le Frioul, en Italie actuelle.
 - **Signataires politiques :**
     - République française, représentée par le Directoire.
-    - Monarchie des Habsbourg, représentée par [[François II]].
+    - Monarchie des Habsbourg, représentée par [[François II du Saint-Empire]].
 - **Principaux négociateurs :**
     - Pour la [[France]] : [[Napoléon Bonaparte]], général en chef de l'armée d'Italie.
     - Pour l'[[Autriche]] : le marquis de [[Gallo]], [[Louis de Cobenzl]], [[Maximilien de Merveldt]] et [[Ignace de Degelmann]].
@@ -291,7 +291,7 @@ Le traité comprend également des articles secrets, particulièrement important
 
 Dans ces dispositions confidentielles, l'[[Autriche]] accepte de soutenir les revendications françaises concernant la frontière du Rhin.
 
-Elle s'engage notamment à employer ses bons offices pour que la [[France]] obtienne la rive gauche du Rhin lors des négociations futures avec le [[Saint-Empire romain germanique]]
+Elle s'engage notamment à employer ses bons offices pour que la [[France]] obtienne la rive gauche du Rhin lors des négociations futures avec le [[Saint-Empire romain germanique (2 février 962-6 août 1806)]]
 
 La France souhaite ainsi faire du Rhin sa frontière orientale naturelle.
 
@@ -311,11 +311,11 @@ Leur réalisation dépend notamment des futures négociations avec le Saint-Empi
 
 Le traité prévoit enfin l'ouverture d'un congrès diplomatique à [[Rastatt]].
 
-Ce congrès doit permettre de négocier la paix entre la République française et le [[Saint-Empire romain germanique]].
+Ce congrès doit permettre de négocier la paix entre la République française et le [[Saint-Empire romain germanique (2 février 962-6 août 1806)]].
 
 L'Autriche est en effet à la fois une monarchie possédant ses propres territoires et la puissance dont le souverain porte la couronne impériale.
 
-Le traité de Campo-Formio règle la guerre entre la [[France]] et l'[[Autriche]], mais les autres États du [[Saint-Empire romain germanique]] restent concernés par les revendications territoriales françaises.
+Le traité de Campo-Formio règle la guerre entre la [[France]] et l'[[Autriche]], mais les autres États du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] restent concernés par les revendications territoriales françaises.
 
 Le [[congrès de Rastatt]] s'ouvre en **décembre 1797**.
 

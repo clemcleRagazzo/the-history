@@ -23,7 +23,7 @@
 
 ## 1. Jeunesse et formation à la cour d'Autriche (1791-1809)
 
-Marie-Louise naît le **12 décembre 1791** au [[palais de la Hofburg]], à [[Vienne]]. Elle est la fille aînée de [[François II]], empereur du Saint-Empire romain germanique, et de [[Marie-Thérèse de Bourbon-Naples]].
+Marie-Louise naît le **12 décembre 1791** au [[palais de la Hofburg]], à [[Vienne]]. Elle est la fille aînée de [[François II du Saint-Empire]], empereur du Saint-Empire romain germanique, et de [[Marie-Thérèse de Bourbon-Naples]].
 
 Elle appartient à la prestigieuse maison de [[Habsbourg-Lorraine]], l'une des plus anciennes dynasties européennes. Par sa famille, elle est également apparentée à [[Marie-Antoinette]], reine de France, qui est sa grand-tante.
 
@@ -37,7 +37,7 @@ Elle grandit ainsi dans un environnement profondément hostile à l'Empereur des
 
 ## 2. Le mariage diplomatique avec Napoléon Ier (1809-1810)
 
-En juillet 1809, [[Napoléon Bonaparte|Napoléon 1er]] remporte la [[Bataille de Wagram]] contre l'[[Autriche]]. Cette nouvelle défaite contraint l'empereur [[François II]] à accepter des conditions de paix défavorables.
+En juillet 1809, [[Napoléon Bonaparte|Napoléon 1er]] remporte la [[Bataille de Wagram]] contre l'[[Autriche]]. Cette nouvelle défaite contraint l'empereur [[François II du Saint-Empire]] à accepter des conditions de paix défavorables.
 
 Napoléon cherche alors à renforcer sa légitimité dynastique. Depuis son divorce avec [[Joséphine de Beauharnais]], prononcé en **décembre 1809**, il souhaite épouser une princesse issue d'une grande famille royale européenne afin de donner naissance à un héritier légitime.
 

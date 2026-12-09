@@ -2,7 +2,6 @@
 aliases:
   - Confédération du Rhin
 ---
-
 ## **Informations générales**
 
 - **Nom complet :** Confédération des États du Rhin
@@ -26,17 +25,17 @@ La Confédération du Rhin est une organisation politique et militaire créée p
 
 Elle répond à plusieurs objectifs : réorganiser les territoires allemands, renforcer la domination française en Europe centrale et constituer une alliance militaire capable de fournir des soldats à l'Empire français.
 
-Sa création entraîne indirectement la disparition du [[Saint-Empire romain germanique]], une institution politique qui existait depuis près de mille ans.
+Sa création entraîne indirectement la disparition du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]], une institution politique qui existait depuis près de mille ans.
 
 # Contexte historique
 
-# 1. Le [[Saint-Empire romain germanique]] avant [[Napoléon Bonaparte|Napoléon Ier]]
+# 1. Le [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] avant [[Napoléon Bonaparte|Napoléon Ier]]
 
-Le [[Saint-Empire romain germanique]] est une entité politique fondée au Xe siècle, regroupant de nombreux territoires d'Europe centrale, principalement germanophones.
+Le [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] est une entité politique fondée au Xe siècle, regroupant de nombreux territoires d'Europe centrale, principalement germanophones.
 
 Contrairement à un État moderne unifié, il est constitué d'une multitude de royaumes, de duchés, de principautés, de villes libres et de territoires ecclésiastiques. Ces entités disposent de pouvoirs et d'une autonomie variables, tout en reconnaissant l'autorité de l'empereur.
 
-À la fin du XVIIIe siècle, le [[Saint-Empire romain germanique]] est politiquement affaibli. Ses divisions internes et les rivalités entre ses principaux États, notamment l'[[Autriche]] et la [[Prusse]], limitent sa capacité à agir comme une puissance unifiée.
+À la fin du XVIIIe siècle, le [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] est politiquement affaibli. Ses divisions internes et les rivalités entre ses principaux États, notamment l'[[Autriche]] et la [[Prusse]], limitent sa capacité à agir comme une puissance unifiée.
 
 # 2. Les conquêtes napoléoniennes en Allemagne
 
@@ -52,11 +51,11 @@ Il cherche ainsi à créer un ensemble de territoires alliés à la [[France]], 
 
 Le **12 juillet 1806**, seize États allemands signent l'acte de la Confédération du Rhin, à Paris.
 
-Ils quittent officiellement le [[Saint-Empire romain germanique]] et s'engagent à former une alliance politique et militaire sous la protection de Napoléon Ier.
+Ils quittent officiellement le [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] et s'engagent à former une alliance politique et militaire sous la protection de Napoléon Ier.
 
 En contrepartie, [[Napoléon Bonaparte|Napoléon Ier]] leur garantit sa protection et reconnaît leur nouvelle organisation territoriale.
 
-Face à cette rupture, l'empereur François II renonce à la couronne du [[Saint-Empire romain germanique]] le **6 août 1806**. Le [[Saint-Empire romain germanique]] cesse alors officiellement d'exister.
+Face à cette rupture, l'empereur François II renonce à la couronne du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] le **6 août 1806**. Le [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] cesse alors officiellement d'exister.
 
 ## Détail : fonctionnement et organisation
 
@@ -114,11 +113,11 @@ La Confédération du Rhin est une alliance politique et militaire créée par [
 
 Elle permet à [[Napoléon Bonaparte]] de renforcer son influence en Europe centrale, de disposer de contingents militaires supplémentaires et de maintenir une zone d'États alliés entre la France et ses adversaires.
 
-Sa création provoque également la disparition du [[Saint-Empire romain germanique]], dont les territoires sont profondément réorganisés.
+Sa création provoque également la disparition du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]], dont les territoires sont profondément réorganisés.
 
 ## Conséquences
 
-- **Disparition du [[Saint-Empire romain germanique]] :** [[François II]] abandonne sa couronne impériale le **6 août 1806**.
+- **Disparition du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] :** [[François II du Saint-Empire]] abandonne sa couronne impériale le **6 août 1806**.
 - **Renforcement de la domination française :** [[Napoléon Bonaparte]] étend son influence politique et militaire sur une grande partie de l'[[Allemagne]].
 - **Réorganisation territoriale :** de nombreux petits États disparaissent, permettant l'émergence de royaumes et de duchés plus importants.
 - **Affaiblissement de l'[[Autriche]] et de la [[Prusse]] :** la [[France]] consolide sa position en Europe centrale et limite l'influence de ses principaux rivaux.

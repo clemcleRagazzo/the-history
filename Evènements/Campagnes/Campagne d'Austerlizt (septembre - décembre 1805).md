@@ -14,7 +14,7 @@ aliases:
     - Empire d'Autriche et Empire russe
 - **Coalition adverse :** [[Troisième Coalition]]
 - **Commandants français :** [[Napoléon Bonaparte]], [[Louis-Alexandre Berthier]], [[Joachim Murat]], [[Jean-de-Dieu Soult]], [[Michel Ney]], [[Jean Lannes]].
-- **Commandants alliés :** Mikhaïl Koutouzov, [[Alexandre Ier de Russie]], [[François II d'Autriche]], [[Karl Mack von Leiberich]].
+- **Commandants alliés :** Mikhaïl Koutouzov, [[Alexandre Ier de Russie]], [[François II du Saint-Empire]], [[Karl Mack von Leiberich]].
 - **Forces françaises :** Grande Armée
 - **Principales opérations :** [[Campagne d'Allemagne]], [[encerclement d'Ulm]], [[prise de Vienne (novembre 1805)]], [[Bataille d'Austerlitz (2 décembre 1805)]].
 - **Bataille décisive :** [[Bataille d'Austerlitz (2 décembre 1805)]].
@@ -23,7 +23,7 @@ aliases:
     - Capitulation de l'Autriche et signature du [[Traité de Presbourg (26 décembre 1805)]].
     - Retrait de l'Autriche de la Troisième Coalition.
     - Renforcement de la domination française en Europe centrale.
-    - Affaiblissement durable du [[Saint-Empire romain germanique]], qui disparaît en 1806.
+    - Affaiblissement durable du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]], qui disparaît en 1806.
     - Renforcement du prestige militaire et politique de Napoléon Bonaparte.
 
 ## Le camp de Boulogne et le projet d'invasion de l'Angleterre
