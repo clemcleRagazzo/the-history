@@ -302,13 +302,13 @@ Les expéditions de Colomb ouvrent la voie à d'autres explorateurs et conquista
 
 Plusieurs personnages deviennent particulièrement importants :
 
-**[[Hernán Cortés]] (1485 – 1547)**
+**[[Hernán Cortés (1485-1547)]] (1485 – 1547)**
 
 - Conquiert l'[[Empire aztèque]] à partir de 1519.
 - S'empare de [[Tenochtitlan]] en 1521.
 - Correspond principalement au territoire de l'actuel [[Mexique]].
 
-**[[Francisco Pizarro]] (vers 1478 – 1541)**
+**[[Francisco Pizarro (1478-26 juin 1541)]] (vers 1478 – 1541)**
 
 - Conquiert l'[[Empire inca]] à partir de 1532.
 - Capture l'empereur [[Atahualpa]].

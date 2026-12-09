@@ -2,7 +2,7 @@
 
 - **Date de signature :** 22 avril 1529
 - **Lieu :** Saragosse, royaume d'Aragon
-- **Signataires politiques :** monarchie espagnole de [[Charles Quint]] et monarchie portugaise de [[Jean III]]
+- **Signataires politiques :** monarchie espagnole de [[Charles Quint]] et monarchie portugaise de [[Jean III de Portugal]]
 - **Nature :** traité diplomatique et contrat de cession de droits
 - **Enjeu principal :** régler le conflit entre l'Espagne et le Portugal concernant la possession des [[Îles Moluques]] et le commerce des épices en Asie.
 
@@ -38,7 +38,7 @@ Encyclopaedia of Portuguese Expansion+1
     
 2. **23 avril 1529 :** ratification par [[Charles Quint]].
     
-3. **30 juin 1530 :** ratification par [[Jean III]].
+3. **30 juin 1530 :** ratification par [[Jean III de Portugal]].
     
 
 Le Portugal obtient les droits revendiqués par l'Espagne sur les Moluques, contre 350 000 ducats d'or.
