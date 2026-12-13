@@ -101,7 +101,7 @@ Eudes remporte une victoire militaire majeure. Il parvient à repousser une exp�
 
 La bataille de Toulouse de **721** occupe une place moins importante dans la mémoire collective que celle de Poitiers, pourtant remportée onze ans plus tard.
 
-Cette différence s'explique notamment par le rôle joué par [[Charles Martel]] dans la construction de la dynastie carolingienne et par l'importance symbolique acquise par sa victoire de 732 dans les récits historiques européens.
+Cette différence s'explique notamment par le rôle joué par [[Charles Martel (688-22 octobre 741)]] dans la construction de la dynastie carolingienne et par l'importance symbolique acquise par sa victoire de 732 dans les récits historiques européens.
 
 Pourtant, la victoire d'[[Eudes d'Aquitaine]] constitue un épisode militaire majeur. Elle démontre que les forces omeyyades ne sont pas invincibles et qu'une armée régionale peut leur infliger une défaite importante.
 

@@ -7,9 +7,9 @@
 - **Belligérants :**
     - [[Empire français]] et ses alliés (États allemands de la [[Confédération du Rhin (12 juillet 1806-1813)]], [[Royaume d'Italie]], [[Royaume de Naples]], [[Duché de Varsovie]], [[Autriche]] et [[Prusse]] sous contrainte d'alliance).
     - [[Empire russe]].
-- **Coalition adverse :** Russie impériale, soutenue indirectement par le [[Royaume-Uni]] et les autres puissances opposées à [[Napoléon Bonaparte|Napoléon 1er]].
-- **Commandants français :** [[Napoléon Bonaparte|Napoléon Ier]], [[Louis-Alexandre Berthier]], [[Joachim Murat]], [[Michel Ney]], [[Louis-Nicolas Davout]], [[Eugène de Beauharnais]], [[Jérôme Bonaparte]], [[Charles Étienne Gudin]], [[Claude Victor-Perrin]].
-- **Commandants russes :** [[Alexandre Ier de Russie]], [[Mikhaïl Barclay de Tolly]], [[Piotr Ivanovitch Bagration]], [[Mikhaïl Koutouzov]], [[Mikhaïl Miloradovitch]], [[Matveï Platov]].
+- **Coalition adverse :** Russie impériale, soutenue indirectement par le [[Royaume-Uni]] et les autres puissances opposées à [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]].
+- **Commandants français :** [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]], [[Louis-Alexandre Berthier]], [[Joachim Murat]], [[Michel Ney]], [[Louis-Nicolas Davout]], [[Eugène de Beauharnais]], [[Jérôme Bonaparte]], [[Charles Étienne Gudin]], [[Claude Victor-Perrin]].
+- **Commandants russes :** [[Alexandre Ier de Russie (23 décembre 1777-1er décembre 1825)]], [[Mikhaïl Barclay de Tolly]], [[Piotr Ivanovitch Bagration]], [[Mikhaïl Koutouzov]], [[Mikhaïl Miloradovitch]], [[Matveï Platov]].
 - **Forces françaises :** Grande Armée.
 - **Principales opérations :** Franchissement du Niémen, campagne de Lituanie et de Biélorussie, [[Bataille de Smolensk (16-18 août 1812)]] et de la [[Bataille de la Moskova (7 septembre 1812)]], prise de Moscou, retraite de Russie, franchissement de la Bérézina.
 - **Bataille décisive :** Aucune victoire décisive française. La [[Bataille de la Moskova (7 septembre 1812)]] constitue le principal affrontement de la campagne.
@@ -29,17 +29,17 @@ Depuis plusieurs années, Napoléon Ier cherche à affaiblir économiquement le 
 
 Après les victoires françaises de 1805 et 1806, l'empereur met en place le **blocus continental**, un système destiné à interdire aux États européens de commercer avec les Britanniques.
 
-Le [[Royaume-Uni]] dépend fortement de son commerce maritime. [[Napoléon Bonaparte|Napoléon 1er]] espère donc provoquer son effondrement économique en l'isolant du continent.
+Le [[Royaume-Uni]] dépend fortement de son commerce maritime. [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] espère donc provoquer son effondrement économique en l'isolant du continent.
 
-La Russie rejoint officiellement ce dispositif après la signature du **[[Traité de Tilsit (7 et 9 juillet 1807)]]**,, qui met fin à la guerre entre les deux puissances.
+La Russie rejoint officiellement ce dispositif après la signature du **[[Traités de Tilsit (7 et 9 juillet 1807)]]**,, qui met fin à la guerre entre les deux puissances.
 
 Cependant, cette alliance reste fragile.
 
 L'économie russe dépend largement de ses exportations agricoles et de ses échanges commerciaux. Le blocus continental pénalise ses intérêts économiques, tandis que les marchandises britanniques continuent de pénétrer sur son territoire par différents circuits.
 
-À partir de **1810**, le tsar [[Alexandre Ier de Russie]] assouplit progressivement sa participation au blocus et autorise de nouveau certaines importations, notamment celles en provenance de pays neutres.
+À partir de **1810**, le tsar [[Alexandre Ier de Russie (23 décembre 1777-1er décembre 1825)]] assouplit progressivement sa participation au blocus et autorise de nouveau certaines importations, notamment celles en provenance de pays neutres.
 
-[[Napoléon Bonaparte|Napoléon 1er]] considère cette décision comme une remise en cause de son système européen.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] considère cette décision comme une remise en cause de son système européen.
 
 D'autres désaccords aggravent les relations entre les deux empires :
 
@@ -49,13 +49,13 @@ D'autres désaccords aggravent les relations entre les deux empires :
 
 L'[[alliance de Tilsit]] est désormais pratiquement rompue.
 
-[[Napoléon Bonaparte|Napoléon 1er]] décide alors de préparer une immense expédition militaire afin de contraindre [[Alexandre Ier de Russie]] à respecter de nouveau le blocus continental et à rétablir l'alliance avec la France.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] décide alors de préparer une immense expédition militaire afin de contraindre [[Alexandre Ier de Russie (23 décembre 1777-1er décembre 1825)]] à respecter de nouveau le blocus continental et à rétablir l'alliance avec la France.
 
 La guerre devient inévitable.
 
 ## La préparation de la Grande Armée et le rassemblement des forces (1811-juin 1812)
 
-[[Napoléon Bonaparte|Napoléon 1er]] prépare une campagne d'une ampleur exceptionnelle.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] prépare une campagne d'une ampleur exceptionnelle.
 
 Il rassemble progressivement des troupes provenant de l'ensemble de son empire et de ses États alliés. La Grande Armée n'est plus uniquement française : elle comprend des soldats polonais, italiens, allemands, suisses, hollandais et autrichiens, entre autres.
 
@@ -71,11 +71,11 @@ Napoléon confie différentes parties de son armée à ses principaux maréchaux
 - [[Jacques Macdonald]] opère sur le flanc nord.
 - [[Karl Philipp de Schwarzenberg]] commande les forces autrichiennes alliées à la France.
 
-En face, [[Alexandre Ier de Russie]] dispose de plusieurs armées réparties le long de la frontière occidentale de son empire.
+En face, [[Alexandre Ier de Russie (23 décembre 1777-1er décembre 1825)]] dispose de plusieurs armées réparties le long de la frontière occidentale de son empire.
 
 Les principales sont commandées par [[Mikhaïl Barclay de Tolly]] et [[Piotr Ivanovitch Bagration]]. Les forces russes sont toutefois dispersées et ne peuvent pas facilement se concentrer pour affronter l'ensemble de la Grande Armée.
 
-[[Napoléon Bonaparte|Napoléon 1er]] espère obtenir une victoire rapide en détruisant les principales armées russes avant qu'elles ne puissent se replier profondément dans leur territoire.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] espère obtenir une victoire rapide en détruisant les principales armées russes avant qu'elles ne puissent se replier profondément dans leur territoire.
 
 Il imagine une campagne relativement courte, au cours de laquelle la Russie serait contrainte de négocier.
 
@@ -87,13 +87,13 @@ Le **24 juin 1812**, la Grande Armée franchit le fleuve Niémen et pénètre su
 
 C'est le début de la campagne de Russie.
 
-[[Napoléon Bonaparte|Napoléon 1er]] espère surprendre les armées adverses et les empêcher de se regrouper. Il avance rapidement en direction de Vilna, aujourd'hui Vilnius, où ses troupes entrent le **28 juin 1812**.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] espère surprendre les armées adverses et les empêcher de se regrouper. Il avance rapidement en direction de Vilna, aujourd'hui Vilnius, où ses troupes entrent le **28 juin 1812**.
 
 Mais les Russes refusent de livrer immédiatement une grande bataille.
 
 [[Mikhaïl Barclay de Tolly]] et [[Piotr Bagration]] organisent leur retraite vers l'intérieur du pays. Leur objectif est d'éviter l'encerclement, de préserver leurs forces et d'obliger les Français à s'éloigner progressivement de leurs bases de ravitaillement.
 
-Cette stratégie déstabilise [[Napoléon Bonaparte|Napoléon 1er]].
+Cette stratégie déstabilise [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]].
 
 L'empereur cherche constamment à contraindre ses adversaires à combattre, mais ceux-ci continuent de reculer.
 
@@ -103,11 +103,11 @@ Les chevaux meurent en grand nombre, les convois prennent du retard et les malad
 
 La Grande Armée perd progressivement une partie importante de ses effectifs, sans avoir livré de bataille décisive.
 
-[[Napoléon Bonaparte|Napoléon 1er]] comprend qu'il ne pourra probablement pas obtenir la victoire aussi rapidement qu'il l'avait prévu.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] comprend qu'il ne pourra probablement pas obtenir la victoire aussi rapidement qu'il l'avait prévu.
 
 ## La [[campagne de Biélorussie]] et les premières difficultés (juillet-août 1812)
 
-Au début de juillet, [[Napoléon Bonaparte|Napoléon 1er]] poursuit son avancée vers l'est.
+Au début de juillet, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] poursuit son avancée vers l'est.
 
 Il cherche notamment à empêcher les armées de [[Mikhaïl Barclay de Tolly]] et de [[Piotr Ivanovitch Bagration]] de se rejoindre.
 
@@ -117,7 +117,7 @@ Au sud, [[Louis-Nicolas Davout]] tente de bloquer la progression de [[Piotr Ivan
 
 Plus au nord, les Français affrontent les forces russes autour d'Ostrovno et de Vitebsk.
 
-Le **28 juillet 1812**, [[Napoléon Bonaparte|Napoléon 1er]] entre dans [[Vitebsk]]. Il espère pouvoir y engager une bataille décisive, mais [[Mikhaïl Barclay de Tolly]] a déjà ordonné le retrait de ses troupes.
+Le **28 juillet 1812**, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] entre dans [[Vitebsk]]. Il espère pouvoir y engager une bataille décisive, mais [[Mikhaïl Barclay de Tolly]] a déjà ordonné le retrait de ses troupes.
 
 L'empereur décide alors de ralentir temporairement sa progression afin de réorganiser ses forces.
 
@@ -129,7 +129,7 @@ Par ailleurs, les Russes détruisent ou évacuent une partie des ressources disp
 
 Cette politique de terre brûlée, combinée aux distances et aux difficultés logistiques, prive progressivement la Grande Armée de ressources indispensables.
 
-[[Napoléon Bonaparte|Napoléon 1er]] doit désormais choisir entre consolider ses positions ou poursuivre son avancée.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] doit désormais choisir entre consolider ses positions ou poursuivre son avancée.
 
 Il décide de continuer vers [[Smolensk]], où les armées russes viennent de se regrouper.
 
@@ -139,7 +139,7 @@ Au début du mois d'août, les armées russes de [[Mikhaïl Barclay de Tolly]] e
 
 La ville constitue une position stratégique importante sur la route menant à Moscou.
 
-[[Napoléon Bonaparte|Napoléon 1er]] souhaite y engager les Russes et les empêcher de poursuivre leur retraite.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] souhaite y engager les Russes et les empêcher de poursuivre leur retraite.
 
 Le **16 août 1812**, les combats commencent autour de la ville.
 
@@ -151,7 +151,7 @@ La ville subit d'importantes destructions et les Russes finissent par l'évacuer
 
 Le **18 août**, les Français prennent le contrôle de Smolensk.
 
-La victoire permet à [[Napoléon Bonaparte|Napoléon 1er]] de poursuivre son avancée vers [[Moscou]], mais elle ne correspond pas à ses attentes.
+La victoire permet à [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] de poursuivre son avancée vers [[Moscou]], mais elle ne correspond pas à ses attentes.
 
 Une nouvelle fois, les principales forces russes ont réussi à échapper à la destruction.
 
@@ -173,7 +173,7 @@ L'armée française approche désormais de [[Moscou]], ville dont la valeur poli
 
 Les Russes décident finalement de livrer bataille dans la région de Borodino, sur la route de Moscou.
 
-[[Napoléon Bonaparte|Napoléon 1er]] se rapproche de son objectif, mais son armée est déjà considérablement affaiblie.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] se rapproche de son objectif, mais son armée est déjà considérablement affaiblie.
 
 Les soldats sont épuisés, les effectifs ont diminué et les difficultés de ravitaillement persistent.
 
@@ -185,11 +185,11 @@ Le **7 septembre 1812**, les armées françaises et russes s'affrontent lors de 
 
 Il s'agit de l'affrontement le plus important de toute la campagne.
 
-[[Napoléon Bonaparte|Napoléon 1er]] dispose d'environ 130 000 hommes, tandis que [[Mikhaïl Koutouzov]] rassemble approximativement 120 000 soldats.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] dispose d'environ 130 000 hommes, tandis que [[Mikhaïl Koutouzov]] rassemble approximativement 120 000 soldats.
 
 Les Russes ont organisé leurs positions défensives autour de plusieurs ouvrages fortifiés, notamment les redoutes de [[Piotr Ivanovitch Bagration]] et la grande redoute de Raïevski.
 
-[[Napoléon Bonaparte|Napoléon 1er]] décide de concentrer ses attaques sur les principales positions russes afin de désorganiser leur défense.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] décide de concentrer ses attaques sur les principales positions russes afin de désorganiser leur défense.
 
 Les combats sont particulièrement violents.
 
@@ -207,13 +207,13 @@ La bataille constitue une victoire tactique française, mais elle ne permet pas 
 
 L'armée russe conserve suffisamment de forces pour poursuivre la guerre.
 
-[[Napoléon Bonaparte|Napoléon 1er]] peut désormais avancer vers Moscou.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] peut désormais avancer vers Moscou.
 
 ## La prise de Moscou et l'incendie de la ville (septembre-octobre 1812)
 
 Le **14 septembre 1812**, les troupes françaises entrent dans Moscou.
 
-[[Napoléon Bonaparte|Napoléon 1er]] s'attend à trouver une ville dont la prise contraindra Alexandre Ier à négocier la paix.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] s'attend à trouver une ville dont la prise contraindra Alexandre Ier à négocier la paix.
 
 Mais [[Moscou]] est presque entièrement abandonnée par ses habitants et les autorités russes.
 
@@ -223,7 +223,7 @@ Peu après l'entrée des troupes françaises, de gigantesques incendies se décl
 
 Les flammes se propagent rapidement et détruisent une partie considérable de Moscou. Les causes exactes et les responsabilités de ces incendies ont fait l'objet de débats historiques, mais les destructions sont particulièrement importantes.
 
-[[Napoléon Bonaparte|Napoléon 1er]] s'installe au Kremlin et attend une proposition de paix de la part d'[[Alexandre Ier de Russie]].
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] s'installe au Kremlin et attend une proposition de paix de la part d'[[Alexandre Ier de Russie (23 décembre 1777-1er décembre 1825)]].
 
 Mais le tsar refuse de négocier.
 
@@ -233,7 +233,7 @@ La situation française devient de plus en plus difficile. Les soldats manquent 
 
 Pendant ce temps, [[Mikhaïl Koutouzov]] réorganise son armée au sud de Moscou, notamment autour du [[camp de Taroutino]].
 
-[[Napoléon Bonaparte|Napoléon 1er]] comprend progressivement que la prise de Moscou ne lui a apporté aucun avantage politique décisif.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] comprend progressivement que la prise de Moscou ne lui a apporté aucun avantage politique décisif.
 
 Il décide néanmoins d'attendre encore, espérant obtenir une réponse du tsar.
 
@@ -243,7 +243,7 @@ L'empereur français doit finalement se résoudre à quitter Moscou.
 
 ## La retraite de Russie (octobre-novembre 1812)
 
-Le **19 octobre 1812**, [[Napoléon Bonaparte|Napoléon 1er]] ordonne le départ de ses troupes de Moscou.
+Le **19 octobre 1812**, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] ordonne le départ de ses troupes de Moscou.
 
 La Grande Armée entame une retraite qui va rapidement se transformer en catastrophe.
 
@@ -253,7 +253,7 @@ Mais les Russes lui barrent la route.
 
 Le 24 octobre 1812, les deux armées s'affrontent lors de la [[Bataille de Maloyaroslavets (24 octobre 1812)|Bataille de Maloyaroslavets]].
 
-Les Français remportent plusieurs succès locaux, mais [[Mikhaïl Koutouzov]] conserve une position qui empêche [[Napoléon Bonaparte|Napoléon 1er]] de poursuivre son itinéraire vers le sud.
+Les Français remportent plusieurs succès locaux, mais [[Mikhaïl Koutouzov]] conserve une position qui empêche [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] de poursuivre son itinéraire vers le sud.
 
 L'empereur décide alors de reprendre la route de Smolensk, celle-là même qu'il avait empruntée pendant l'invasion.
 
@@ -289,7 +289,7 @@ Les Russes cherchent à encercler les Français en attaquant simultanément depu
 
 L'amiral Pavel Tchitchagov menace de leur barrer la route à l'ouest, tandis que les forces de Wittgenstein progressent depuis le nord. Koutouzov poursuit les Français depuis l'est.
 
-[[Napoléon Bonaparte|Napoléon 1er]] doit absolument franchir la rivière pour éviter l'encerclement.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] doit absolument franchir la rivière pour éviter l'encerclement.
 
 Le **26 novembre 1812**, les Français commencent à organiser le passage de la Bérézina près du village de Studienka.
 
@@ -301,11 +301,11 @@ Les combats se poursuivent jusqu'au **29 novembre 1812**.
 
 Le franchissement est particulièrement meurtrier. Une partie importante des soldats, des civils accompagnant l'armée et des équipements est perdue dans les combats et la désorganisation générale.
 
-Cependant, [[Napoléon Bonaparte|Napoléon 1er]] réussit à éviter l'encerclement complet de ses forces.
+Cependant, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] réussit à éviter l'encerclement complet de ses forces.
 
 Le passage de la Bérézina est souvent considéré comme l'un des épisodes les plus dramatiques de la retraite de Russie.
 
-Il constitue également un succès militaire relatif pour [[Napoléon Bonaparte|Napoléon 1er]] : malgré les pertes considérables, une partie de son armée échappe à la destruction immédiate.
+Il constitue également un succès militaire relatif pour [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] : malgré les pertes considérables, une partie de son armée échappe à la destruction immédiate.
 
 ## L'effondrement de la Grande Armée et la fin de la campagne (décembre 1812)
 
@@ -351,14 +351,14 @@ Le **30 décembre 1812**, le général prussien [[Ludwig Yorck]] signe la [[Conv
 
 En 1813, la Prusse rejoint ouvertement la coalition contre la France.
 
-L'Autriche finit également par se retourner contre [[Napoléon Bonaparte|Napoléon 1er]].
+L'Autriche finit également par se retourner contre [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]].
 
 La [[Russie]] devient ainsi le principal moteur de la [[Sixième Coalition]], qui rassemble progressivement la [[Prusse]], le [[Royaume-Uni]], la [[Suède]] et l'[[Autriche]].
 
-La guerre se poursuit en Allemagne, où [[Napoléon Bonaparte|Napoléon 1er]] tente de reconstituer une nouvelle armée.
+La guerre se poursuit en Allemagne, où [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] tente de reconstituer une nouvelle armée.
 
 Mais les ressources humaines et militaires de l'Empire sont désormais considérablement affaiblies.
 
 La campagne de Russie marque donc un tournant majeur dans les guerres napoléoniennes.
 
-Elle ne provoque pas immédiatement la chute de [[Napoléon Bonaparte|Napoléon 1er]], mais elle détruit une grande partie de sa puissance militaire et rend possible la constitution d'une coalition ennemie capable de le vaincre.
+Elle ne provoque pas immédiatement la chute de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]], mais elle détruit une grande partie de sa puissance militaire et rend possible la constitution d'une coalition ennemie capable de le vaincre.

@@ -18,13 +18,13 @@ Sa position géographique en fait un point d'appui stratégique pour les opérat
 
 La Septimanie demeure ainsi sous domination musulmane pendant plusieurs décennies, malgré les campagnes militaires entreprises par les souverains francs.
 
-## Les premières tentatives de [[Charles Martel]]
+## Les premières tentatives de [[Charles Martel (688-22 octobre 741)]]
 
-En **737**, [[Charles Martel]] mène une importante campagne militaire dans le sud de la Gaule. Il reprend notamment Avignon et affronte une armée musulmane venue porter secours à Narbonne, près de la rivière Berre.
+En **737**, [[Charles Martel (688-22 octobre 741)]] mène une importante campagne militaire dans le sud de la Gaule. Il reprend notamment Avignon et affronte une armée musulmane venue porter secours à Narbonne, près de la rivière Berre.
 
 Malgré cette victoire, il ne parvient pas à prendre la ville. Narbonne conserve sa garnison et reste sous domination musulmane.
 
-À la mort de [[Charles Martel]], en **741**, la situation demeure donc inchangée sur ce point.
+À la mort de [[Charles Martel (688-22 octobre 741)]], en **741**, la situation demeure donc inchangée sur ce point.
 
 ## L'arrivée au pouvoir de [[Pépin le Bref]]
 

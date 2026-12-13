@@ -3,7 +3,7 @@
 - **Date :** 18 juin 1815
 - **Lieu :** Waterloo, dans l'actuelle Belgique, à environ 15 km au sud de Bruxelles.
 - **Belligérants :** Empire français contre coalition de la Septième Coalition (Royaume-Uni, Prusse, Pays-Bas, Hanovre, Brunswick et Nassau).
-- **Commandant français :** [[Napoléon Bonaparte|Napoléon 1er]].
+- **Commandant français :** [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]].
 - **Commandants alliés :** [[Arthur Wellesley|Arthur Wellesley, duc de Wellington]] et [[Gebhard Leberecht von Blücher]].
 - **Principaux généraux français :** [[Michel Ney]], [[Emmanuel de Grouchy]], [[Jean-Baptiste Drouet d'Erlon]], [[Honoré Charles Reille]] et [[Henri-Gatien Bertrand]].
 - **Principaux généraux alliés :** [[Arthur Wellesley]], [[Gebhard Leberecht von Blücher]], [[Thomas Picton]], [[Henry Paget]] et [[Friedrich von Bülow]].
@@ -19,33 +19,33 @@
 
 ## Le retour de Napoléon : les Cent-Jours (1815)
 
-Le **6 avril 1814**, après la défaite de la France face à la Sixième Coalition, [[Napoléon Bonaparte|Napoléon 1er]] abdique une première fois.
+Le **6 avril 1814**, après la défaite de la France face à la Sixième Coalition, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] abdique une première fois.
 
 Les puissances européennes décident de le remplacer par [[Louis XVIII]], frère de [[Louis XVI]], et de rétablir la monarchie française.
 
-[[Napoléon Bonaparte|Napoléon 1er]] reçoit la souveraineté sur l'île d'[[Elbe]], au large de l'Italie. Il conserve un titre impérial, une petite armée et une cour, mais il est désormais éloigné du pouvoir français.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] reçoit la souveraineté sur l'île d'[[Elbe]], au large de l'Italie. Il conserve un titre impérial, une petite armée et une cour, mais il est désormais éloigné du pouvoir français.
 
-Le **1er mars 1815**, [[Napoléon Bonaparte|Napoléon 1er]] débarque à [[Golfe-Juan]], dans le sud de la France, avec environ un millier d'hommes.
+Le **1er mars 1815**, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] débarque à [[Golfe-Juan]], dans le sud de la France, avec environ un millier d'hommes.
 
 Son objectif est de reprendre le pouvoir.
 
 Il remonte progressivement vers Paris en traversant les Alpes et la Provence. Sur son chemin, plusieurs régiments envoyés pour l'arrêter se rallient à lui.
 
-L'un des épisodes les plus célèbres se déroule à [[Laffrey]], où [[Napoléon Bonaparte|Napoléon 1er]] se présente devant des soldats royalistes et leur lance, selon le récit traditionnel :
+L'un des épisodes les plus célèbres se déroule à [[Laffrey]], où [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] se présente devant des soldats royalistes et leur lance, selon le récit traditionnel :
 
 **« S'il en est un parmi vous qui veuille tuer son empereur, me voici ! »**
 
 Les soldats refusent de tirer et rejoignent ses rangs.
 
-Le **20 mars 1815**, [[Napoléon Bonaparte]] entre dans [[Paris]]. [[Louis XVIII]] a fui la capitale et le gouvernement royal s'effondre.
+Le **20 mars 1815**, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] entre dans [[Paris]]. [[Louis XVIII]] a fui la capitale et le gouvernement royal s'effondre.
 
 Cette période de retour au pouvoir est appelée les **Cent-Jours**.
 
-Cependant, les monarchies européennes refusent de reconnaître ce retour. Elles considèrent [[Napoléon Bonaparte]] comme une menace pour l'équilibre politique du continent.
+Cependant, les monarchies européennes refusent de reconnaître ce retour. Elles considèrent [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] comme une menace pour l'équilibre politique du continent.
 
 ## La [[Septième Coalition]] (1815)
 
-Dès le retour de [[Napoléon Bonaparte|Napoléon 1er]], les grandes puissances européennes décident de reprendre les armes.
+Dès le retour de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]], les grandes puissances européennes décident de reprendre les armes.
 
 Une nouvelle alliance se constitue : la **[[Septième Coalition]]**.
 
@@ -53,7 +53,7 @@ Elle rassemble principalement :
 
 - **Le Royaume-Uni :** dirigé par le prince régent [[George IV de Grande Bretagne]], il finance et soutient militairement la coalition.
 - **Le royaume de Prusse :** dirigé par le roi [[Frédéric-Guillaume III]], il souhaite mettre définitivement fin à la puissance militaire française.
-- **L'Empire d'Autriche :** dirigé par [[François Ier d'Autriche]], il refuse le retour de [[Napoléon Bonaparte|Napoléon 1er]].
+- **L'Empire d'Autriche :** dirigé par [[François Ier d'Autriche]], il refuse le retour de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]].
 - **L'Empire russe :** dirigé par [[Alexandre Ier]], il participe également à la mobilisation contre la France.
 - **Le royaume des Pays-Bas :** dirigé par [[Guillaume Ier des Pays-Bas]], il fournit notamment des troupes à l'armée commandée par Wellington.
 
@@ -61,7 +61,7 @@ Les forces de la coalition sont réparties en plusieurs armées. Deux d'entre el
 
 Les armées autrichiennes et russes doivent également intervenir, mais elles sont encore éloignées du théâtre principal des opérations.
 
-[[Napoléon Bonaparte|Napoléon 1er]] comprend qu'il ne peut pas attendre leur arrivée.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] comprend qu'il ne peut pas attendre leur arrivée.
 
 Si les différentes armées alliées parviennent à se rejoindre, la France sera confrontée à une supériorité numérique écrasante.
 
@@ -99,7 +99,7 @@ Enfin, le terrain est fortement détrempé par les pluies tombées pendant la nu
 
 ## Les commandants des deux armées
 
-**[[Napoléon Bonaparte|Napoléon 1er]]**
+**[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]]**
 
 Empereur des Français, 46 ans. Il commande personnellement l'armée française. Après son retour de l'île d'Elbe, il cherche à consolider son pouvoir en remportant une victoire rapide contre les armées de la coalition.
 
@@ -119,7 +119,7 @@ Il entretient une relation de coopération militaire avec Wellington et s'est en
 - **[[Emmanuel de Grouchy]] :** maréchal de France, il reçoit la mission de poursuivre les forces prussiennes après leur défaite à Ligny.
 - **[[Jean-Baptiste Drouet d'Erlon]] :** général commandant le Ier corps d'armée, il participe aux opérations des 16 et 18 juin.
 - **[[Honoré Charles Reille]] :** général commandant le IIe corps, il mène notamment les attaques contre Hougoumont.
-- **[[Henri-Gatien Bertrand]] :** général et proche collaborateur de [[Napoléon Bonaparte|Napoléon 1er]], il accompagne l'empereur pendant la campagne.
+- **[[Henri-Gatien Bertrand]] :** général et proche collaborateur de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]], il accompagne l'empereur pendant la campagne.
 
 ## Les principaux généraux alliés
 
@@ -135,7 +135,7 @@ Il entretient une relation de coopération militaire avec Wellington et s'est en
 
 ## 1. L'offensive française en Belgique (15 juin 1815)
 
-Le **15 juin 1815**, [[Napoléon Bonaparte|Napoléon 1er]] franchit la frontière française et pénètre sur le territoire du **Royaume uni des Pays-Bas**, dans les provinces correspondant aujourd'hui à la Belgique. Les historiens l'appelle la [[Campagne de Belgique]].
+Le **15 juin 1815**, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] franchit la frontière française et pénètre sur le territoire du **Royaume uni des Pays-Bas**, dans les provinces correspondant aujourd'hui à la Belgique. Les historiens l'appelle la [[Campagne de Belgique]].
 
 Il choisit de pénétrer entre les positions britanniques et prussiennes.
 
@@ -167,7 +167,7 @@ Les combats sont particulièrement violents. Les Français tentent de repousser 
 
 Ney ne réussit donc pas à prendre le carrefour.
 
-Pendant ce temps, [[Napoléon Bonaparte|Napoléon 1er]] affronte les Prussiens à Ligny.
+Pendant ce temps, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] affronte les Prussiens à Ligny.
 
 La situation est particulière : deux batailles se déroulent simultanément, à quelques kilomètres l'une de l'autre.
 
@@ -187,7 +187,7 @@ Les Français attaquent leurs positions avec leur infanterie et leur artillerie.
 
 Les combats sont extrêmement violents.
 
-[[Napoléon Bonaparte]] cherche à concentrer ses forces sur le centre prussien afin de désorganiser l'ensemble du dispositif.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] cherche à concentrer ses forces sur le centre prussien afin de désorganiser l'ensemble du dispositif.
 
 Après plusieurs heures d'affrontements, les Français parviennent à repousser les Prussiens.
 
@@ -201,7 +201,7 @@ Cependant, l'armée prussienne n'est pas détruite.
 
 Malgré ses pertes, elle conserve une partie importante de ses effectifs et parvient à se retirer.
 
-**[[Napoléon Bonaparte|Napoléon 1er]] vient de remporter sa dernière victoire militaire importante.**
+**[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] vient de remporter sa dernière victoire militaire importante.**
 
 Il pense néanmoins avoir suffisamment affaibli les Prussiens pour pouvoir concentrer ses forces contre Wellington.
 
@@ -213,7 +213,7 @@ Il rejoint une position qu'il avait déjà étudiée : la crête du Mont-Saint-J
 
 De son côté, Blücher réorganise son armée.
 
-[[Napoléon Bonaparte|Napoléon Ier]] pense que les Prussiens vont se retirer vers l'est, en direction de leurs lignes de communication.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] pense que les Prussiens vont se retirer vers l'est, en direction de leurs lignes de communication.
 
 Il confie alors au maréchal [[Emmanuel de Grouchy]] une importante force d'environ 33 000 hommes afin de poursuivre les Prussiens et de les empêcher de rejoindre Wellington.
 
@@ -225,7 +225,7 @@ Cette direction lui permet de maintenir le contact avec Wellington et de prépar
 
 [[Emmanuel de Grouchy]] poursuit les forces prussiennes, mais ne parvient pas à empêcher leur réorganisation.
 
-Le **17 juin**, [[Napoléon Bonaparte|Napoléon 1er]] rejoint les positions abandonnées par Wellington et découvre que son adversaire s'est installé sur une crête favorable à la défense.
+Le **17 juin**, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] rejoint les positions abandonnées par Wellington et découvre que son adversaire s'est installé sur une crête favorable à la défense.
 
 Il comprend qu'il devra livrer bataille le lendemain.
 
@@ -259,11 +259,11 @@ Vers la fin de la matinée, les premiers mouvements offensifs commencent.
 
 ## 6. L'attaque contre Hougoumont : une diversion qui devient une bataille majeure (vers 11 h 30)
 
-[[Napoléon Bonaparte|Napoléon 1er]] ordonne au IIe corps de [[Honoré Charles Reille]] d'attaquer la ferme fortifiée de [[Hougoumont]]. **[[Hougoumont]]** est un château-ferme fortifié situé à Braine-l'Alleud, en Belgique, devenu célèbre lors de la **bataille de Waterloo**, le **18 juin 1815**
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] ordonne au IIe corps de [[Honoré Charles Reille]] d'attaquer la ferme fortifiée de [[Hougoumont]]. **[[Hougoumont]]** est un château-ferme fortifié situé à Braine-l'Alleud, en Belgique, devenu célèbre lors de la **bataille de Waterloo**, le **18 juin 1815**
 
 L'objectif initial est de fixer une partie des forces de Wellington sur son aile droite.
 
-[[Napoléon Bonaparte|Napoléon 1er]] espère que les Britanniques seront obligés d'envoyer des renforts pour défendre cette position.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] espère que les Britanniques seront obligés d'envoyer des renforts pour défendre cette position.
 
 Cela permettrait ensuite aux Français de concentrer leur véritable attaque sur le centre allié.
 
@@ -285,7 +285,7 @@ L'attaque, qui devait initialement détourner l'attention de Wellington, mobilis
 
 ## 7. L'attaque française contre le centre allié (vers 13 h 30)
 
-Pendant que les combats se poursuivent à [[Hougoumont]], [[Napoléon Bonaparte|Napoléon 1er]] ordonne une offensive contre le centre gauche de Wellington.
+Pendant que les combats se poursuivent à [[Hougoumont]], [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] ordonne une offensive contre le centre gauche de Wellington.
 
 Le Ier corps de [[Jean-Baptiste Drouet d'Erlon]] avance vers les positions alliées.
 
@@ -349,7 +349,7 @@ Le IVe corps de [[Friedrich von Bülow]] progresse en direction de [[Plancenoit]
 
 Cette arrivée constitue une menace considérable.
 
-[[Napoléon Bonaparte|Napoléon 1er]] doit désormais combattre sur deux fronts.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] doit désormais combattre sur deux fronts.
 
 Il ne peut plus concentrer librement toutes ses forces contre [[Arthur Wellesley|Wellington]].
 
@@ -391,7 +391,7 @@ Le maréchal [[Michel Ney]] comprend qu'il existe une possibilité de rupture.
 
 Il réclame des renforts pour exploiter cette situation.
 
-Mais [[Napoléon Bonaparte|Napoléon 1er]] doit simultanément faire face à l'avancée des Prussiens vers [[Plancenoit]].
+Mais [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] doit simultanément faire face à l'avancée des Prussiens vers [[Plancenoit]].
 
 Il ne peut pas engager immédiatement toutes ses réserves contre [[Arthur Wellesley|Wellington]].
 
@@ -405,7 +405,7 @@ Les Prussiens cherchent à prendre le village pour contourner l'armée de Napol�
 
 Les Français opposent une résistance importante.
 
-[[Napoléon Bonaparte|Napoléon 1er]] doit engager des unités de la Jeune Garde pour empêcher les Prussiens de progresser.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] doit engager des unités de la Jeune Garde pour empêcher les Prussiens de progresser.
 
 Les affrontements se déroulent dans les rues et autour des bâtiments.
 
@@ -419,13 +419,13 @@ Les Prussiens disposent de renforts qui continuent d'arriver.
 
 La position française devient de plus en plus difficile à maintenir.
 
-[[Napoléon Bonaparte]] doit faire face à une situation critique : s'il perd [[Plancenoit]], son armée risque d'être prise à revers.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] doit faire face à une situation critique : s'il perd [[Plancenoit]], son armée risque d'être prise à revers.
 
 Les combats obligent l'empereur à détourner une partie de ses forces de la bataille principale contre Wellington.
 
 ## 12. L'ultime décision : engager la Garde impériale (vers 19 h 30 – 20 h)
 
-La journée avance et [[Napoléon Bonaparte|Napoléon 1er]] comprend que le temps joue désormais contre lui.
+La journée avance et [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] comprend que le temps joue désormais contre lui.
 
 L'armée de [[Arthur Wellesley|Wellington]] a subi de lourdes pertes, mais elle tient toujours sa position.
 
@@ -475,7 +475,7 @@ Au centre, [[Arthur Wellesley|Wellington]] ordonne à ses troupes de reprendre l
 
 Les Français sont désormais menacés de plusieurs côtés.
 
-[[Napoléon Bonaparte|Napoléon 1er]] tente de maintenir une partie de son armée, mais la situation devient incontrôlable.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] tente de maintenir une partie de son armée, mais la situation devient incontrôlable.
 
 La retraite se transforme en fuite pour une partie des soldats.
 
@@ -497,13 +497,13 @@ La bataille de Waterloo est devenue le symbole de la fin de l'Empire napoléonie
 
 ## La seconde abdication de Napoléon (22 juin 1815)
 
-Après sa défaite, [[Napoléon Bonaparte|Napoléon 1er]] retourne à Paris.
+Après sa défaite, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] retourne à Paris.
 
 La situation politique est devenue extrêmement difficile.
 
-Les représentants politiques ne souhaitent pas poursuivre la guerre et comprennent que le maintien de [[Napoléon Bonaparte|Napoléon 1er]] au pouvoir risque de provoquer une nouvelle occupation de la France.
+Les représentants politiques ne souhaitent pas poursuivre la guerre et comprennent que le maintien de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] au pouvoir risque de provoquer une nouvelle occupation de la France.
 
-Le **22 juin 1815**, [[Napoléon Bonaparte]] abdique une seconde fois.
+Le **22 juin 1815**, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] abdique une seconde fois.
 
 Il renonce au trône en faveur de son fils, [[Napoléon II]], alors âgé de quatre ans.
 
@@ -517,7 +517,7 @@ Les Cent-Jours viennent de prendre fin.
 
 Après la seconde abdication de Napoléon, [[Louis XVIII]] retrouve le trône de France.
 
-Il avait déjà été roi entre 1814 et 1815, avant le retour de [[Napoléon Bonaparte]].
+Il avait déjà été roi entre 1814 et 1815, avant le retour de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]].
 
 La monarchie est donc restaurée une seconde fois.
 
@@ -550,7 +550,7 @@ Cette paix marque la fin de la période des guerres napoléoniennes.
 
 Waterloo occupe une place particulière dans l'histoire militaire.
 
-Pendant près de vingt ans, [[Napoléon Bonaparte|Napoléon 1er]] a remporté des victoires contre les principales puissances européennes.
+Pendant près de vingt ans, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] a remporté des victoires contre les principales puissances européennes.
 
 Il a vaincu les Autrichiens à [[Bataille de Marengo (1800)]], les Austro-Russes à [[Austerlitz]], les Prussiens à [[Iéna]] et les Russes à [[Friedland]].
 

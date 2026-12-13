@@ -4,7 +4,7 @@ C'est probablement l'une des scènes les plus célèbres de toute l'épopée nap
 
 La nuit tombe sur le champ de bataille. Le froid est intense. Les soldats français ont passé plusieurs jours à marcher, à bivouaquer et à préparer l'affrontement.
 
-Le lendemain, le **2 décembre 1805**, sera le premier anniversaire du sacre de [[Napoléon Bonaparte]].
+Le lendemain, le **2 décembre 1805**, sera le premier anniversaire du sacre de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]].
 
 L'empereur décide de passer une partie de la soirée au milieu de ses soldats.
 
@@ -14,7 +14,7 @@ Il ne se contente pas de rester dans son quartier général : il veut être vu, 
 
 Les témoignages rapportent plusieurs échanges entre l'empereur et ses soldats.
 
-Certains l'interpellent directement. D'autres plaisantent sur la bataille à venir. L'un des soldats aurait notamment lancé que [[Napoléon Bonaparte]] n'aurait même pas besoin de combattre le lendemain, car ses hommes feraient le travail à sa place.
+Certains l'interpellent directement. D'autres plaisantent sur la bataille à venir. L'un des soldats aurait notamment lancé que [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] n'aurait même pas besoin de combattre le lendemain, car ses hommes feraient le travail à sa place.
 
 La scène prend une tournure extraordinaire lorsque les soldats commencent à allumer des torches improvisées.
 

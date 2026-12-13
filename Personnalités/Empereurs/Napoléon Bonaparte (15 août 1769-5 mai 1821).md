@@ -2,7 +2,6 @@
 aliases:
   - Napoléon
   - Napoléon Ier
-  - Napoléon 1er
   - Empereur suprême
 ---
 # Informations générales
@@ -18,10 +17,10 @@ aliases:
 - **Origine :** Corse
 - **Profession :** Militaire, général, homme d'État et empereur
 - **Religion :** Catholicisme
-- **Régimes politiques dirigés :** Consulat (1799-1804), Premier Empire (1804-1814, puis 1815)
+- **Régimes politiques dirigés :** [[Consulat (1799-1804)]], [[Premier Empire]] (1804-1814, puis 1815)
 - **Père :** Charles Bonaparte (Carlo Buonaparte, 1746-1785)
 - **Mère :** Maria Letizia Ramolino (1750-1836)
-- **Première épouse : [[Joséphine de Beauharnais]] (mariage en 1796, divorce en 1810)
+- **Première épouse : [[Joséphine de Beauharnais (23 juin 1763-19 mai 1814)]] (mariage en 1796, divorce en 1810)
 - **Seconde épouse :** [[Marie-Louise d'Autriche (12 décembre 1791-17 décembre 1847)]] (mariage en 1810)
 - **Enfants :**
 	- Napoléon II ([[Napoléon François Joseph Charles Bonaparte]], 1811-1832), fils de [[Marie-Louise d'Autriche (12 décembre 1791-17 décembre 1847)]]
@@ -41,7 +40,7 @@ En 1785, à seulement seize ans, il devient sous-lieutenant d'artillerie.
 
 Lorsque la [[Révolution française (1789-1793)]] éclate en 1789, Napoléon est encore un jeune officier. Il se montre initialement favorable aux idées révolutionnaires, notamment à la remise en cause des privilèges aristocratiques. Il s'intéresse également à l'indépendance de la Corse, mais ses relations avec le dirigeant nationaliste corse Pascal Paoli se détériorent. Cette rupture l'oblige à quitter l'île avec sa famille en 1793.
 
-La Révolution lui offre cependant des perspectives militaires inédites : l'armée française connaît une profonde réorganisation et les promotions deviennent davantage accessibles aux officiers talentueux.
+La [[Révolution française (1789-1793)]] lui offre cependant des perspectives militaires inédites : l'armée française connaît une profonde réorganisation et les promotions deviennent davantage accessibles aux officiers talentueux.
 
 ## 2. Les premières victoires et l'ascension militaire (1793-1795)
 
@@ -59,7 +58,7 @@ Il obtient notamment le commandement de l'armée d'Italie.
 
 ## 3. La [[Campagne d'Italie (1796-1797)]] et la gloire militaire
 
-En mars 1796, Napoléon épouse [[Joséphine de Beauharnais]]. Quelques jours plus tard, il prend le commandement de l'armée d'Italie.
+En mars 1796, Napoléon épouse [[Joséphine de Beauharnais (23 juin 1763-19 mai 1814)]]. Quelques jours plus tard, il prend le commandement de l'armée d'Italie.
 
 La situation de cette armée est difficile : les soldats manquent de moyens, de nourriture et d'équipements. Napoléon mise sur la rapidité des déplacements et la concentration de ses forces pour affronter séparément les armées autrichiennes et sardes.
 
@@ -108,6 +107,18 @@ Il entreprend de réorganiser profondément la France :
 - Signature du [[Concordat de 1801]] avec le pape, rétablissant la paix religieuse.
 - Adoption du [[Code civil]] en 1804, qui unifie une grande partie du droit français.
 
+### Le financement des campagnes militaires
+
+Malgré les difficultés financières héritées de la [[Révolution française (1789-1793)]], Napoléon Bonaparte parvient à financer de vastes campagnes militaires grâce à une organisation économique et fiscale progressivement renforcée.
+
+Il améliore notamment la collecte des impôts et rétablit la stabilité monétaire. Cependant, le financement de ses guerres repose également sur les ressources des territoires conquis.
+
+Après leurs défaites, les États ennemis doivent souvent verser d'importantes contributions financières à la France. Les territoires occupés sont également soumis à des réquisitions de nourriture, de chevaux, de matériel et parfois d'argent. Les États placés sous influence française doivent quant à eux fournir des soldats et participer à l'entretien des armées napoléoniennes.
+
+Ce système permet à Napoléon de faire supporter une partie du coût de ses campagnes militaires aux pays vaincus, limitant ainsi les dépenses directement supportées par le Trésor français.
+
+Les victoires militaires alimentent donc en partie les conquêtes suivantes. Toutefois, ce modèle présente une faiblesse majeure : il dépend du maintien des succès militaires et de la soumission des territoires dominés. Lorsque les défaites s'accumulent et que les populations se soulèvent, ce système de financement devient de plus en plus difficile à maintenir.
+
 Sur le plan militaire, la guerre reprend contre l'Autriche.
 
 En **1800**, Napoléon franchit les Alpes avec son armée et remporte la [[Bataille de Marengo (1800)]] en juin. Cette victoire permet de consolider les positions françaises en Italie et contribue à imposer la paix à l'Autriche.
@@ -116,11 +127,9 @@ Le **9 février 1801**, la France et l'Autriche signent le [[Traité de Lunévil
 
 En 1802, Napoléon devient consul à vie.
 
-En 1802, il devient consul à vie.
-
 Le **2 décembre 1804**, Napoléon est sacré empereur des Français dans la cathédrale Notre-Dame de Paris, en présence du pape Pie VII. La cérémonie marque la naissance officielle du Premier Empire. Il n'a pas souhaité être couronné à Reims comme les rois le font traditionnellement pour s'éloigner la Monarchie d'Ancien Régime.
 
-Au moment du couronnement, Napoléon prend lui-même la couronne et la place sur sa tête, au lieu de laisser le pape accomplir ce geste. Il couronne ensuite [[Joséphine de Beauharnais]] impératrice. Ce geste, préparé à l'avance, possède une forte portée symbolique : Napoléon affirme qu'il ne tient pas son pouvoir de l'Église, mais de ses propres mérites, de ses conquêtes et de la nation française.
+Au moment du couronnement, Napoléon prend lui-même la couronne et la place sur sa tête, au lieu de laisser le pape accomplir ce geste. Il couronne ensuite [[Joséphine de Beauharnais (23 juin 1763-19 mai 1814)]] impératrice. Ce geste, préparé à l'avance, possède une forte portée symbolique : Napoléon affirme qu'il ne tient pas son pouvoir de l'Église, mais de ses propres mérites, de ses conquêtes et de la nation française.
 
 Il prête également un serment constitutionnel dans lequel il promet notamment de préserver les acquis de la Révolution française. Napoléon cherche ainsi à associer la grandeur de la monarchie impériale aux principes issus de la Révolution.
 
@@ -134,7 +143,23 @@ Après la défaite française à Vertières en novembre 1803, les Français aban
 
 Cet échec met fin aux ambitions coloniales françaises dans les Caraïbes et contribue à la décision de Napoléon de vendre la [[Louisiane]] aux États-Unis en 1803.
 
-## 7. L'apogée de l'[[Empire français]] et les grandes victoires (1805-1807)
+## 7. La vente de la Louisiane aux États-Unis (1803)
+
+La Louisiane constitue un autre territoire colonial important dans les ambitions de Napoléon Bonaparte.
+
+Cette vaste région d'Amérique du Nord avait été initialement colonisée par la France sous le règne de Louis XIV. Cependant, à la suite de la guerre de Sept Ans, Louis XV avait cédé la Louisiane occidentale à l'Espagne en 1762, tandis que la Grande-Bretagne récupérait les territoires français situés à l'est du Mississippi par le traité de Paris de 1763.
+
+En 1800, Napoléon Bonaparte parvient à récupérer la Louisiane espagnole grâce au traité secret de San Ildefonso, signé avec l'Espagne. Il souhaite alors reconstituer un vaste empire colonial français en Amérique du Nord et dans les Caraïbes.
+
+Cependant, l'échec de l'expédition française à Saint-Domingue, les difficultés à maintenir une présence militaire dans les Caraïbes et les tensions croissantes avec la Grande-Bretagne compromettent ses ambitions.
+
+Napoléon décide finalement de renoncer à la Louisiane. Le **30 avril 1803**, la France signe un accord avec les États-Unis prévoyant la vente de ce territoire pour **15 millions de dollars**.
+
+Cette transaction, connue sous le nom de _vente de la Louisiane_, permet aux États-Unis de doubler leur superficie. Pour Napoléon, elle représente également un moyen de récupérer des ressources financières et d'éviter de devoir défendre un immense territoire difficilement accessible.
+
+La France ne conservera donc la Louisiane que très brièvement après l'avoir récupérée auprès de l'Espagne.
+
+## 8. L'apogée de l'[[Empire français]] et les grandes victoires (1805-1807)
 
 L'accession de Napoléon à l'Empire ne met pas fin aux tensions avec les monarchies européennes. La [[Grande-Bretagne]], l'[[Autriche]] et la [[Russie]] forment une nouvelle coalition contre la France.
 
@@ -152,17 +177,17 @@ Ce traité affaiblit considérablement l'influence autrichienne en Allemagne et 
 
 La victoire de Napoléon à Austerlitz et le [[Traité de Presbourg (26 décembre 1805)]] bouleversent profondément l'équilibre politique de l'Europe centrale.
 
-En juillet 1806, Napoléon crée la [[Confédération du Rhin (12 juillet 1806-1813)]], regroupant plusieurs États allemands placés sous sa protection. Ces États quittent le [[Saint-Empire romain germanique (2 février 962-6 août 1806)]], poussant [[François II du Saint-Empire]] à renoncer officiellement à la couronne impériale le 6 août 1806. Cette disparition met fin à une institution politique qui existait depuis le Moyen Âge.
+En juillet 1806, Napoléon crée la [[Confédération du Rhin (12 juillet 1806-1813)]], regroupant plusieurs États allemands placés sous sa protection. Ces États quittent le [[Saint-Empire romain germanique (2 février 962-6 août 1806)]], poussant [[François Ier d'Autriche (1768-1835)|François II du Saint-Empire]] à renoncer officiellement à la couronne impériale le 6 août 1806. Cette disparition met fin à une institution politique qui existait depuis le Moyen Âge.
 
 En 1806, la [[Prusse]] entre à son tour en guerre contre la France. Napoléon remporte les batailles de [[Iéna]] et d'[[Auerstaedt]] en octobre 1806, provoquant l'effondrement de l'armée prussienne.
 
 Il poursuit ensuite les forces russes vers l'est. Après des combats particulièrement difficiles à [[Eylau]] en février 1807, il remporte une victoire décisive à [[Friedland]] en juin.
 
-Le [[Traité de Tilsit (7 et 9 juillet 1807)]], signé avec le tsar [[Alexandre Ier de Russie]], met temporairement fin aux hostilités entre la [[France]] et la [[Russie]].
+Le [[Traités de Tilsit (7 et 9 juillet 1807)]], signé avec le tsar [[Alexandre Ier de Russie (23 décembre 1777-1er décembre 1825)]], met temporairement fin aux hostilités entre la [[France]] et la [[Russie]].
 
 À cette époque, Napoléon Bonaparte domine une grande partie de l'Europe continentale. Plusieurs territoires sont directement intégrés à l'Empire ou confiés à des membres de sa famille.
 
-## 8. L'Espagne, l'Autriche et les premières difficultés (1808-1811)
+## 9. L'Espagne, l'Autriche et les premières difficultés (1808-1811)
 
 Malgré ses victoires, l'Empire commence à rencontrer de nouvelles difficultés.
 
@@ -176,13 +201,13 @@ L'[[Autriche]] profite de ces difficultés pour reprendre les armes en 1809. Nap
 
 L'Autriche est contrainte de signer la paix.
 
-En 1809, Napoléon décide de se séparer de [[Joséphine de Beauharnais]]. Malgré leur attachement mutuel, leur mariage ne leur a donné aucun enfant. Or, devenu empereur, Napoléon Bonaparte souhaite assurer la continuité de sa dynastie en ayant un héritier légitime.
+En 1809, Napoléon décide de se séparer de [[Joséphine de Beauharnais (23 juin 1763-19 mai 1814)]]. Malgré leur attachement mutuel, leur mariage ne leur a donné aucun enfant. Or, devenu empereur, Napoléon Bonaparte souhaite assurer la continuité de sa dynastie en ayant un héritier légitime.
 
-La naissance de son fils naturel [[Charles Léon]] en 1806, issu de sa relation avec [[Éléonore Denuelle]], lui confirme qu'il est capable d'avoir des enfants. Il estime donc que [[Joséphine de Beauharnais]] ne pourra probablement pas lui donner d'héritier.
+La naissance de son fils naturel [[Charles Léon]] en 1806, issu de sa relation avec [[Éléonore Denuelle]], lui confirme qu'il est capable d'avoir des enfants. Il estime donc que [[Joséphine de Beauharnais (23 juin 1763-19 mai 1814)]] ne pourra probablement pas lui donner d'héritier.
 
-La dissolution de leur mariage est prononcée en décembre 1809. [[Joséphine de Beauharnais]] conserve son titre d'impératrice et s'installe au château de Malmaison. Malgré cette séparation, Napoléon continue de lui témoigner de l'affection.
+La dissolution de leur mariage est prononcée en décembre 1809. [[Joséphine de Beauharnais (23 juin 1763-19 mai 1814)]] conserve son titre d'impératrice et s'installe au château de Malmaison. Malgré cette séparation, Napoléon continue de lui témoigner de l'affection.
 
-Après sa séparation avec [[Joséphine de Beauharnais]], Napoléon Bonaparte cherche une nouvelle épouse capable de lui donner un héritier et de renforcer ses alliances diplomatiques. Son choix se porte sur [[Marie-Louise d'Autriche (12 décembre 1791-17 décembre 1847)]], fille de l'empereur [[François Ier d'Autriche]]. Ce mariage présente également un intérêt politique majeur : l'[[Autriche]] est l'une des principales puissances européennes et l'une des adversaires historiques de Napoléon 1er.
+Après sa séparation avec [[Joséphine de Beauharnais (23 juin 1763-19 mai 1814)]], Napoléon Bonaparte cherche une nouvelle épouse capable de lui donner un héritier et de renforcer ses alliances diplomatiques. Son choix se porte sur [[Marie-Louise d'Autriche (12 décembre 1791-17 décembre 1847)]], fille de l'empereur [[François Ier d'Autriche]]. Ce mariage présente également un intérêt politique majeur : l'[[Autriche]] est l'une des principales puissances européennes et l'une des adversaires historiques de Napoléon Ier.
 
 Le mariage est célébré par procuration à Vienne le **11 mars 1810**, Napoléon étant représenté par l'archiduc Charles. Marie-Louise quitte ensuite l'[[Autriche]] pour rejoindre la France. Le 27 mars, Napoléon la rencontre pour la première fois à Compiègne. Le mariage civil est célébré le 1er avril, puis le mariage religieux le lendemain, dans la chapelle du Louvre.
 
@@ -194,15 +219,15 @@ Le 20 mars 1811, [[Marie-Louise d'Autriche (12 décembre 1791-17 décembre 1847)
 
 À cette période, l'Empire semble toujours puissant, mais les conflits espagnols et les tensions diplomatiques avec la Russie fragilisent progressivement sa position.
 
-## 9. La [[Campagne de Russie (24 juin au 14-30 décembre 1812)]] et le début de la chute (1812)
+## 10. La [[Campagne de Russie (24 juin au 14-30 décembre 1812)]] et le début de la chute (1812)
 
-Les relations entre Napoléon 1er et le tsar [[Alexandre Ier de Russie]] se détériorent progressivement, notamment en raison des désaccords commerciaux liés au blocus continental, destiné à affaiblir économiquement la Grande-Bretagne.
+Les relations entre Napoléon Ier et le tsar [[Alexandre Ier de Russie (23 décembre 1777-1er décembre 1825)]] se détériorent progressivement, notamment en raison des désaccords commerciaux liés au blocus continental, destiné à affaiblir économiquement la Grande-Bretagne.
 
 En **juin 1812**, Napoléon Bonaparte lance une immense armée, composée de soldats venus de nombreux territoires européens, dans une invasion de la Russie.
 
 Il remporte plusieurs succès, notamment lors de la [[Bataille de Smolensk (16-18 août 1812)]], puis de la [[Bataille de la Moskova (7 septembre 1812)]] (Borodino), en **septembre 1812**.
 
-Il entre ensuite dans [[Moscou]], espérant contraindre le tsar [[Alexandre Ier de Russie]] à négocier la paix.
+Il entre ensuite dans [[Moscou]], espérant contraindre le tsar [[Alexandre Ier de Russie (23 décembre 1777-1er décembre 1825)]] à négocier la paix.
 
 Cependant, les Russes refusent de capituler et incendient une grande partie de la ville. Napoléon attend inutilement une proposition de négociation.
 
@@ -214,19 +239,19 @@ Napoléon Bonaparte parvient à ramener une fraction seulement de ses forces.
 
 Cette défaite marque un tournant majeur : les puissances européennes comprennent que l'Empire peut désormais être vaincu.
 
-## 10. La sixième coalition et la première abdication (1813-1814)
+## 11. La sixième coalition et la première abdication (1813-1814)
 
-Après la catastrophe russe, la [[Prusse]] rejoint les adversaires de Napoléon 1er. La [[Russie]], la [[Grande-Bretagne]], la [[Suède]] et l'[[Autriche]] finissent également par s'unir contre lui.
+Après la catastrophe russe, la [[Prusse]] rejoint les adversaires de Napoléon Ier. La [[Russie]], la [[Grande-Bretagne]], la [[Suède]] et l'[[Autriche]] finissent également par s'unir contre lui.
 
 Napoléon Bonaparte parvient encore à remporter plusieurs victoires en 1813, notamment à [[Lützen]] et à [[Bautzen]].
 
 Cependant, les armées de la coalition disposent désormais de moyens humains et matériels supérieurs.
 
-En **octobre 1813**, Napoléon Bonaparte subit une défaite majeure lors de la [[Bataille de Leipzig]], également appelée bataille des Nations. Ses forces sont contraintes de reculer vers la France.
+En **octobre 1813**, Napoléon Bonaparte subit une défaite majeure lors de la [[Bataille de Leipzig (16-19 octobre 1813)]], également appelée bataille des Nations. Ses forces sont contraintes de reculer vers la France.
 
 En **janvier 1814**, les armées ennemies envahissent le territoire français.
 
-Napoléon 1er mène alors une campagne défensive particulièrement remarquable, connue sous le nom de campagne de France. Malgré des victoires à [[Champaubert]], [[Montmirail]] et [[Montereau]], il ne parvient pas à empêcher les Alliés de prendre Paris.
+Napoléon Ier mène alors une campagne défensive particulièrement remarquable, connue sous le nom de campagne de France. Malgré des victoires à [[Champaubert]], [[Montmirail]] et [[Montereau]], il ne parvient pas à empêcher les Alliés de prendre Paris.
 
 Le 6 avril 1814, il abdique sous la pression des puissances européennes.
 
@@ -236,13 +261,13 @@ La dynastie des Bourbons est restaurée en France avec [[Louis XVIII]].
 
 Cela marque la chute de l'Empire français.
 
-La chute de l'Empire marque également un effondrement dans la vie personnelle de Napoléon 1er. Celui qui avait épousé [[Marie-Louise d'Autriche (12 décembre 1791-17 décembre 1847)]] pour assurer la pérennité de sa dynastie se retrouve séparé de son épouse et de son fils. Malgré ses espoirs de retrouver sa famille, [[Marie-Louise d'Autriche (12 décembre 1791-17 décembre 1847)]] construit désormais une nouvelle existence en Autriche, puis dans le duché de Parme, aux côtés de [[Adam Albert de Neipperg]]. Celui-ci avait décoré Napoléon 1er de la légion d'honneur en 1810, et avait été affecté à la protection de [[Marie-Louise d'Autriche (12 décembre 1791-17 décembre 1847)]], par le père de celle-ci, [[François Ier d'Autriche]].
+La chute de l'Empire marque également un effondrement dans la vie personnelle de Napoléon Ier. Celui qui avait épousé [[Marie-Louise d'Autriche (12 décembre 1791-17 décembre 1847)]] pour assurer la pérennité de sa dynastie se retrouve séparé de son épouse et de son fils. Malgré ses espoirs de retrouver sa famille, [[Marie-Louise d'Autriche (12 décembre 1791-17 décembre 1847)]] construit désormais une nouvelle existence en Autriche, puis dans le duché de Parme, aux côtés de [[Adam Albert de Neipperg]]. Celui-ci avait décoré Napoléon Ier de la légion d'honneur en 1810, et avait été affecté à la protection de [[Marie-Louise d'Autriche (12 décembre 1791-17 décembre 1847)]], par le père de celle-ci, [[François Ier d'Autriche]].
 
 Napoléon doit ainsi affronter ses dernières années sans celle qu'il avait choisie pour partager son trône, ni l'enfant qu'il destinait à lui succéder. Cette solitude donne une dimension particulièrement tragique à la fin de son parcours : après avoir cherché à maîtriser le destin de l'Europe, il ne parvient même plus à préserver sa propre famille.
 
-## 11. Les [[Cent-Jours (1815)]] et la [[Bataille de Waterloo (18 juin 1805)]]
+## 12. Les [[Cent-Jours (1815)]] et la [[Bataille de Waterloo (18 juin 1805)]]
 
-L'exil de [[Napoléon 1er]] ne dure pas longtemps.
+L'exil de [[Napoléon Ier]] ne dure pas longtemps.
 
 Le **1er mars 1815**, il débarque dans le sud de la France avec quelques centaines de soldats. Les troupes envoyées pour l'arrêter finissent par se rallier à lui.
 
@@ -258,7 +283,7 @@ Deux jours plus tard, le 18 juin, il affronte les Britanniques et leurs alliés 
 
 Les troupes françaises sont finalement vaincues, notamment grâce à l'arrivée de l'armée prussienne commandée par [[Gebhard Leberecht von Blücher]].
 
-Cette défaite met définitivement fin aux ambitions impériales de Napoléon 1er.
+Cette défaite met définitivement fin aux ambitions impériales de Napoléon Ier.
 
 Il abdique une seconde fois le **22 juin 1815**.
 
@@ -276,7 +301,7 @@ L'autopsie conclut à un cancer de l'estomac, même si les circonstances exactes
 
 En 1840, ses cendres sont rapatriées en France sous le règne de [[Louis-Philippe Ier]]. Il repose depuis 1861 aux Invalides, à Paris.
 
-La disparition de Napoléon ne marque pas seulement la fin d'un homme, mais aussi l'échec de la dynastie qu'il avait tant cherché à établir. Son fils, [[Napoléon II]], qui devait un jour lui succéder, ne régnera finalement jamais réellement sur la France. 
+La disparition de Napoléon Ier ne marque pas seulement la fin d'un homme, mais aussi l'échec de la dynastie qu'il avait tant cherché à établir. Son fils, [[Napoléon II]], qui devait un jour lui succéder, ne régnera finalement jamais réellement sur la France. 
 
 Après la seconde abdication de son père en **1815**, il est brièvement reconnu comme empereur par les institutions françaises, mais reste en Autriche, loin du pouvoir. Il meurt le La disparition de Napoléon ne marque pas seulement la fin d'un homme, mais aussi l'échec de la dynastie qu'il avait tant cherché à établir. 
 

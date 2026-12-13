@@ -70,7 +70,7 @@ L'application des Lois nouvelles provoque une opposition particulièrement viole
 
 Pour faire appliquer les réformes, Charles Quint envoie au Pérou un nouveau vice-roi, [[Blasco Núñez Vela]], chargé de représenter directement l'autorité royale.
 
-En 1544, les encomenderos se soulèvent sous la direction de [[Gonzalo Pizarro]], frère du conquérant [[Francisco Pizarro]]. Ils refusent l'application des nouvelles dispositions et réclament leur suspension.
+En 1544, les encomenderos se soulèvent sous la direction de [[Gonzalo Pizarro]], frère du conquérant [[Francisco Pizarro (1478-26 juin 1541)]]. Ils refusent l'application des nouvelles dispositions et réclament leur suspension.
 
 Le conflit dégénère en guerre ouverte. Le vice-roi est capturé puis chassé du pouvoir, mais il reprend les armes contre les rebelles.
 

@@ -6,7 +6,7 @@ aliases:
 - **Date :** Octobre 732 (date exacte discutée)
 - **Lieu :** Entre Poitiers et Tours, dans l'actuelle France (emplacement exact inconnu)
 - **Belligérants :** Royaume franc contre armée omeyyade d'Al-Andalus
-- **Commandants francs :** [[Charles Martel]]
+- **Commandants francs :** [[Charles Martel (688-22 octobre 741)]]
 - **Commandant omeyyade :** [[Abd al-Rahman al-Ghafiqi]]
 - **Alliés des Francs :** Forces aquitaines d'[[Eudes d'Aquitaine]]
 - **Issue :** Victoire franque
@@ -82,25 +82,25 @@ La disparition du commandant omeyyade constitue un coup dur pour son armée. Les
 
 Au matin suivant, les Francs constatent que le camp adverse semble toujours intact. Les tentes et les équipements sont encore en place, mais les combattants ont disparu.
 
-Craignant une embuscade, [[Charles Martel]] fait vérifier la situation. Des éclaireurs sont envoyés afin de s'assurer que les troupes omeyyades n'attendent pas les Francs à proximité.
+Craignant une embuscade, [[Charles Martel (688-22 octobre 741)]] fait vérifier la situation. Des éclaireurs sont envoyés afin de s'assurer que les troupes omeyyades n'attendent pas les Francs à proximité.
 
 Ils découvrent finalement que l'armée adverse a quitté les lieux pendant la nuit, dans le plus grand silence.
 
 Les raisons exactes de ce retrait restent incertaines. La mort d'[[Abd al-Rahman al-Ghafiqi]], les pertes subies pendant les combats et les difficultés à poursuivre l'expédition ont probablement joué un rôle important.
 
-[[Charles Martel]] ne se lance pas immédiatement à la poursuite de l'armée en fuite. Ses hommes récupèrent les richesses et les équipements abandonnés dans le camp avant de regagner leurs territoires.
+[[Charles Martel (688-22 octobre 741)]] ne se lance pas immédiatement à la poursuite de l'armée en fuite. Ses hommes récupèrent les richesses et les équipements abandonnés dans le camp avant de regagner leurs territoires.
 
 La bataille se termine ainsi par une victoire franque, sans que les sources permettent de connaître précisément l'ampleur des pertes subies par chaque camp.
 
 ## Conséquences
 
-**Le renforcement de [[Charles Martel]] :** Cette victoire constitue un événement majeur dans l'affirmation de son autorité. Il apparaît comme un dirigeant capable de défendre les territoires francs contre une armée extérieure et de rallier à lui des forces auparavant rivales.
+**Le renforcement de [[Charles Martel (688-22 octobre 741)]] :** Cette victoire constitue un événement majeur dans l'affirmation de son autorité. Il apparaît comme un dirigeant capable de défendre les territoires francs contre une armée extérieure et de rallier à lui des forces auparavant rivales.
 
 **L'affaiblissement de l'expédition omeyyade :** La mort d'[[Abd al-Rahman al-Ghafiqi]] et le retrait de son armée mettent fin à cette campagne militaire. Toutefois, la présence musulmane au nord des Pyrénées ne disparaît pas immédiatement. [[Narbonne]] demeure notamment sous domination musulmane jusqu'en 759.
 
 **L'affirmation des Francs en Aquitaine :** Le duc [[Eudes d'Aquitaine]], désormais affaibli, dépend davantage de l'intervention de Charles Martel. Cette situation contribue à renforcer l'influence franque sur le sud-ouest de la Gaule.
 
-**La consolidation du pouvoir carolingien :** La victoire participe au prestige de [[Charles Martel]] et de sa famille. Elle contribue indirectement à préparer l'ascension de son fils [[Pépin le Bref]], puis celle de son petit-fils [[Charlemagne]].
+**La consolidation du pouvoir carolingien :** La victoire participe au prestige de [[Charles Martel (688-22 octobre 741)]] et de sa famille. Elle contribue indirectement à préparer l'ascension de son fils [[Pépin le Bref]], puis celle de son petit-fils [[Charlemagne]].
 
 ## Une bataille devenue mythique
 
@@ -114,6 +114,6 @@ Par ailleurs, la victoire ne met pas fin à la présence musulmane dans le sud d
 
 La bataille est donc davantage une victoire militaire et politique importante qu'un affrontement ayant, à lui seul, déterminé le destin de l'Europe.
 
-À partir de l'époque moderne, et particulièrement au XIXe siècle, elle acquiert une dimension symbolique considérable. [[Charles Martel]] est progressivement présenté comme le défenseur de la civilisation chrétienne face à l'expansion de l'islam. Cette représentation est notamment reprise dans les récits nationaux et les manuels scolaires.
+À partir de l'époque moderne, et particulièrement au XIXe siècle, elle acquiert une dimension symbolique considérable. [[Charles Martel (688-22 octobre 741)]] est progressivement présenté comme le défenseur de la civilisation chrétienne face à l'expansion de l'islam. Cette représentation est notamment reprise dans les récits nationaux et les manuels scolaires.
 
 L'événement devient ainsi un symbole politique et culturel, dont la portée dépasse largement ses conséquences militaires immédiates.

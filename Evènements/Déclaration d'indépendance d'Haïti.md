@@ -62,7 +62,7 @@ La Révolution haïtienne se déroule pendant une période de bouleversements po
 - Régime républicain français qui succède à la Convention.
 - Gouverne pendant une grande partie de la montée en puissance de Toussaint Louverture.
 
-**[[Napoléon Bonaparte]] (1769 – 1821)**
+**[[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] (1769 – 1821)**
 
 - Devient Premier consul en 1799.
 - Organise l'expédition militaire française de 1802 pour reprendre le contrôle de Saint-Domingue.
@@ -222,7 +222,7 @@ Cette situation inquiète Napoléon Bonaparte, qui souhaite rétablir le contrô
 
 ---
 
-## 4. L'expédition française de [[Napoléon Bonaparte]] (1802)
+## 4. L'expédition française de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] (1802)
 
 ### Janvier – février 1802 : arrivée de l'expédition Leclerc
 

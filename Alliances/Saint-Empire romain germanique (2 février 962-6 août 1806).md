@@ -3,21 +3,21 @@
 - Nom complet : Saint-Empire romain germanique
 - Nom latin : Sacrum Romanum Imperium
 - Nom allemand : Heiliges Römisches Reich
-- Création : **2 février 962**, couronnement impérial d'[[Otton Ier du Saint-Empire]] par le pape [[Jean XII]]
+- Création : **2 février 962**, couronnement impérial d'[[Otton de Saxe (912-973)|Otton Ier du Saint-Empire]] par le pape [[Jean XII]]
 - Origines : **843**, partage de l'Empire carolingien par le traité de Verdun
-- Disparition : **6 août 1806**, abdication de [[François II du Saint-Empire]]
+- Disparition : **6 août 1806**, abdication de [[François Ier d'Autriche (1768-1835)|François II du Saint-Empire]]
 - Nature : Empire électif et ensemble politique décentralisé de principautés, de duchés, de royaumes, de territoires ecclésiastiques et de villes libres
 - Localisation : Europe centrale et occidentale, principalement dans les territoires des actuelles Allemagne, Autriche, République tchèque, Belgique, Pays-Bas, Luxembourg, Suisse et certaines régions de France, d'Italie et de Pologne
 - Capitale : Aucune capitale permanente ; les empereurs disposent de résidences et de centres politiques variables
 - Langues : Latin, allemand et nombreuses langues régionales
 - Régime politique : Monarchie élective, progressivement organisée autour d'institutions impériales
 - Dynasties principales : Ottoniens, Saliens, Hohenstaufen, Luxembourg et Habsbourg
-- Premier empereur de la période conventionnelle : [[Otton Ier du Saint-Empire]]
-- Dernier empereur : [[François II du Saint-Empire]]
+- Premier empereur de la période conventionnelle : [[Otton de Saxe (912-973)|Otton Ier du Saint-Empire]]
+- Dernier empereur : [[François Ier d'Autriche (1768-1835)|François II du Saint-Empire]]
 - Prédécesseur : [[Francie orientale]] et héritage de l'[[Empire carolingien]]
 - Successeur : [[Confédération du Rhin (12 juillet 1806-1813)]], puis réorganisation des États allemands avec la [[Confédération germanique (1815-1866)]]
 
-Le Saint-Empire romain germanique est un ensemble politique fondé en **962**, lorsque [[Otton Ier du Saint-Empire]], roi de Germanie, est couronné empereur à Rome par le pape [[Jean XII]].
+Le Saint-Empire romain germanique est un ensemble politique fondé en **962**, lorsque [[Otton de Saxe (912-973)|Otton Ier du Saint-Empire]], roi de Germanie, est couronné empereur à Rome par le pape [[Jean XII]].
 
 Il revendique l'héritage de l'[[Empire romain]] et de l'[[Empire carolingien]]. Son autorité s'étend principalement sur les territoires germaniques, mais également sur une partie de l'Europe centrale, des Pays-Bas et de l'Italie.
 
@@ -59,9 +59,9 @@ Les grands du royaume élisent alors [[Conrad Ier de Germanie]] comme roi.
 
 À sa mort, en **918**, [[Henri Ier de Germanie]] lui succède. Il appartient à la dynastie des Ottoniens et renforce progressivement l'autorité royale.
 
-Son fils, [[Otton Ier du Saint-Empire]], lui succède en **936**.
+Son fils, [[Otton de Saxe (912-973)|Otton Ier du Saint-Empire]], lui succède en **936**.
 
-Otton Ier développe la puissance militaire et politique du royaume de Germanie. Il intervient notamment en Italie et cherche à renforcer ses relations avec l'Église.
+[[Otton de Saxe (912-973)|Otton Ier du Saint-Empire]] développe la puissance militaire et politique du royaume de Germanie. Il intervient notamment en Italie et cherche à renforcer ses relations avec l'Église.
 
 Sa victoire contre les Hongrois lors de la bataille du Lechfeld, le **10 août 955**, renforce considérablement son prestige.
 
@@ -71,7 +71,7 @@ Cette date constitue la convention historiographique habituelle pour la fondatio
 
 # 3. La création du Saint-Empire romain germanique
 
-Le couronnement de [[Otton Ier du Saint-Empire]] en **962** établit une nouvelle construction impériale en Europe occidentale.
+Le couronnement de [[Otton de Saxe (912-973)]] en **962** établit une nouvelle construction impériale en Europe occidentale.
 
 L'empereur revendique une autorité supérieure sur les différents royaumes et territoires placés sous son influence.
 
@@ -162,12 +162,12 @@ La dynastie ottonienne joue un rôle fondamental dans la construction du Saint-E
 Ses principaux souverains sont :
 
 - [[Henri Ier de Germanie]] (919-936).
-- [[Otton Ier du Saint-Empire]] (936-973).
+- [[Otton de Saxe (912-973)|Otton Ier du Saint-Empire]] (936-973).
 - [[Otton II du Saint-Empire]] (973-983).
 - [[Otton III du Saint-Empire]] (983-1002).
 - [[Henri II du Saint-Empire]] (1002-1024).
 
-[[Otton Ier du Saint-Empire]] établit durablement le lien entre le royaume de Germanie et la dignité impériale.
+[[Otton de Saxe (912-973)|Otton Ier du Saint-Empire]] établit durablement le lien entre le royaume de Germanie et la dignité impériale.
 
 Ses successeurs poursuivent l'expansion de l'influence impériale en Europe centrale et en Italie.
 
@@ -218,7 +218,7 @@ Ses principaux empereurs comprennent :
 - [[François Ier du Saint-Empire]] (1745-1765).
 - [[Joseph II du Saint-Empire]] (1765-1790).
 - [[Léopold II du Saint-Empire]] (1790-1792).
-- [[François II du Saint-Empire]] (1792-1806).
+- [[François Ier d'Autriche (1768-1835)|François II du Saint-Empire]] (1792-1806).
 
 Les Habsbourg développent progressivement un ensemble de possessions dynastiques comprenant notamment l'Autriche, la Bohême et la Hongrie.
 
@@ -462,13 +462,13 @@ Cette décision entraîne notamment :
 
 La structure politique traditionnelle de l'Empire est profondément affaiblie.
 
-En **1805**, [[Napoléon Bonaparte|Napoléon Ier]] remporte la [[Bataille d'Austerlitz (2 décembre 1805)]] contre les forces austro-russes.
+En **1805**, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] remporte la [[Bataille d'Austerlitz (2 décembre 1805)]] contre les forces austro-russes.
 
 La paix de Presbourg, signée le **26 décembre 1805**, confirme la défaite autrichienne et renforce l'influence française en Europe centrale via son traité, le [[Traité de Presbourg (26 décembre 1805)]].
 
-Le **12 juillet 1806**, plusieurs États allemands signent l'acte de la [[Confédération du Rhin (12 juillet 1806-1813)]], placée sous la protection de [[Napoléon Bonaparte|Napoléon Ier]].
+Le **12 juillet 1806**, plusieurs États allemands signent l'acte de la [[Confédération du Rhin (12 juillet 1806-1813)]], placée sous la protection de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]].
 
-Le **6 août 1806**, [[François II du Saint-Empire]] renonce officiellement à la couronne impériale et dissout le Saint-Empire romain germanique.
+Le **6 août 1806**, [[François Ier d'Autriche (1768-1835)|François II du Saint-Empire]] renonce officiellement à la couronne impériale et dissout le Saint-Empire romain germanique.
 
 Il conserve toutefois son titre d'empereur d'Autriche, adopté en **1804**.
 
@@ -476,7 +476,7 @@ Après près de 850 ans d'existence sous sa forme impériale conventionnelle, le
 
 # Résumé
 
-Le Saint-Empire romain germanique est une construction politique fondée en **962** avec le couronnement de [[Otton Ier du Saint-Empire]].
+Le Saint-Empire romain germanique est une construction politique fondée en **962** avec le couronnement de [[Otton de Saxe (912-973)|Otton Ier du Saint-Empire]].
 
 Héritier de l'Empire carolingien, il rassemble de nombreux territoires d'Europe centrale autour d'une dignité impériale élective.
 
@@ -494,8 +494,8 @@ Finalement, les conquêtes de [[Napoléon Ier]] et la création de la Confédér
 
 # Conséquences
 
-- Héritage carolingien : le Saint-Empire reprend une partie de l'héritage politique et religieux de l'Empire carolingien.
-- Construction de l'autorité impériale : le couronnement de [[Otton Ier du Saint-Empire]] en **962** établit durablement une dignité impériale en Europe centrale.
+- Héritage carolingien : le Saint-Empire romano germanique reprend une partie de l'héritage politique et religieux de l'Empire carolingien.
+- Construction de l'autorité impériale : le couronnement de [[Otton de Saxe (912-973)|Otton Ier du Saint-Empire]] en **962** établit durablement une dignité impériale en Europe centrale.
 - Fragmentation territoriale : les princes, les duchés, les principautés ecclésiastiques et les villes libres conservent progressivement une autonomie importante.
 - Conflit entre l'Église et l'Empire : la querelle des Investitures contribue à transformer les relations entre le pouvoir religieux et le pouvoir politique.
 - Renforcement des princes-électeurs : la Bulle d'or de **1356** institutionnalise leur rôle dans la désignation de l'empereur.
@@ -507,7 +507,7 @@ Finalement, les conquêtes de [[Napoléon Ier]] et la création de la Confédér
 - Rivalité austro-prussienne : aux XVIIIe siècle, l'Autriche et la Prusse deviennent les principales puissances concurrentes dans l'espace germanique.
 - Réorganisation territoriale : le Recès d'Empire de **1803** entraîne la disparition de nombreuses principautés et villes impériales.
 - Influence française : les victoires de [[Napoléon Ier]] accélèrent la désagrégation des institutions impériales.
-- Disparition du Saint-Empire : le **6 août 1806**, [[François II du Saint-Empire]] abdique et met officiellement fin à l'Empire.
+- Disparition du Saint-Empire : le **6 août 1806**, [[François Ier d'Autriche (1768-1835)|François II du Saint-Empire]] abdique et met officiellement fin à l'Empire.
 - Confédération du Rhin : créée en **1806**, elle rassemble plusieurs États allemands sous la protection de [[Napoléon Ier]].
 - Confédération germanique : créée en **1815**, elle réorganise une partie des territoires allemands après la chute de Napoléon.
 - Unification allemande : en **1871**, la proclamation de l'Empire allemand sous [[Guillaume Ier d'Allemagne]] marque l'aboutissement d'un nouveau processus d'unification politique, distinct de l'ancien Saint-Empire.

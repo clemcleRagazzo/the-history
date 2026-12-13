@@ -6,7 +6,7 @@
 - **Nature :** Conférence diplomatique internationale
 - **Objectif principal :** Réorganiser l'Europe après les guerres napoléoniennes
 - **Puissances principales :** [[Empire d'Autriche]], [[Royaume de Prusse]], [[Empire russe]], [[Royaume-Uni]] et [[Royaume de France]]
-- **Principaux représentants :** [[Klemens Wenzel Lothar von Metternich]], [[Charles-Maurice de Talleyrand-Périgord]], [[Robert Stewart]] (vicomte Castlereagh), [[Karl August von Hardenberg]] et [[Alexandre Ier de Russie]]
+- **Principaux représentants :** [[Klemens Wenzel Lothar von Metternich]], [[Charles-Maurice de Talleyrand-Périgord]], [[Robert Stewart]] (vicomte Castlereagh), [[Karl August von Hardenberg]] et [[Alexandre Ier de Russie (23 décembre 1777-1er décembre 1825)]]
 - **Président des négociations :** [[Klemens Wenzel Lothar von Metternich]]
 - **Souverain français :** [[Louis XVIII]]
 - **Document final :** Acte final du Congrès de Vienne, signé le **9 juin 1815**
@@ -29,11 +29,11 @@ Après plusieurs années de guerres, l'[[Empire français]] est progressivement 
 
 La [[Campagne de Russie (24 juin au 14-30 décembre 1812)]], puis les défaites françaises en Allemagne en **1813**, accélèrent son déclin.
 
-Lors de la bataille de Leipzig, du **16 au 19 octobre 1813**, les armées de [[Napoléon Bonaparte|Napoléon Ier]] sont vaincues par une coalition regroupant notamment l'[[Autriche]], la [[Prusse]], la [[Russie]] et la [[Suède]].
+Lors de la bataille de Leipzig, du **16 au 19 octobre 1813**, les armées de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] sont vaincues par une coalition regroupant notamment l'[[Autriche]], la [[Prusse]], la [[Russie]] et la [[Suède]].
 
 Les armées coalisées envahissent ensuite le territoire français et entrent dans Paris le **31 mars 1814**.
 
-[[Napoléon Bonaparte|Napoléon Ier]] abdique le **6 avril 1814** et est envoyé en exil sur l'île d'Elbe.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] abdique le **6 avril 1814** et est envoyé en exil sur l'île d'Elbe.
 
 La monarchie française est restaurée avec l'arrivée au pouvoir de Louis XVIII, frère de Louis XVI.
 
@@ -57,7 +57,7 @@ Les négociations sont principalement dominées par quatre grandes puissances vi
 
 - **[[Empire d'Autriche]] :** représenté par [[Klemens Wenzel Lothar von Metternich]].
 - **[[Royaume de Prusse]] :** représenté notamment par [[Karl August von Hardenberg]].
-- **[[Empire russe]] :** représenté par l'empereur [[Alexandre Ier de Russie]].
+- **[[Empire russe]] :** représenté par l'empereur [[Alexandre Ier de Russie (23 décembre 1777-1er décembre 1825)]].
 - **[[Royaume-Uni]] :** représenté par [[Robert Stewart]], vicomte Castlereagh.
 
 La [[France]], pourtant vaincue, parvient progressivement à retrouver une place dans les négociations grâce à son ministre des Affaires étrangères, [[Charles-Maurice de Talleyrand-Périgord]].
@@ -74,7 +74,7 @@ Chaque puissance souhaite profiter de la défaite française pour renforcer sa p
 
 Deux questions provoquent particulièrement des tensions :
 
-- **La question polonaise :** [[Alexandre Ier de Russie]] souhaite établir un royaume de Pologne sous son autorité.
+- **La question polonaise :** [[Alexandre Ier de Russie (23 décembre 1777-1er décembre 1825)]] souhaite établir un royaume de Pologne sous son autorité.
 - **La question saxonne :** [[Frédéric-Guillaume III de Prusse]] souhaite annexer l'intégralité du royaume de Saxe, allié de Napoléon Ier.
 
 L'Autriche et le Royaume-Uni s'opposent à ces ambitions, craignant qu'un renforcement excessif de la Russie et de la Prusse ne rompe l'équilibre européen.
@@ -95,7 +95,7 @@ Le Congrès est principalement dirigé par les représentants des cinq grandes p
 |---|---|
 |Empire d'Autriche|[[Klemens Wenzel Lothar von Metternich]]|
 |Royaume de Prusse|[[Karl August von Hardenberg]]|
-|Empire russe|[[Alexandre Ier de Russie]]|
+|Empire russe|[[Alexandre Ier de Russie (23 décembre 1777-1er décembre 1825)]]|
 |Royaume-Uni|[[Robert Stewart, vicomte Castlereagh]]|
 |Royaume de France|[[Charles-Maurice de Talleyrand-Périgord]]|
 
@@ -175,11 +175,11 @@ Il contient plus d'une centaine d'articles concernant notamment :
 
 L'Acte final constitue le fondement juridique du nouvel ordre européen.
 
-Cependant, les événements militaires de **1815**, notamment le retour de [[Napoléon Bonaparte|Napoléon Ier]], nécessitent de nouvelles négociations après sa défaite.
+Cependant, les événements militaires de **1815**, notamment le retour de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]], nécessitent de nouvelles négociations après sa défaite.
 
 # 7. Le retour de Napoléon Ier et la fin des négociations
 
-Alors que le Congrès de Vienne approche de sa conclusion, [[Napoléon Bonaparte|Napoléon Ier]] quitte l'[[île d'Elbe]] et débarque en France le **1er mars 1815**.
+Alors que le Congrès de Vienne approche de sa conclusion, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] quitte l'[[île d'Elbe]] et débarque en France le **1er mars 1815**.
 
 Il reprend progressivement le pouvoir et entre à Paris le **20 mars 1815**, marquant le début des [[Cent-Jours (1815)]].
 
@@ -202,7 +202,7 @@ Le second traité de Paris, signé le **20 novembre 1815**, complète le règlem
 
 ## Résumé
 
-Le Congrès de Vienne est une conférence diplomatique organisée entre **1814 et 1815**, réunissant les principales puissances européennes après la chute de [[Napoléon Bonaparte|Napoléon Ier]].
+Le Congrès de Vienne est une conférence diplomatique organisée entre **1814 et 1815**, réunissant les principales puissances européennes après la chute de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]].
 
 Il permet de redessiner les frontières de l'Europe, de restaurer plusieurs dynasties monarchiques et de mettre en place un nouvel équilibre entre les grandes puissances.
 

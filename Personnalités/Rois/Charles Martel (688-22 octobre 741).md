@@ -7,13 +7,13 @@
 - Dates règnes : 718 à 741, 23 ans
 - **Dynastie :** Pippinides, branche à l'origine de la dynastie carolingienne
 - **Religion** : Christiannisme
-- **Père :** [[Pépin de Herstal]]
+- **Père :** [[Pépin II de Herstal (635.640-16 décembre 714)]]
 - **Mère :** Alpaïde
 - **Successeurs :** [[Carloman]] et [[Pépin le Bref]], ses fils
 
 # 1. La prise du pouvoir (714–718)
 
-À la mort de son père, [[Pépin de Herstal]], en **714**, Charles Martel doit faire face à une importante crise de succession. Son statut de fils illégitime et les rivalités entre les différentes factions aristocratiques fragilisent sa position. Il est notamment emprisonné par ses adversaires, mais parvient à s'évader et rassemble progressivement des partisans.
+À la mort de son père, [[Pépin II de Herstal (635.640-16 décembre 714)]], en **714**, Charles Martel doit faire face à une importante crise de succession. Son statut de fils illégitime et les rivalités entre les différentes factions aristocratiques fragilisent sa position. Il est notamment emprisonné par ses adversaires, mais parvient à s'évader et rassemble progressivement des partisans.
 
 Après plusieurs affrontements contre les forces neustriennes, il finit par s'imposer. En **718**, il devient le principal détenteur de la fonction de maire du palais, une charge qui lui permet de diriger concrètement les royaumes francs. Les rois mérovingiens, toujours présents, ne disposent alors que d'une autorité largement symbolique.
 

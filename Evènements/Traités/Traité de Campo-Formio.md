@@ -1,7 +1,7 @@
 
-Le traité de Campo-Formio, signé le **17 octobre 1797**, est un accord de paix conclu entre la République française et la monarchie des Habsbourg, représentée par [[François II du Saint-Empire]], empereur du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]].
+Le traité de Campo-Formio, signé le **17 octobre 1797**, est un accord de paix conclu entre la République française et la monarchie des Habsbourg, représentée par [[François Ier d'Autriche (1768-1835)|François II du Saint-Empire]], empereur du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]].
 
-Il met fin à la guerre entre la France et l'Autriche, dans le cadre de la Première Coalition, après plusieurs années de conflits et une campagne militaire particulièrement victorieuse menée par le général [[Napoléon Bonaparte]] en Italie.
+Il met fin à la guerre entre la France et l'Autriche, dans le cadre de la Première Coalition, après plusieurs années de conflits et une campagne militaire particulièrement victorieuse menée par le général [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] en Italie.
 
 Le traité consacre les conquêtes françaises, réorganise profondément les territoires italiens et prévoit une nouvelle répartition des possessions autrichiennes et vénitiennes.
 
@@ -13,9 +13,9 @@ Il constitue surtout l'un des premiers grands succès diplomatiques de Bonaparte
 - **Lieu :** Campo-Formio, près d'Udine, dans le Frioul, en Italie actuelle.
 - **Signataires politiques :**
     - République française, représentée par le Directoire.
-    - Monarchie des Habsbourg, représentée par [[François II du Saint-Empire]].
+    - Monarchie des Habsbourg, représentée par [[François Ier d'Autriche (1768-1835)|François II du Saint-Empire]].
 - **Principaux négociateurs :**
-    - Pour la [[France]] : [[Napoléon Bonaparte]], général en chef de l'armée d'Italie.
+    - Pour la [[France]] : [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]], général en chef de l'armée d'Italie.
     - Pour l'[[Autriche]] : le marquis de [[Gallo]], [[Louis de Cobenzl]], [[Maximilien de Merveldt]] et [[Ignace de Degelmann]].
 - **Nature :** traité de paix, accord diplomatique et règlement territorial.
 - **Conflit concerné :** guerre de la Première Coalition (1792-1797).
@@ -80,9 +80,9 @@ La victoire de Valmy, le **20 septembre 1792**, constitue notamment un événeme
 
 L'Autriche reste cependant engagée dans le conflit.
 
-## 2. La campagne d'Italie de [[Napoléon Bonaparte|Napoléon 1er]] (1796-1797)
+## 2. La campagne d'Italie de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] (1796-1797)
 
-En **mars 1796**, le Directoire confie à [[Napoléon Bonaparte|Napoléon 1er]] le commandement de l'armée d'Italie.
+En **mars 1796**, le Directoire confie à [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] le commandement de l'armée d'Italie.
 
 À cette époque, cette armée est relativement mal équipée et moins bien approvisionnée que les principales forces autrichiennes.
 
@@ -99,7 +99,7 @@ La progression française entraîne l'effondrement de plusieurs États italiens 
 
 La Lombardie autrichienne passe sous contrôle français et plusieurs territoires sont regroupés dans des républiques dépendantes de la France.
 
-Cette campagne transforme [[Napoléon Bonaparte|Napoléon 1er]] en héros national et lui donne une influence politique considérable.
+Cette campagne transforme [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] en héros national et lui donne une influence politique considérable.
 
 ## 3. La création des républiques sœurs
 
@@ -132,7 +132,7 @@ Cette neutralité devient progressivement difficile à maintenir.
 
 Les tensions avec les Français augmentent, notamment après plusieurs incidents militaires et des soulèvements contre les forces françaises dans les territoires vénitiens.
 
-En **mai 1797**, [[Napoléon Bonaparte|Napoléon 1er]] intervient et la République de Venise cesse d'exister en tant qu'État indépendant.
+En **mai 1797**, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] intervient et la République de Venise cesse d'exister en tant qu'État indépendant.
 
 Le Grand Conseil abdique et un gouvernement provisoire est installé sous la pression française.
 
@@ -168,7 +168,7 @@ Il faut distinguer les deux accords : Leoben fixe les bases de la négociation, 
 
 Les négociations définitives se déroulent à l'**automne 1797**.
 
-[[Napoléon Bonaparte|Napoléon 1er]] joue un rôle central. Contrairement à une négociation diplomatique classique conduite exclusivement par des ministres, le général français intervient directement dans les discussions et défend les intérêts de la République.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] joue un rôle central. Contrairement à une négociation diplomatique classique conduite exclusivement par des ministres, le général français intervient directement dans les discussions et défend les intérêts de la République.
 
 Il cherche notamment à obtenir :
 
@@ -237,7 +237,7 @@ Elle adopte des institutions républicaines inspirées du modèle français.
 
 Cependant, son indépendance reste largement théorique : la France conserve une influence déterminante sur son gouvernement, son armée et sa politique extérieure.
 
-Il s'agit d'un élément essentiel de la stratégie de [[Napoléon Bonaparte|Napoléon 1er]] : plutôt que d'annexer systématiquement tous les territoires conquis, la France peut les organiser en États alliés qui prolongent son influence.
+Il s'agit d'un élément essentiel de la stratégie de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] : plutôt que d'annexer systématiquement tous les territoires conquis, la France peut les organiser en États alliés qui prolongent son influence.
 
 ## 4. Le partage des anciennes possessions vénitiennes
 
@@ -377,9 +377,9 @@ Il constitue une nouvelle confirmation de la domination française en Europe con
 
 ### **La transformation de la République cisalpine en royaume d'Italie**
 
-En **1802**, la République cisalpine devient la [[République italienne]], dont [[Napoléon Bonaparte|Napoléon 1er]] prend la présidence.
+En **1802**, la République cisalpine devient la [[République italienne]], dont [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] prend la présidence.
 
-En **1805**, après son couronnement impérial, [[Napoléon Bonaparte|Napoléon 1er]] transforme cet État en royaume d'Italie et en devient le souverain.
+En **1805**, après son couronnement impérial, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] transforme cet État en royaume d'Italie et en devient le souverain.
 
 La réorganisation politique entreprise après [[Campo-Formio]] aboutit donc progressivement à la création d'un royaume placé sous l'autorité de la France.
 

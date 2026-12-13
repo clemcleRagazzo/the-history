@@ -3,7 +3,7 @@
 - **Date :** 16 au 18 août 1812 (28 au 30 août selon le calendrier grégorien utilisé aujourd'hui en Russie à l'époque).
 - **Lieu :** [[Smolensk]], dans l'ouest de l'[[Empire russe]], sur les rives du [[Dniepr]], dans l'actuelle Russie.
 - **Belligérants :** Empire français et ses alliés contre Empire russe.
-- **Commandant français :** [[Napoléon Bonaparte|Napoléon 1er]].
+- **Commandant français :** [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]].
 - **Commandants russes :** [[Mikhaïl Barclay de Tolly]] et [[Piotr Ivanovitch Bagration]].
 - **Principaux généraux français :** [[Michel Ney]], [[Joachim Murat]], [[Louis-Nicolas Davout]], [[Józef Poniatowski]] et [[Eugène de Beauharnais]].
 - **Principaux généraux russes :** [[Dmitri Dokhtourov]], [[Nikolaï Raïevski]], [[Piotr Konovnitsyne]], [[Piotr Ivanovitch Bagration]] et [[Mikhaïl Barclay de Tolly]].
@@ -13,7 +13,7 @@
 - **Pertes françaises :** Environ 10 000 hommes tués ou blessés, selon certaines estimations.
 - **Pertes russes :** Environ 10 000 à 12 000 hommes tués, blessés ou disparus, selon les estimations.
 - **Conséquence immédiate :** Prise et destruction d'une grande partie de Smolensk ; poursuite de l'avancée française vers Moscou.
-- **Importance historique :** Première grande bataille de la [[Campagne de Russie (24 juin au 14-30 décembre 1812)]] livrée après la jonction des deux principales armées russes. Elle marque une nouvelle étape dans la progression de [[Napoléon Bonaparte|Napoléon 1er]] vers Moscou, sans toutefois lui permettre de détruire l'armée ennemie.
+- **Importance historique :** Première grande bataille de la [[Campagne de Russie (24 juin au 14-30 décembre 1812)]] livrée après la jonction des deux principales armées russes. Elle marque une nouvelle étape dans la progression de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] vers Moscou, sans toutefois lui permettre de détruire l'armée ennemie.
 
 La bataille de Smolensk est un affrontement particulier : Napoléon s'empare de la ville, mais ne parvient pas à empêcher les Russes de poursuivre leur retraite. La victoire française est donc réelle sur le terrain, mais elle ne produit pas le résultat stratégique recherché par l'empereur.
 
@@ -21,13 +21,13 @@ La bataille de Smolensk est un affrontement particulier : Napoléon s'empare de 
 
 ## L'invasion française de la Russie (juin 1812)
 
-Le **24 juin 1812**, [[Napoléon Bonaparte|Napoléon 1er]] franchit le [[Niémen]] à la tête de la [[Grande Armée]] et envahit l'[[Empire russe]].
+Le **24 juin 1812**, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] franchit le [[Niémen]] à la tête de la [[Grande Armée]] et envahit l'[[Empire russe]].
 
-Cette campagne constitue l'une des plus grandes opérations militaires jamais entreprises par [[Napoléon Bonaparte|Napoléon 1er]]. Il rassemble une armée composée de soldats français, mais également de nombreuses troupes issues des États alliés ou soumis à l'influence française.
+Cette campagne constitue l'une des plus grandes opérations militaires jamais entreprises par [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]]. Il rassemble une armée composée de soldats français, mais également de nombreuses troupes issues des États alliés ou soumis à l'influence française.
 
 Ses objectifs sont multiples :
 
-- Contraindre [[Alexandre Ier de Russie]] à respecter le [[blocus continental]] imposé au [[Royaume-Uni]].
+- Contraindre [[Alexandre Ier de Russie (23 décembre 1777-1er décembre 1825)]] à respecter le [[blocus continental]] imposé au [[Royaume-Uni]].
 - Rétablir l'influence française sur l'Europe orientale.
 - Empêcher la Russie de soutenir les adversaires de la France.
 - Obtenir une victoire militaire suffisamment importante pour contraindre le tsar à négocier.
@@ -36,7 +36,7 @@ L'armée française est immense, mais son organisation présente déjà plusieur
 
 Face à elle, les Russes refusent de livrer immédiatement une grande bataille. Ils organisent leur retraite vers l'intérieur du pays, abandonnant progressivement des territoires afin de préserver leurs armées.
 
-Cette stratégie contrarie [[Napoléon Bonaparte|Napoléon 1er]], qui souhaite détruire les forces russes avant qu'elles ne puissent se reconstituer.
+Cette stratégie contrarie [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]], qui souhaite détruire les forces russes avant qu'elles ne puissent se reconstituer.
 
 La campagne commence donc par une succession de marches, de replis et d'affrontements limités plutôt que par une bataille décisive.
 
@@ -49,7 +49,7 @@ Au début de l'invasion, les principales forces russes sont divisées en deux gr
 
 Les deux armées risquent d'être séparées par l'avancée française.
 
-[[Napoléon Bonaparte|Napoléon 1er]] cherche précisément à exploiter cette situation : il souhaite empêcher leur réunion et détruire chacune d'elles séparément.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] cherche précisément à exploiter cette situation : il souhaite empêcher leur réunion et détruire chacune d'elles séparément.
 
 [[Mikhaïl Barclay de Tolly]] privilégie une stratégie de retraite. Il estime qu'un affrontement prématuré contre la Grande Armée pourrait entraîner la destruction de ses forces.
 
@@ -103,7 +103,7 @@ La ville est donc une position défensive importante, mais elle ne constitue pas
 
 ### Les commandants des deux armées
 
-**[[Napoléon Bonaparte|Napoléon 1er]]**
+**[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]]**
 
 Empereur des Français, 43 ans. Il commande personnellement la Grande Armée.
 
@@ -152,9 +152,9 @@ Il quitte progressivement le commandement direct des armées et laisse davantage
 
 # Déroulement de la bataille
 
-## 1. L'approche de Smolensk : [[Napoléon Bonaparte|Napoléon 1er]] cherche à intercepter les Russes (début août 1812)
+## 1. L'approche de Smolensk : [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] cherche à intercepter les Russes (début août 1812)
 
-Au début du mois d'août, [[Napoléon Bonaparte|Napoléon 1er]] poursuit son avancée vers l'est.
+Au début du mois d'août, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] poursuit son avancée vers l'est.
 
 Il sait que les deux armées russes ont réussi à se rejoindre autour de [[Smolensk]].
 
@@ -170,7 +170,7 @@ Les marches répétées, la chaleur estivale, les maladies et les difficultés d
 
 Les chevaux meurent en grand nombre, les convois peinent à suivre les troupes et les soldats sont épuisés.
 
-[[Napoléon Bonaparte|Napoléon 1er]] doit désormais obtenir un résultat militaire important avant que l'état de son armée ne se dégrade davantage.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] doit désormais obtenir un résultat militaire important avant que l'état de son armée ne se dégrade davantage.
 
 ## 2. La première approche française : les combats du 16 août
 
@@ -190,7 +190,7 @@ Les premiers affrontements sont violents.
 
 Les Russes résistent et repoussent plusieurs tentatives françaises, notamment autour des faubourgs occidentaux et du bastion royal.
 
-[[Napoléon Bonaparte|Napoléon 1er]] arrive personnellement dans l'après-midi et ordonne de poursuivre les attaques.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] arrive personnellement dans l'après-midi et ordonne de poursuivre les attaques.
 
 Les Français parviennent à progresser, mais ne réussissent pas à s'emparer de la ville.
 
@@ -347,7 +347,7 @@ La ville est officiellement occupée par la Grande Armée.
 
 Mais la victoire a un goût particulier.
 
-[[Napoléon Bonaparte|Napoléon 1er]] a pris la ville qu'il cherchait à conquérir, mais il n'a pas réussi à encercler ni à détruire les principales forces russes.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] a pris la ville qu'il cherchait à conquérir, mais il n'a pas réussi à encercler ni à détruire les principales forces russes.
 
 Les Russes ont perdu une position stratégique importante, mais leur armée demeure opérationnelle.
 
@@ -381,9 +381,9 @@ Une partie d'entre eux se retrouve abandonnée dans une ville en flammes, sans p
 
 La destruction de Smolensk constitue ainsi l'une des conséquences humaines les plus importantes de la bataille.
 
-## 10. [[Napoléon Bonaparte|Napoléon 1er]] face à une victoire incomplète
+## 10. [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] face à une victoire incomplète
 
-Après la prise de Smolensk, [[Napoléon Bonaparte|Napoléon 1er]] peut considérer que son armée a remporté une victoire.
+Après la prise de Smolensk, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] peut considérer que son armée a remporté une victoire.
 
 Il a conquis une ville stratégique, repoussé les défenseurs et ouvert la route vers Moscou.
 
@@ -407,7 +407,7 @@ La campagne entre alors dans une nouvelle phase, qui conduira les deux armées v
 
 ## La poursuite de la campagne vers Moscou
 
-La prise de Smolensk permet à [[Napoléon Bonaparte|Napoléon 1er]] de poursuivre son avancée vers l'est.
+La prise de Smolensk permet à [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] de poursuivre son avancée vers l'est.
 
 La route de Moscou est désormais ouverte, mais l'armée russe n'a pas été détruite.
 
@@ -429,7 +429,7 @@ Entre-temps, [[Mikhaïl Barclay de Tolly]] perd progressivement la confiance d'u
 
 Le **20 août 1812**, le général [[Mikhaïl Koutouzov]] est nommé commandant en chef des armées russes.
 
-Il décide finalement d'accepter une grande bataille contre [[Napoléon Bonaparte|Napoléon 1er]].
+Il décide finalement d'accepter une grande bataille contre [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]].
 
 Le **7 septembre 1812**, les Français et les Russes s'affrontent lors de la [[Bataille de la Moskova (7 septembre 1812)|Bataille de Borodino]], la [[Bataille de la Moskova (7 septembre 1812)|Bataille de la Moskova]].
 
@@ -443,7 +443,7 @@ La route de Moscou est désormais ouverte.
 
 Le **14 septembre 1812**, les troupes françaises entrent dans [[Moscou]].
 
-Napoléon espère que la perte de cette ville poussera [[Alexandre Ier de Russie]] à négocier la paix.
+Napoléon espère que la perte de cette ville poussera [[Alexandre Ier de Russie (23 décembre 1777-1er décembre 1825)]] à négocier la paix.
 
 Mais le tsar refuse de capituler.
 
@@ -503,7 +503,7 @@ Même si la ville est perdue, l'armée russe continue d'exister et peut poursuiv
 
 [[Smolensk]] ne constitue pas une défaite française.
 
-[[Napoléon Bonaparte|Napoléon 1er]] remporte l'affrontement et poursuit son avancée.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] remporte l'affrontement et poursuit son avancée.
 
 Cependant, la bataille ne lui apporte pas le résultat décisif qu'il espérait.
 

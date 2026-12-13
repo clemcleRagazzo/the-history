@@ -1,4 +1,4 @@
-Le **traité de Tilsit**, signé les **7 et 9 juillet 1807**, est un ensemble d'accords diplomatiques conclus entre l'Empire français de [[Napoléon Ier]], l'[[Empire russe]] d'[[Alexandre Ier de Russie]] et le royaume de Prusse de [[Frédéric-Guillaume III]].
+Les **traités de Tilsit**, signés les **7 et 9 juillet 1807**, est un ensemble d'accords diplomatiques conclus entre l'Empire français de [[Napoléon Ier]], l'[[Empire russe]] d'[[Alexandre Ier de Russie (23 décembre 1777-1er décembre 1825)]] et le royaume de Prusse de [[Frédéric-Guillaume III]].
 
 Il intervient après la victoire française de Friedland, remportée le 14 juin 1807, lors de la guerre de la [[Quatrième Coalition]].
 
@@ -17,8 +17,8 @@ Le traité de Tilsit représente ainsi l'apogée de la puissance napoléonienne 
     - 9 juillet 1807 : traité de paix entre la France et la Prusse.
 - **Lieu :** Tilsit, ville située en Prusse-Orientale, sur le Niémen (actuelle Sovetsk, en Russie).
 - **Signataires politiques :**
-    - Empire français, représenté par [[Napoléon Bonaparte|Napoléon Ier]].
-    - Empire russe, représenté par [[Alexandre Ier de Russie]].
+    - Empire français, représenté par [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]].
+    - Empire russe, représenté par [[Alexandre Ier de Russie (23 décembre 1777-1er décembre 1825)]].
     - Royaume de Prusse, représenté par [[Frédéric-Guillaume III]].
 - **Principaux négociateurs :**
     - Pour la France : [[Charles-Maurice de Talleyrand]], ministre des Relations extérieures.
@@ -41,7 +41,7 @@ Le traité de Tilsit représente ainsi l'apogée de la puissance napoléonienne 
 
 ## Résumé — En bref
 
-Après la victoire française de la [[Bataille d'Austerlitz (2 décembre 1805)]] en 1805, [[Napoléon Bonaparte|Napoléon Ier]] poursuit son expansion en Europe centrale.
+Après la victoire française de la [[Bataille d'Austerlitz (2 décembre 1805)]] en 1805, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] poursuit son expansion en Europe centrale.
 
 En 1806, la [[Prusse]], inquiète de l'influence française grandissante en [[Allemagne]], entre en guerre contre la France et rejoint la coalition formée avec la [[Russie]], le [[Royaume-Uni]] et la [[Suède]].
 
@@ -49,7 +49,7 @@ Les armées prussiennes sont rapidement écrasées lors de la [[bataille d'Iena]
 
 Les Français occupent Berlin et poursuivent leur progression vers l'est, où ils affrontent les forces russes.
 
-Après plusieurs mois de combats, [[Napoléon Bonaparte|Napoléon 1er]] remporte une victoire décisive à Friedland, le 14 juin 1807.
+Après plusieurs mois de combats, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] remporte une victoire décisive à Friedland, le 14 juin 1807.
 
 Alexandre Ier accepte alors d'ouvrir des négociations.
 
@@ -68,7 +68,7 @@ Les accords de Tilsit prévoient notamment :
 
 Le traité transforme profondément la carte politique de l'Europe.
 
-La [[France]] consolide son influence en Allemagne et en Pologne, tandis que la Russie accepte de coopérer avec [[Napoléon Bonaparte|Napoléon Ier]] et de limiter temporairement ses relations commerciales avec les Britanniques.
+La [[France]] consolide son influence en Allemagne et en Pologne, tandis que la Russie accepte de coopérer avec [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] et de limiter temporairement ses relations commerciales avec les Britanniques.
 
 La [[Prusse]], anciennement grande puissance militaire européenne, se retrouve réduite à un territoire beaucoup plus restreint.
 
@@ -78,7 +78,7 @@ Cependant, cette alliance franco-russe repose sur des intérêts divergents. Les
 
 ## 1. La victoire française d'Austerlitz et le [[Traité de Presbourg (26 décembre 1805)]]
 
-[[Napoléon Bonaparte|Napoléon Ier]] remporte une victoire décisive contre les armées autrichiennes et russes lors de la [[Bataille d'Austerlitz (2 décembre 1805)]].
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] remporte une victoire décisive contre les armées autrichiennes et russes lors de la [[Bataille d'Austerlitz (2 décembre 1805)]].
 
 Cette victoire met fin à la guerre de la Troisième Coalition.
 
@@ -96,7 +96,7 @@ Napoléon renforce ainsi son influence sur les États allemands.
 
 La Bavière, le Wurtemberg et le Bade deviennent des alliés privilégiés de la France.
 
-Cette réorganisation inquiète particulièrement la Prusse, qui voit apparaître à ses frontières une série d'États liés à [[Napoléon Bonaparte|Napoléon 1er]].
+Cette réorganisation inquiète particulièrement la Prusse, qui voit apparaître à ses frontières une série d'États liés à [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]].
 
 ## 2. La création de la [[Confédération du Rhin (12 juillet 1806-1813)|Confédération du Rhin]], en 1806
 
@@ -104,7 +104,7 @@ Le **12 juillet 1806**, plusieurs États allemands signent l'acte de la [[Confé
 
 Cette nouvelle organisation rassemble notamment la Bavière, le Wurtemberg, le Bade et plusieurs autres principautés allemandes.
 
-[[Napoléon Bonaparte|Napoléon 1er]] devient le protecteur de la Confédération.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] devient le protecteur de la Confédération.
 
 Les États membres quittent officiellement le Saint-Empire romain germanique et s'engagent à fournir des contingents militaires à la France.
 
@@ -112,7 +112,7 @@ Cette création bouleverse l'équilibre politique allemand.
 
 Le [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] perd une grande partie de ses territoires et de son autorité.
 
-Le **6 août 1806**, [[François II du Saint-Empire]] renonce à la couronne impériale et met officiellement fin au [[Saint-Empire romain germanique (2 février 962-6 août 1806)]].
+Le **6 août 1806**, [[François Ier d'Autriche (1768-1835)|François II du Saint-Empire]] renonce à la couronne impériale et met officiellement fin au [[Saint-Empire romain germanique (2 février 962-6 août 1806)]].
 
 La [[Prusse]] se retrouve alors face à une nouvelle organisation allemande dominée par Napoléon.
 
@@ -125,7 +125,7 @@ La montée en puissance française provoque une nouvelle réaction des grandes p
 La Quatrième Coalition se forme progressivement autour de :
 
 - Le Royaume de Prusse, dirigé par [[Frédéric-Guillaume III de Prusse]].
-- L'Empire russe, dirigé par [[Alexandre Ier de Russie]].
+- L'Empire russe, dirigé par [[Alexandre Ier de Russie (23 décembre 1777-1er décembre 1825)]].
 - Le Royaume-Uni, dirigé par [[George III de Grande-Bretagne]].
 - Le royaume de Suède, dirigé par [[Gustave IV Adolphe de Suède]].
 
@@ -135,7 +135,7 @@ La [[Russie]] veut contenir l'influence française et préserver ses intérêts 
 
 Le [[Royaume-Uni]] poursuit sa lutte contre Napoléon, notamment sur le plan maritime et commercial.
 
-Les tensions deviennent particulièrement fortes lorsque [[Napoléon Bonaparte|Napoléon 1er]] commence à réorganiser les territoires allemands et à étendre son influence vers la [[Pologne]].
+Les tensions deviennent particulièrement fortes lorsque [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] commence à réorganiser les territoires allemands et à étendre son influence vers la [[Pologne]].
 
 La Prusse déclare finalement la guerre à la France en **octobre 1806**.
 
@@ -201,7 +201,7 @@ Les deux souverains conviennent de se rencontrer à Tilsit, sur les rives du Ni�
 
 La victoire de Friedland constitue l'événement militaire immédiat qui permet à Napoléon d'imposer les conditions de la paix.
 
-## 7. La rencontre de [[Napoléon Bonaparte|Napoléon Ier]] et d'[[Alexandre Ier de Russie]] à Tilsit (juin-juillet 1807)
+## 7. La rencontre de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] et d'[[Alexandre Ier de Russie (23 décembre 1777-1er décembre 1825)]] à Tilsit (juin-juillet 1807)
 
 Après la victoire de Friedland, Napoléon et Alexandre Ier décident de se rencontrer personnellement afin de négocier la paix.
 
@@ -211,14 +211,14 @@ Cette rencontre possède une forte dimension symbolique : deux empereurs, récem
 
 Les discussions se poursuivent à Tilsit pendant plusieurs jours.
 
-[[Napoléon Bonaparte|Napoléon 1er]] cherche à obtenir :
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] cherche à obtenir :
 
 - La neutralité, voire l'alliance de la Russie.
 - La reconnaissance de ses conquêtes et de ses réorganisations territoriales.
 - La participation russe au Blocus continental contre le Royaume-Uni.
 - Une liberté d'action en Europe occidentale et centrale.
 
-[[Alexandre Ier de Russie]] souhaite notamment :
+[[Alexandre Ier de Russie (23 décembre 1777-1er décembre 1825)]] souhaite notamment :
 
 - Mettre fin à une guerre coûteuse contre la France.
 - Préserver les intérêts territoriaux russes en Europe orientale.
@@ -325,7 +325,7 @@ La [[Russie]] doit notamment intervenir pour inciter la [[Suède]] à rejoindre 
 
 En cas de refus, les deux puissances envisagent des mesures contre elle.
 
-Ces dispositions montrent que Tilsit dépasse largement le cadre d'un simple traité de paix : [[Napoléon Bonaparte|Napoléon 1er]] et [[Alexandre Ier]] envisagent une réorganisation des rapports de force à l'échelle européenne.
+Ces dispositions montrent que Tilsit dépasse largement le cadre d'un simple traité de paix : [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] et [[Alexandre Ier]] envisagent une réorganisation des rapports de force à l'échelle européenne.
 
 ## 4. La réduction territoriale du royaume de Prusse
 
@@ -411,7 +411,7 @@ Une garnison française y est installée et la cité devient un point stratégiq
 
 La réorganisation de l'Allemagne constitue une autre conséquence majeure du traité.
 
-[[Napoléon Bonaparte|Napoléon 1er]] décide de créer un nouveau royaume à partir de plusieurs territoires allemands.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] décide de créer un nouveau royaume à partir de plusieurs territoires allemands.
 
 Le royaume de Westphalie est constitué notamment de possessions prussiennes situées à l'ouest de l'Elbe et de territoires appartenant à d'autres États allemands.
 
@@ -443,7 +443,7 @@ Cette reconnaissance est importante pour Napoléon.
 
 Depuis sa création en **juillet 1806**, la [[Confédération du Rhin (12 juillet 1806-1813)]] constitue le principal instrument de son influence politique et militaire en Allemagne.
 
-[[Alexandre Ier de Russie]] accepte de reconnaître les souverains qui en sont membres, ainsi que les transformations territoriales qui accompagnent son développement.
+[[Alexandre Ier de Russie (23 décembre 1777-1er décembre 1825)]] accepte de reconnaître les souverains qui en sont membres, ainsi que les transformations territoriales qui accompagnent son développement.
 
 La [Russie] reconnaît ainsi la nouvelle organisation politique de l'Allemagne.
 
@@ -531,7 +531,7 @@ Cette stabilité reste toutefois fragile, car les deux puissances conservent des
 ## À court terme (1807-1809)
 
 - **Affaiblissement de la [[Prusse]] :** le royaume perd une grande partie de son territoire, de sa population et de ses ressources économiques.
-- **Alliance franco-russe :** [[Napoléon Bonaparte|Napoléon 1er]] et [[Alexandre Ier de Russie]] établissent une coopération diplomatique et militaire.
+- **Alliance franco-russe :** [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] et [[Alexandre Ier de Russie (23 décembre 1777-1er décembre 1825)]] établissent une coopération diplomatique et militaire.
 - **Création du [[duché de Varsovie]] :** un nouvel État polonais apparaît sous l'autorité du roi de Saxe.
 - **Création du [[royaume de Westphalie]] :** Jérôme Bonaparte devient roi d'un nouvel État allemand placé sous influence française.
 - **Indépendance de Dantzig :** la ville est détachée de la Prusse et devient une ville libre sous protection franco-prussienne et saxonne.
@@ -584,9 +584,9 @@ Cette guerre révèle néanmoins les limites de l'alliance franco-russe : Alexan
 
 ### Le mariage de Napoléon avec Marie-Louise d'Autriche (1810)
 
-Les relations entre [[Napoléon Bonaparte|Napoléon 1er]] et [[Alexandre Ier de Russie]] se détériorent progressivement.
+Les relations entre [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] et [[Alexandre Ier de Russie (23 décembre 1777-1er décembre 1825)]] se détériorent progressivement.
 
-[[Napoléon Bonaparte|Napoléon 1er]] cherche alors à renforcer ses relations avec l'Autriche.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] cherche alors à renforcer ses relations avec l'Autriche.
 
 En 1810, il épouse [[Marie-Louise d'Autriche (12 décembre 1791-17 décembre 1847)]], fille de l'empereur [[François Ier d'Autriche]].
 
@@ -604,7 +604,7 @@ La Russie dépend fortement de ses exportations agricoles et commerciales, notam
 
 La fermeture de ses ports aux Britanniques pénalise son économie.
 
-En 1810, [[Alexandre Ier de Russie]] assouplit donc les restrictions commerciales et autorise notamment certaines importations par des navires neutres.
+En 1810, [[Alexandre Ier de Russie (23 décembre 1777-1er décembre 1825)]] assouplit donc les restrictions commerciales et autorise notamment certaines importations par des navires neutres.
 
 Cette décision contredit les objectifs du système continental.
 
@@ -658,12 +658,12 @@ Il illustre plusieurs phénomènes historiques importants :
 - **L'extension du Blocus continental :** Napoléon cherche à transformer sa domination territoriale en domination économique.
 - **Les limites de la diplomatie napoléonienne :** les intérêts divergents de la France et de la Russie rendent leur alliance difficilement durable.
 
-Le traité de Tilsit représente ainsi un moment particulier : [[Napoléon Bonaparte|Napoléon 1er]] semble avoir réussi à obtenir la coopération de presque toutes les grandes puissances continentales, tandis que le Royaume-Uni se retrouve isolé sur le plan diplomatique.
+Le traité de Tilsit représente ainsi un moment particulier : [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] semble avoir réussi à obtenir la coopération de presque toutes les grandes puissances continentales, tandis que le Royaume-Uni se retrouve isolé sur le plan diplomatique.
 
 Mais cette domination repose sur un équilibre fragile.
 
 La question polonaise, les intérêts russes dans les Balkans et les conséquences économiques du Blocus continental finissent par opposer les deux empereurs.
 
-Cinq ans après leur rencontre sur le Niémen, [[Napoléon Bonaparte|Napoléon 1er]] et [[Alexandre Ier de Russie]] deviennent de nouveau ennemis.
+Cinq ans après leur rencontre sur le Niémen, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] et [[Alexandre Ier de Russie (23 décembre 1777-1er décembre 1825)]] deviennent de nouveau ennemis.
 
 **Tilsit marque donc à la fois l'apogée de la diplomatie napoléonienne et le point de départ de la dégradation des relations qui conduira à la [[Campagne de Russie (24 juin au 14-30 décembre 1812)]].*

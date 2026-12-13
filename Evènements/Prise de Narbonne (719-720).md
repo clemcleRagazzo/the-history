@@ -90,7 +90,7 @@ Son lieutenant, [[Abd al-Rahman al-Ghafiqi]], organise le repli des troupes surv
 
 **La [[Bataille de Toulouse (721)]] (721) :** La mort d'Al-Samh et la défaite de ses troupes devant [[Toulouse]] interrompent temporairement leur progression. [[Narbonne]] demeure toutefois sous domination musulmane.
 
-**La future confrontation avec les Francs :** La présence musulmane en Septimanie devient un enjeu stratégique pour les souverains francs. [[Charles Martel]] entreprendra plusieurs campagnes contre ces territoires, notamment en **737**, sans parvenir à reprendre Narbonne.
+**La future confrontation avec les Francs :** La présence musulmane en Septimanie devient un enjeu stratégique pour les souverains francs. [[Charles Martel (688-22 octobre 741)]] entreprendra plusieurs campagnes contre ces territoires, notamment en **737**, sans parvenir à reprendre Narbonne.
 
 # Une conquête aux sources limitées
 

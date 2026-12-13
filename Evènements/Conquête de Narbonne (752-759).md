@@ -25,11 +25,11 @@ La présence musulmane au nord des Pyrénées ne se limite donc pas à des incur
 
 ## Les campagnes de Charles Martel
 
-À partir des années 720, [[Charles Martel]] cherche à contenir l'expansion musulmane dans le sud du royaume franc.
+À partir des années 720, [[Charles Martel (688-22 octobre 741)]] cherche à contenir l'expansion musulmane dans le sud du royaume franc.
 
 La victoire de la [[Bataille de Poitiers (octobre 732)]] en **732** constitue un événement important dans cette lutte, mais elle ne met pas fin à la présence musulmane en [[Septimanie]].
 
-En **737**, [[Charles Martel]] entreprend une nouvelle campagne militaire dans le sud de la Gaule. Il reprend notamment Avignon, puis progresse en direction de [[Narbonne]].
+En **737**, [[Charles Martel (688-22 octobre 741)]] entreprend une nouvelle campagne militaire dans le sud de la Gaule. Il reprend notamment Avignon, puis progresse en direction de [[Narbonne]].
 
 Les forces franques remportent une victoire contre une armée musulmane venue porter secours à la ville, près de la rivière Berre. Malgré ce succès, Charles Martel ne parvient pas à s'emparer de Narbonne.
 
@@ -39,7 +39,7 @@ Charles Martel finit par abandonner le siège et poursuit ses opérations dans d
 
 ## L'arrivée au pouvoir de [[Pépin le Bref]]
 
-Après la mort de [[Charles Martel]], ses fils [[Pépin le Bref]] et [[Carloman]] se partagent l'exercice du pouvoir franc.
+Après la mort de [[Charles Martel (688-22 octobre 741)]], ses fils [[Pépin le Bref]] et [[Carloman]] se partagent l'exercice du pouvoir franc.
 
 En **751**, [[Pépin le Bref]] devient roi des Francs après avoir écarté le dernier souverain mérovingien, [[Childéric III]]. Il cherche alors à renforcer son autorité sur les territoires méridionaux du royaume.
 

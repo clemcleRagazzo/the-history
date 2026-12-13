@@ -15,7 +15,7 @@
 - **Prédécesseur :** [[Confédération du Rhin (12 juillet 1806-1813)]], dans le contexte de la réorganisation de l'Allemagne après la chute de Napoléon
 - **Successeur :** [[Confédération de l'Allemagne du Nord]] (1867), puis Empire allemand (1871)
 
-La Confédération germanique est une union politique créée en **1815** par les États allemands à la suite de la chute de [[Napoléon Bonaparte|Napoléon Ier]]. Elle est établie par le congrès de Vienne afin de réorganiser l'Europe après les guerres napoléoniennes et de garantir la sécurité des territoires allemands.
+La Confédération germanique est une union politique créée en **1815** par les États allemands à la suite de la chute de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]]. Elle est établie par le congrès de Vienne afin de réorganiser l'Europe après les guerres napoléoniennes et de garantir la sécurité des territoires allemands.
 
 Elle rassemble des États souverains qui souhaitent préserver leur indépendance tout en maintenant une coopération politique et militaire. Contrairement à un État unifié, elle ne possède ni gouvernement central véritable, ni souverain commun.
 
@@ -25,7 +25,7 @@ L'[[Autriche]] y occupe une position dominante grâce à la présidence de la Di
 
 ## 1. La réorganisation de l'Europe après Napoléon
 
-Après la défaite de [[Napoléon Bonaparte|Napoléon Ier]] en 1814-1815, les grandes puissances européennes se réunissent lors du congrès de Vienne (1814-1815).
+Après la défaite de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] en 1814-1815, les grandes puissances européennes se réunissent lors du congrès de Vienne (1814-1815).
 
 Leur objectif est de rétablir un équilibre politique en Europe, de restaurer les dynasties renversées et d'empêcher qu'une nouvelle puissance ne domine le continent.
 

@@ -1,4 +1,9 @@
-# **Informations générales**
+---
+aliases:
+  - Pepin III
+---
+
+# Informations générales
 
 - **Nom complet :** Pépin III, dit Pépin le Bref
 - **Surnom :** Le Bref (en référence à sa petite taille, selon la tradition)
@@ -8,23 +13,23 @@
 - **Dates de règne :** 751 à 768, soit 17 ans
 - **Dynastie :** Carolingiens (fondateur de la dynastie royale carolingienne)
 - **Religion :** Christianisme, catholicisme
-- **Père :** [[Charles Martel]]
+- **Père :** [[Charles Martel (688-22 octobre 741)]]
 - **Mère :** [[Rotrude de Trèves]]
 - **Épouse :** [[Bertrade de Laon]] (dite Berthe au Grand Pied)
 - **Frères :** [[Carloman]] et Grifo (demi-frère)
 - **Successeur :** [[Charlemagne]] et [[Carloman Ier]], ses fils
 
-# 1. L'héritage de [[Charles Martel]] (741–747)
+# 1. L'héritage de [[Charles Martel (688-22 octobre 741)]] (741–747)
 
-À la mort de son père, [[Charles Martel]], en **741**, Pépin le Bref hérite d'une partie du pouvoir franc avec son frère aîné [[Carloman]]. Conformément aux dernières volontés de leur père, les deux frères se partagent les territoires et les responsabilités politiques.
+À la mort de son père, [[Charles Martel (688-22 octobre 741)]], en **741**, Pépin le Bref hérite d'une partie du pouvoir franc avec son frère aîné [[Carloman]]. Conformément aux dernières volontés de leur père, les deux frères se partagent les territoires et les responsabilités politiques.
 
 Pépin le Bref reçoit principalement la [[Neustrie]], la [[Bourgogne]] et la [[Provence]], tandis que [[Carloman]] gouverne l'[[Austrasie]], l'[[Alémanie]] et la [[Thuringe]]. Ils exercent ensemble la fonction de maire du palais et assurent la direction effective des royaumes francs, toujours officiellement placés sous l'autorité des rois mérovingiens.
 
-Cette succession provoque néanmoins des contestations. Leur demi-frère [[Grifo]], fils de [[Charles Martel]] et de Swanahilde, revendique également une part de l'héritage paternel. Les deux frères le font finalement capturer et emprisonner.
+Cette succession provoque néanmoins des contestations. Leur demi-frère [[Grifo]], fils de [[Charles Martel (688-22 octobre 741)]] et de Swanahilde, revendique également une part de l'héritage paternel. Les deux frères le font finalement capturer et emprisonner.
 
 Les premières années de leur gouvernement sont marquées par plusieurs révoltes régionales. Ils doivent notamment intervenir en Aquitaine et en Bavière afin de préserver l'unité de leur autorité.
 
-En **747**, [[Carloman]] abandonne le pouvoir et se retire dans la vie monastique, notamment au monastère du Mont-Cassin, en [[Italie]]. Pépin le Bref devient alors le principal dirigeant des Francs. Il poursuit seul la politique de consolidation engagée par son père.
+En **747**, [[Carloman]] abandonne le pouvoir et se retire dans la vie monastique, notamment au [[monastère du Mont-Cassin]], en [[Italie]]. Pépin le Bref devient alors le principal dirigeant des Francs. Il poursuit seul la politique de consolidation engagée par son père.
 
 # 2. La fin de la dynastie mérovingienne (747–751)
 
@@ -38,7 +43,7 @@ En **751**, après avoir obtenu l'approbation pontificale, Pépin le Bref fait d
 
 Pépin le Bref est ensuite élu roi des Francs par l'assemblée des grands du royaume, à Soissons. Il reçoit également une consécration religieuse des mains de l'évêque saint Boniface.
 
-Cet événement marque la naissance officielle de la dynastie carolingienne. Pour la première fois, la famille de [[Charles Martel]] accède directement à la royauté.
+Cet événement marque la naissance officielle de la dynastie carolingienne. Pour la première fois, la famille de [[Charles Martel (688-22 octobre 741)]] accède directement à la royauté.
 
 # 3. L'alliance avec la papauté et le sacre royal (754)
 
@@ -56,7 +61,7 @@ Le pape lui accorde également le titre de **patrice des Romains**, qui symbolis
 
 Cette alliance devient l'un des fondements politiques de l'expansion carolingienne. Elle sera notamment déterminante sous le règne de son fils [[Charlemagne]].
 
-# **4. Les campagnes contre les Lombards et la naissance des États pontificaux (754–756)**
+# 4. Les campagnes contre les Lombards et la naissance des États pontificaux (754–756)
 
 À la suite de son engagement auprès du [[pape Zacharie]], Pépin le Bref entreprend plusieurs expéditions militaires en Italie contre les Lombards.
 

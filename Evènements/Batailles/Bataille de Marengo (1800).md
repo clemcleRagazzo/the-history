@@ -3,7 +3,7 @@
 - **Date :** 14 juin 1800 (25 prairial an VIII selon le calendrier républicain)
 - **Lieu :** Marengo, près d'Alexandrie, dans le Piémont, en Italie (actuelle Italie).
 - **Belligérants :** République française contre Empire d'Autriche.
-- **Commandant français :** [[Napoléon Bonaparte]], Premier consul.
+- **Commandant français :** [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]], Premier consul.
 - **Commandant autrichien :** [[Michael von Melas]], général autrichien.
 - **Principaux généraux français :** [[Louis Charles Antoine Desaix]], [[Jean Lannes]], [[François-Étienne Kellermann]], [[Joachim Murat]] et [[Claude Victor-Perrin]].
 - **Principaux généraux autrichiens :** [[Michael von Melas]], [[Peter Karl Ott]], [[Andreas O'Reilly]] et [[Anton von Zach]].
@@ -13,7 +13,7 @@
 - **Pertes françaises :** Environ 6 000 hommes tués, blessés ou disparus.
 - **Pertes autrichiennes :** Environ 9 000 hommes tués, blessés ou capturés.
 - **Conséquence immédiate :** Retrait des forces autrichiennes d'une partie de l'Italie et signature d'un armistice.
-- **Importance historique :** Cette victoire consolide considérablement le pouvoir de [[Napoléon Bonaparte]] comme Premier consul et contribue à mettre fin à la deuxième coalition.
+- **Importance historique :** Cette victoire consolide considérablement le pouvoir de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] comme Premier consul et contribue à mettre fin à la deuxième coalition.
 
 # Contexte historique
 
@@ -21,7 +21,7 @@
 
 Depuis **1792**, la France révolutionnaire affronte régulièrement plusieurs monarchies européennes qui souhaitent mettre fin à la Révolution française et rétablir un ordre politique favorable aux anciennes dynasties.
 
-Après les victoires françaises de la première coalition, notamment celles remportées par [[Napoléon Bonaparte]] pendant la [[Campagne d'Italie (1796-1797)]], la France a considérablement étendu son influence sur le continent.
+Après les victoires françaises de la première coalition, notamment celles remportées par [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] pendant la [[Campagne d'Italie (1796-1797)]], la France a considérablement étendu son influence sur le continent.
 
 Mais cette domination reste fragile.
 
@@ -48,7 +48,7 @@ Pendant que les armées françaises affrontent les coalitions européennes, la s
 
 Le [[Directoire]], qui gouverne la France depuis 1795, est confronté à une forte instabilité politique, à des difficultés économiques et à des oppositions de plus en plus importantes.
 
-[[Napoléon Bonaparte]], revenu d'Égypte en **octobre 1799**, bénéficie d'un prestige militaire considérable.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)]], revenu d'Égypte en **octobre 1799**, bénéficie d'un prestige militaire considérable.
 
 Le **9 novembre 1799 (18 brumaire an VIII)**, il participe à un coup d'État qui renverse le Directoire.
 
@@ -56,11 +56,11 @@ Le lendemain, le nouveau régime est officiellement établi : le [[Consulat]].
 
 Trois consuls sont désignés :
 
-- [[Napoléon Bonaparte]], Premier consul.
+- [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]], Premier consul.
 - [[Jean-Jacques-Régis de Cambacérès]], deuxième consul.
 - [[Charles-François Lebrun]], troisième consul.
 
-En pratique, [[Napoléon Bonaparte|Napoléon 1er]] détient l'essentiel du pouvoir exécutif.
+En pratique, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] détient l'essentiel du pouvoir exécutif.
 
 Il doit désormais faire face à deux défis majeurs : stabiliser la France et obtenir une victoire militaire capable de restaurer la position française en Europe.
 
@@ -68,7 +68,7 @@ C'est dans ce contexte qu'il décide de reprendre personnellement la direction d
 
 ## La deuxième campagne d'Italie (1800)
 
-Au printemps **1800**, [[Napoléon Bonaparte]] décide de reprendre l'initiative en Italie.
+Au printemps **1800**, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] décide de reprendre l'initiative en Italie.
 
 Il comprend que les Autrichiens disposent d'une position avantageuse dans le nord de la péninsule et qu'une attaque frontale depuis la France serait difficile.
 
@@ -76,7 +76,7 @@ Il imagine alors une opération audacieuse : faire traverser les Alpes à une ar
 
 Cette armée est appelée **armée de réserve**.
 
-[[Napoléon Bonaparte|Napoléon 1er]] choisit de franchir les Alpes par le [[col du Grand-Saint-Bernard]], en Suisse, avec plusieurs dizaines de milliers de soldats.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] choisit de franchir les Alpes par le [[col du Grand-Saint-Bernard]], en Suisse, avec plusieurs dizaines de milliers de soldats.
 
 Le passage est particulièrement difficile. Les chemins sont étroits, les pentes abruptes et le transport de l'artillerie pose d'importants problèmes.
 
@@ -86,13 +86,13 @@ L'opération permet néanmoins aux Français de surprendre les Autrichiens.
 
 À la fin du mois de mai 1800, l'armée française débouche dans le nord de l'Italie.
 
-[[Napoléon Bonaparte|Napoléon 1er]] vient de réaliser une manœuvre stratégique importante : il se retrouve derrière une partie des positions autrichiennes et menace leurs communications.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] vient de réaliser une manœuvre stratégique importante : il se retrouve derrière une partie des positions autrichiennes et menace leurs communications.
 
 Il espère ainsi contraindre l'armée autrichienne à livrer bataille dans des conditions défavorables.
 
 Cette traversée des Alpes rappelle volontairement les grandes expéditions militaires de l'Antiquité, notamment celle d'[[Hannibal Barca]].
 
-Il s'agit également d'une opération de propagande : [[Napoléon Bonaparte|Napoléon 1er]] entend montrer qu'il est capable de conduire personnellement une armée à travers les montagnes pour sauver les intérêts français en Italie.
+Il s'agit également d'une opération de propagande : [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] entend montrer qu'il est capable de conduire personnellement une armée à travers les montagnes pour sauver les intérêts français en Italie.
 
 ## La situation militaire en Italie
 
@@ -106,7 +106,7 @@ Par ailleurs, la ville de [[Gênes]] est assiégée par les Autrichiens. Sa déf
 
 La chute de Gênes représenterait un problème considérable pour Napoléon : elle permettrait aux Autrichiens de renforcer leur contrôle sur la [[Ligurie]] et de libérer des troupes pour poursuivre leurs opérations.
 
-[[Napoléon Bonaparte]] doit donc agir rapidement.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] doit donc agir rapidement.
 
 Il cherche à couper les communications autrichiennes, à isoler leurs différentes forces et à obliger [[Michael von Melas]] à combattre avant qu'il ne puisse consolider sa position.
 
@@ -144,7 +144,7 @@ La bataille repose donc davantage sur la résistance des lignes d'infanterie, le
 
 ### Les commandants des deux armées
 
-**[[Napoléon Bonaparte]]**
+**[[Napoléon Bonaparte (15 août 1769-5 mai 1821)]]**
 
 Premier consul de la République française, 30 ans. Il commande personnellement l'armée de réserve.
 
@@ -191,7 +191,7 @@ Son intervention sera déterminante dans le retournement de la bataille.
 
 Le **13 juin 1800**, les deux armées se trouvent dans une situation particulièrement tendue.
 
-[[Napoléon Bonaparte]] pense que [[Michael von Melas]] cherche à échapper à son dispositif en empruntant une route située au nord ou au sud.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] pense que [[Michael von Melas]] cherche à échapper à son dispositif en empruntant une route située au nord ou au sud.
 
 Il disperse donc certaines de ses forces pour surveiller les itinéraires possibles.
 
@@ -299,7 +299,7 @@ Les Français doivent abandonner une partie de leurs positions.
 
 Les troupes de Lannes tentent de maintenir une ligne de résistance, mais elles sont également soumises à une forte pression.
 
-[[Napoléon Bonaparte|Napoléon 1er]] engage les forces encore disponibles pour empêcher une déroute immédiate.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] engage les forces encore disponibles pour empêcher une déroute immédiate.
 
 Cependant, les Autrichiens continuent de progresser.
 
@@ -321,7 +321,7 @@ Les hommes reculent vers l'est.
 
 Les Autrichiens poursuivent leur progression et semblent avoir remporté une victoire décisive.
 
-[[Napoléon Bonaparte]] doit faire face à une situation qu'il n'avait pas anticipée.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] doit faire face à une situation qu'il n'avait pas anticipée.
 
 Son armée risque d'être détruite et sa première grande campagne en tant que chef du gouvernement français pourrait se terminer par une défaite.
 
@@ -331,7 +331,7 @@ Le général [[Louis Charles Antoine Desaix]], qui avait été envoyé vers le s
 
 Il dispose notamment de la division du général [[Jean Boudet]], composée de plusieurs milliers d'hommes.
 
-Son arrivée donne à [[Napoléon Bonaparte|Napoléon 1er]] la possibilité de reconstituer une ligne de combat.
+Son arrivée donne à [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] la possibilité de reconstituer une ligne de combat.
 
 Il ne s'agit plus seulement de protéger la retraite française.
 
@@ -339,7 +339,7 @@ Il devient possible de tenter une nouvelle attaque.
 
 ## 7. Le retour de [[Louis Charles Antoine Desaix]] : le tournant de la bataille
 
-Vers la fin de l'après-midi, [[Louis Charles Antoine Desaix]] rejoint [[Napoléon Bonaparte|Napoléon 1er]].
+Vers la fin de l'après-midi, [[Louis Charles Antoine Desaix]] rejoint [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]].
 
 Il découvre une situation militaire particulièrement préoccupante.
 
@@ -349,7 +349,7 @@ Desaix comprend néanmoins que l'armée française possède encore suffisamment 
 
 Il propose de réorganiser les troupes et de lancer une nouvelle attaque.
 
-[[Napoléon Bonaparte]] accepte.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] accepte.
 
 Les divisions françaises se regroupent progressivement autour de [[San Giuliano]].
 
@@ -367,7 +367,7 @@ Désormais, Napoléon dispose d'une force capable de frapper les Autrichiens alo
 
 ## 8. La préparation de la contre-attaque française
 
-[[Napoléon Bonaparte]] comprend que la réussite de la contre-attaque dépendra de sa capacité à surprendre les Autrichiens.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] comprend que la réussite de la contre-attaque dépendra de sa capacité à surprendre les Autrichiens.
 
 Il faut empêcher leurs colonnes de poursuivre tranquillement leur avancée et provoquer une rupture dans leur dispositif.
 
@@ -533,11 +533,11 @@ Cette reconquête permet à Napoléon de rétablir les positions françaises en 
 
 L'influence autrichienne dans la péninsule est considérablement réduite.
 
-## La consolidation du pouvoir de [[Napoléon Bonaparte]]
+## La consolidation du pouvoir de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]]
 
 La victoire de la bataille de Marengo possède également une dimension politique considérable.
 
-En 1799, [[Napoléon Bonaparte|Napoléon 1er]] avait pris le pouvoir par un coup d'État. Son autorité reposait notamment sur son prestige militaire et sur sa capacité à rétablir l'ordre en France.
+En 1799, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] avait pris le pouvoir par un coup d'État. Son autorité reposait notamment sur son prestige militaire et sur sa capacité à rétablir l'ordre en France.
 
 Une défaite majeure en Italie aurait pu fragiliser considérablement le Consulat.
 
@@ -549,7 +549,7 @@ Son prestige augmente auprès de l'armée, de la population et des élites polit
 
 La victoire contribue ainsi à stabiliser le nouveau régime.
 
-[[Napoléon Bonaparte|Napoléon 1er]] comprend également l'importance de la communication politique. Les récits officiels de la bataille mettent particulièrement en avant son rôle personnel, même si le retournement de situation doit beaucoup à Desaix, Marmont et Kellermann.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] comprend également l'importance de la communication politique. Les récits officiels de la bataille mettent particulièrement en avant son rôle personnel, même si le retournement de situation doit beaucoup à Desaix, Marmont et Kellermann.
 
 La bataille devient rapidement un symbole de la réussite du [[Consulat]].
 
@@ -579,7 +579,7 @@ La France retrouve ainsi une période de paix relative après près de dix anné
 
 La victoire de la bataille de Marengo contribue à transformer le Consulat en un régime politique de plus en plus solide.
 
-[[Napoléon Bonaparte]] utilise son prestige militaire pour renforcer son autorité.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] utilise son prestige militaire pour renforcer son autorité.
 
 En **1802**, il devient Premier consul à vie à la suite d'un plébiscite.
 
@@ -597,7 +597,7 @@ La mémoire de [[Marengo]] est profondément associée à la mort du général [
 
 Sa participation à la contre-attaque française et sa disparition au cours des combats contribuent à faire de lui l'un des héros de cette journée.
 
-[[Napoléon Bonaparte]] lui rend hommage après la bataille.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] lui rend hommage après la bataille.
 
 Il fait notamment construire un monument commémoratif en son honneur au col du [[Grand-Saint-Bernard]], en [[Suisse]].
 
@@ -607,7 +607,7 @@ La mort de Desaix représente également un élément important de la mémoire n
 
 Marengo occupe une place particulière dans la construction de la légende napoléonienne.
 
-Dans les récits officiels, la victoire est largement présentée comme le résultat du génie militaire de [[Napoléon Bonaparte]].
+Dans les récits officiels, la victoire est largement présentée comme le résultat du génie militaire de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]].
 
 Pourtant, la réalité est plus complexe.
 
@@ -629,9 +629,9 @@ Marengo démontre ainsi que le succès militaire ne repose pas uniquement sur le
 
 Marengo est particulièrement intéressante du point de vue militaire.
 
-Contrairement à [[Austerlitz]], où [[Napoléon Bonaparte|Napoléon 1er]] organise volontairement une manœuvre destinée à attirer les forces adverses dans un piège, Marengo commence par une véritable surprise tactique.
+Contrairement à [[Austerlitz]], où [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] organise volontairement une manœuvre destinée à attirer les forces adverses dans un piège, Marengo commence par une véritable surprise tactique.
 
-[[Napoléon Bonaparte|Napoléon 1er]] sous-estime les intentions autrichiennes et disperse une partie de ses forces.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] sous-estime les intentions autrichiennes et disperse une partie de ses forces.
 
 Les Autrichiens parviennent alors à prendre l'avantage et à repousser les Français.
 
@@ -646,7 +646,7 @@ La bataille illustre donc l'importance des réserves, de la coordination entre l
 
 ## La place de Marengo dans l'histoire napoléonienne
 
-Marengo constitue l'un des événements fondateurs du pouvoir de [[Napoléon Bonaparte]].
+Marengo constitue l'un des événements fondateurs du pouvoir de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]].
 
 Elle marque son premier grand succès militaire après son accession au pouvoir comme Premier consul.
 

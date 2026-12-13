@@ -15,7 +15,7 @@
 - **Premier époux :** [[Napoléon Ier]] (mariage en 1810, séparation politique en 1814)
 - **Second époux :** Adam Albert de Neipperg (mariage en 1821)
 - **Enfants :**
-    - [[Napoléon II]] (1811-1832), fils de [[Napoléon Bonaparte|Napoléon Ier]]
+    - [[Napoléon II]] (1811-1832), fils de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]]
     - [[Albertine de Montenuovo]] (1817-1867), fille d'[[Adam Albert de Neipperg]]
     - [[Guillaume Albert de Montenuovo]] (1819-1895), fils d'[[Adam Albert de Neipperg]]
 
@@ -23,7 +23,7 @@
 
 ## 1. Jeunesse et formation à la cour d'Autriche (1791-1809)
 
-Marie-Louise naît le **12 décembre 1791** au [[palais de la Hofburg]], à [[Vienne]]. Elle est la fille aînée de [[François II du Saint-Empire]], empereur du Saint-Empire romain germanique, et de [[Marie-Thérèse de Bourbon-Naples]].
+Marie-Louise naît le **12 décembre 1791** au [[palais de la Hofburg]], à [[Vienne]]. Elle est la fille aînée de [[François Ier d'Autriche (1768-1835)|François II du Saint-Empire]], empereur du Saint-Empire romain germanique, et de [[Marie-Thérèse de Bourbon-Naples]].
 
 Elle appartient à la prestigieuse maison de [[Habsbourg-Lorraine]], l'une des plus anciennes dynasties européennes. Par sa famille, elle est également apparentée à [[Marie-Antoinette]], reine de France, qui est sa grand-tante.
 
@@ -31,27 +31,27 @@ Son enfance se déroule dans un contexte de tensions croissantes entre l'[[Autri
 
 Marie-Louise d'Autriche reçoit une éducation princière, encadrée par plusieurs gouvernantes. Elle apprend notamment les langues, la musique et les usages de la cour.
 
-Les guerres napoléoniennes bouleversent cependant son enfance. En **1805**, les victoires françaises contraignent la famille impériale autrichienne à quitter [[Vienne]]. [[Napoléon Bonaparte|Napoléon 1er]] devient alors, aux yeux de la jeune archiduchesse, le principal responsable des humiliations infligées à sa famille.
+Les guerres napoléoniennes bouleversent cependant son enfance. En **1805**, les victoires françaises contraignent la famille impériale autrichienne à quitter [[Vienne]]. [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] devient alors, aux yeux de la jeune archiduchesse, le principal responsable des humiliations infligées à sa famille.
 
 Elle grandit ainsi dans un environnement profondément hostile à l'Empereur des Français.
 
 ## 2. Le mariage diplomatique avec Napoléon Ier (1809-1810)
 
-En juillet 1809, [[Napoléon Bonaparte|Napoléon 1er]] remporte la [[Bataille de Wagram]] contre l'[[Autriche]]. Cette nouvelle défaite contraint l'empereur [[François II du Saint-Empire]] à accepter des conditions de paix défavorables.
+En juillet 1809, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] remporte la [[Bataille de Wagram]] contre l'[[Autriche]]. Cette nouvelle défaite contraint l'empereur [[François Ier d'Autriche (1768-1835)|François II du Saint-Empire]] à accepter des conditions de paix défavorables.
 
-Napoléon cherche alors à renforcer sa légitimité dynastique. Depuis son divorce avec [[Joséphine de Beauharnais]], prononcé en **décembre 1809**, il souhaite épouser une princesse issue d'une grande famille royale européenne afin de donner naissance à un héritier légitime.
+Napoléon cherche alors à renforcer sa légitimité dynastique. Depuis son divorce avec [[Joséphine de Beauharnais (23 juin 1763-19 mai 1814)]], prononcé en **décembre 1809**, il souhaite épouser une princesse issue d'une grande famille royale européenne afin de donner naissance à un héritier légitime.
 
 Après avoir envisagé plusieurs possibilités matrimoniales, notamment en [[Russie]], son choix se porte sur Marie-Louise d'Autriche.
 
-Cette union présente un intérêt diplomatique considérable : en épousant une archiduchesse de la maison de Habsbourg, [[Napoléon Bonaparte|Napoléon 1er]] espère mettre fin à des décennies de rivalités entre la [[France]] et l'[[Autriche]].
+Cette union présente un intérêt diplomatique considérable : en épousant une archiduchesse de la maison de Habsbourg, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] espère mettre fin à des décennies de rivalités entre la [[France]] et l'[[Autriche]].
 
-Pour Marie-Louise d'Autriche, la perspective de ce mariage est initialement très difficile à accepter. Elle a été élevée dans la méfiance de [[Napoléon Bonaparte|Napoléon 1er]] et ne souhaite pas épouser l'homme qui a vaincu son père à plusieurs reprises.
+Pour Marie-Louise d'Autriche, la perspective de ce mariage est initialement très difficile à accepter. Elle a été élevée dans la méfiance de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] et ne souhaite pas épouser l'homme qui a vaincu son père à plusieurs reprises.
 
 Cependant, son père, [[François Ier d'Autriche]], accepte cette alliance. Marie-Louise d'Autriche finit par se résigner à cette décision, considérant son mariage comme un devoir envers sa famille et son pays.
 
 Le mariage est célébré par procuration à Vienne le **11 mars 1810**, Napoléon étant représenté par le maréchal [[Louis-Alexandre Berthier]].
 
-Marie-Louise d'Autriche quitte ensuite l'[[Autriche]] pour rejoindre son futur époux. Le **27 mars 1810**, elle rencontre [[Napoléon Bonaparte|Napoléon 1er]] pour la première fois à [[Compiègne]].
+Marie-Louise d'Autriche quitte ensuite l'[[Autriche]] pour rejoindre son futur époux. Le **27 mars 1810**, elle rencontre [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] pour la première fois à [[Compiègne]].
 
 Le mariage civil est célébré le **1er avril 1810**, puis la cérémonie religieuse le lendemain, dans le Salon carré du Louvre, transformé pour l'occasion en chapelle.
 
@@ -61,9 +61,9 @@ Le mariage civil est célébré le **1er avril 1810**, puis la cérémonie relig
 
 Après son mariage, Marie-Louise d'Autriche découvre la vie de la cour impériale française.
 
-Elle succède à [[Joséphine de Beauharnais]] dans les palais impériaux et doit s'adapter à un protocole particulièrement exigeant. Ses appartements sont réaménagés dans plusieurs résidences, notamment au [[château de Versailles]] et au [[palais des Tuileries]].
+Elle succède à [[Joséphine de Beauharnais (23 juin 1763-19 mai 1814)]] dans les palais impériaux et doit s'adapter à un protocole particulièrement exigeant. Ses appartements sont réaménagés dans plusieurs résidences, notamment au [[château de Versailles]] et au [[palais des Tuileries]].
 
-[[Napoléon Bonaparte|Napoléon 1er]] souhaite rapidement obtenir un héritier. Le mariage répond donc à un objectif personnel et dynastique majeur.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] souhaite rapidement obtenir un héritier. Le mariage répond donc à un objectif personnel et dynastique majeur.
 
 Le **20 mars 1811**, Marie-Louise d'Autriche donne naissance à un fils : [[Napoléon François Joseph Charles Bonaparte]]. L'enfant reçoit immédiatement le titre de **roi de Rome**, faisant de lui l'héritier officiel du Premier Empire.
 
@@ -75,7 +75,7 @@ L'enfant est également surnommé « l'Aiglon ». Son éducation est confiée à
 
 ## 4. L'impératrice et la régence (1812-1814)
 
-En 1812, [[Napoléon Bonaparte|Napoléon 1er]] lance la [[Campagne de Russie (24 juin au 14-30 décembre 1812)]]. Il quitte la [[France]] avec une immense armée afin de contraindre le tsar [[Alexandre Ier]] à respecter le blocus continental contre la [[Grande-Bretagne]].
+En 1812, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] lance la [[Campagne de Russie (24 juin au 14-30 décembre 1812)]]. Il quitte la [[France]] avec une immense armée afin de contraindre le tsar [[Alexandre Ier]] à respecter le blocus continental contre la [[Grande-Bretagne]].
 
 La campagne se transforme en catastrophe et l'Empire commence à perdre progressivement sa puissance militaire.
 
@@ -83,19 +83,19 @@ En 1813, alors que Napoléon poursuit ses opérations militaires en Europe, Mari
 
 Elle devient ainsi officiellement régente de l'Empire, notamment pendant les périodes où son époux se trouve à la tête des armées.
 
-Son pouvoir politique reste cependant limité. Elle doit s'appuyer sur les ministres et les institutions impériales, tandis que les décisions militaires et stratégiques demeurent principalement entre les mains de [[Napoléon Bonaparte|Napoléon 1er]].
+Son pouvoir politique reste cependant limité. Elle doit s'appuyer sur les ministres et les institutions impériales, tandis que les décisions militaires et stratégiques demeurent principalement entre les mains de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]].
 
-En **janvier 1814**, alors que les armées de la coalition envahissent la [[France]], [[Napoléon Bonaparte|Napoléon 1er]] quitte une nouvelle fois Paris pour rejoindre ses troupes.
+En **janvier 1814**, alors que les armées de la coalition envahissent la [[France]], [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] quitte une nouvelle fois Paris pour rejoindre ses troupes.
 
-La situation devient rapidement critique. Les armées ennemies approchent de la capitale et [[Napoléon Bonaparte|Napoléon 1er]] demande à Marie-Louise d'Autriche de quitter Paris avec leur fils.
+La situation devient rapidement critique. Les armées ennemies approchent de la capitale et [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] demande à Marie-Louise d'Autriche de quitter Paris avec leur fils.
 
 Le **29 mars 1814**, elle quitte finalement la capitale pour rejoindre le [[château de Blois]], dans la vallée de la Loire.
 
-Quelques jours plus tard, Paris tombe aux mains des Alliés. [[Napoléon Bonaparte|Napoléon 1er]] abdique le **6 avril 1814**.
+Quelques jours plus tard, Paris tombe aux mains des Alliés. [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] abdique le **6 avril 1814**.
 
 Le Premier Empire prend fin et la dynastie des Bourbons est restaurée avec [[Louis XVIII]].
 
-## 5. La chute de [[Napoléon Bonaparte|Napoléon 1er]] et le retour en Autriche (1814-1815)
+## 5. La chute de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] et le retour en Autriche (1814-1815)
 
 Après son abdication, Napoléon Ier est exilé sur l'[[île d'Elbe]], en Méditerranée. Marie-Louise envisage initialement de le rejoindre, mais Napoléon lui demande de retourner auprès de sa famille en Autriche, notamment afin de préserver les intérêts de leur fils, [[Napoléon II]].
 
@@ -103,7 +103,7 @@ Elle retrouve alors son père, [[François Ier d'Autriche]], tandis que leur enf
 
 En 1815, lorsque Napoléon revient en France pour reprendre le pouvoir durant les [[Cent-Jours (1815)]], elle ne le rejoint toujours pas et reste auprès de son fils à Vienne. Après la défaite française à la [[Bataille de Waterloo (18 juin 1805)]], et la seconde abdication de Napoléon, leur séparation devient définitive. Napoléon part en exil sur l'[[île de Sainte-Hélène]], tandis que Marie-Louise conserve la garde de leur fils, qui grandit sous la tutelle de la cour autrichienne. Napoléon ne reverra ni son épouse ni son fils.
 
-Marie-Louise d'Autriche souhaite initialement retrouver son époux et envisage même de le rejoindre dans son exil. [[Napoléon Bonaparte|Napoléon 1er]] lui demande cependant de retourner auprès de sa famille en Autriche, espérant qu'elle pourra contribuer à préserver ses intérêts et ceux de leur fils.
+Marie-Louise d'Autriche souhaite initialement retrouver son époux et envisage même de le rejoindre dans son exil. [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] lui demande cependant de retourner auprès de sa famille en Autriche, espérant qu'elle pourra contribuer à préserver ses intérêts et ceux de leur fils.
 
 Elle retrouve donc son père, [[François Ier d'Autriche]], tandis que son fils reste à la cour impériale de Vienne.
 
@@ -111,7 +111,7 @@ Pour accompagner Marie-Louise d'Autriche, les autorités autrichiennes lui attri
 
 Leur relation évolue progressivement vers une histoire amoureuse. Marie-Louise d'Autriche abandonne finalement son projet de retrouver Napoléon.
 
-En mars 1815, [[Napoléon Bonaparte|Napoléon 1er]] quitte l'[[île d'Elbe]] et revient en [[France]]. Il reprend le pouvoir pendant la période des [[Cent-Jours (1815)]].
+En mars 1815, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] quitte l'[[île d'Elbe]] et revient en [[France]]. Il reprend le pouvoir pendant la période des [[Cent-Jours (1815)]].
 
 Marie-Louise d'Autriche ne le rejoint pas et demeure en Autriche avec son fils.
 
@@ -119,7 +119,7 @@ La défaite française à la [[Bataille de Waterloo (18 juin 1805)]], le 18 juin
 
 ## 6. Le [[Congrès de Vienne (1814-1815)]] et le [[duché de Parme]] (1814-1816)
 
-Après la chute de [[Napoléon Bonaparte|Napoléon 1er]], les grandes puissances européennes se réunissent lors du [[Congrès de Vienne (1814-1815)]], entre 1814 et 1815.
+Après la chute de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]], les grandes puissances européennes se réunissent lors du [[Congrès de Vienne (1814-1815)]], entre 1814 et 1815.
 
 L'objectif est de réorganiser l'Europe après les guerres napoléoniennes et de rétablir un équilibre entre les grandes monarchies.
 
@@ -150,7 +150,7 @@ Elle entreprend plusieurs travaux destinés à moderniser Parme :
 
 Elle confie cependant une grande partie des affaires diplomatiques et militaires à [[Adam Albert de Neipperg]], qui exerce une influence considérable sur le gouvernement.
 
-Le **8 août 1821**, après la mort de [[Napoléon Bonaparte]] à Sainte-Hélène, Marie-Louise d'Autriche épouse officiellement [[Adam Albert de Neipperg]] à Parme. Leur relation avait commencé plusieurs années auparavant.
+Le **8 août 1821**, après la mort de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] à Sainte-Hélène, Marie-Louise d'Autriche épouse officiellement [[Adam Albert de Neipperg]] à Parme. Leur relation avait commencé plusieurs années auparavant.
 
 Ils ont quatre enfants :
 
@@ -167,7 +167,7 @@ Cependant, cette période est également marquée par une séparation douloureus
 
 Malgré son installation en Italie, Marie-Louise d'Autriche conserve des liens avec son fils, qui grandit à la cour autrichienne.
 
-Après la chute de [[Napoléon Bonaparte]], celui-ci n'a jamais pu retrouver la place que son père lui avait destinée. Il porte désormais le titre de duc de Reichstadt et vit sous la surveillance de la cour des Habsbourg.
+Après la chute de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]], celui-ci n'a jamais pu retrouver la place que son père lui avait destinée. Il porte désormais le titre de duc de Reichstadt et vit sous la surveillance de la cour des Habsbourg.
 
 Son éducation est confiée aux autorités autrichiennes, qui souhaitent l'éloigner de toute ambition politique liée à l'ancien Empire français.
 
@@ -177,7 +177,7 @@ Le **22 juillet 1832**, [[Napoléon François Joseph Charles Bonaparte]] meurt �
 
 Marie-Louise d'Autriche est profondément affectée par cette disparition. Elle rejoint son fils durant ses derniers moments et assiste à sa mort.
 
-Avec lui disparaît l'héritier direct de [[Napoléon Bonaparte|Napoléon Ier]].
+Avec lui disparaît l'héritier direct de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]].
 
 Marie-Louise perd ainsi son seul enfant issu de son premier mariage, celui qui aurait dû assurer la continuité de la dynastie napoléonienne.
 

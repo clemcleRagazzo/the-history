@@ -23,7 +23,7 @@ Francisco Pizarro est un conquistador espagnol du XVIe siècle, principalement c
 
 À partir de **1532**, il profite de la guerre civile qui oppose les partisans d'[[Atahualpa]] à ceux de son frère [[Huáscar]] pour s'emparer du souverain inca et prendre progressivement le contrôle de l'empire.
 
-La capture d'[[Atahualpa]], la prise de [[Cuzco]] en **1533** et la fondation de [[Lima]] en **1535** constituent les principales étapes de son entreprise de conquête.
+La capture d'[[Atahualpa]], la [[prise de Cuzco (1533)]] en **1533** et la fondation de [[Lima]] en **1535** constituent les principales étapes de son entreprise de conquête.
 
 Son parcours est également marqué par de violentes rivalités avec d'autres conquistadors espagnols, notamment [[Diego de Almagro]], dont le conflit entraîne plusieurs affrontements entre Espagnols.
 
@@ -132,7 +132,7 @@ Il recrute des soldats et fait appel à plusieurs membres de sa famille, notamme
 
 Le **20 janvier 1531**, il quitte Panama pour entreprendre sa troisième expédition vers les territoires incas.
 
-## 6. Arrivée dans l'Empire inca et capture d'Atahualpa (1531-1533)
+## 6. Arrivée dans l'[[Empire inca]] et capture d'[[Atahualpa]] (1531-1533)
 
 En **1531**, Francisco Pizarro débarque sur les côtes du nord de l'Amérique du Sud avec une petite troupe d'environ 180 hommes et une trentaine de chevaux.
 

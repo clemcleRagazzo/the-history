@@ -8,7 +8,7 @@ aliases:
 - **Date :** 7 septembre 1812 (26 août selon le calendrier julien russe)
 - **Lieu :** Près du village de Borodino, à environ 120 km à l'ouest de Moscou, dans l'actuelle Russie.
 - **Belligérants :** Empire français et ses alliés contre Empire russe.
-- **Commandant français :** [[Napoléon Bonaparte|Napoléon 1er]]
+- **Commandant français :** [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]]
 - **Commandant russe :** [[Mikhaïl Koutouzov]]
 - **Principaux généraux français :** [[Louis-Nicolas Davout]], [[Michel Ney]], [[Joachim Murat]], [[Eugène de Beauharnais]], [[Jean-Andoche Junot]] et [[Charles-Étienne Gudin]].
 - **Principaux généraux russes :** [[Mikhaïl Koutouzov]], [[Mikhaïl Barclay de Tolly]], [[Piotr Ivanovitch Bagration]], [[Nicolas Raïevski]], [[Dmitri Dokhtourov]] et [[Alexandre Tormassov]].
@@ -25,7 +25,7 @@ aliases:
 
 ## La domination française en Europe (1807-1812)
 
-Après ses victoires contre l'Autriche, la Prusse et la Russie, [[Napoléon Bonaparte|Napoléon 1er]] domine une grande partie de l'Europe continentale.
+Après ses victoires contre l'Autriche, la Prusse et la Russie, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] domine une grande partie de l'Europe continentale.
 
 La [[Confédération du Rhin (12 juillet 1806-1813)]] rassemble plusieurs États allemands sous son influence. L'Italie est également largement contrôlée par des souverains liés à l'Empire français.
 
@@ -39,7 +39,7 @@ Cependant, cette alliance repose sur des intérêts contradictoires.
 
 La Russie supporte difficilement les conséquences économiques du blocus, qui pénalise son commerce extérieur, notamment ses exportations de matières premières.
 
-De son côté, [[Napoléon Bonaparte|Napoléon 1er]] souhaite maintenir la pression sur le Royaume-Uni et préserver son système de domination européenne.
+De son côté, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] souhaite maintenir la pression sur le Royaume-Uni et préserver son système de domination européenne.
 
 Les relations entre les deux empires se dégradent progressivement.
 
@@ -61,13 +61,13 @@ La guerre devient de plus en plus probable.
 
 ## La [[Campagne de Russie (24 juin au 14-30 décembre 1812)]]
 
-Le **24 juin 1812**, [[Napoléon Bonaparte|Napoléon 1er]] franchit le [[Niémen]] avec la [[Grande Armée]].
+Le **24 juin 1812**, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] franchit le [[Niémen]] avec la [[Grande Armée]].
 
 Il engage une immense force composée de soldats français, mais également de nombreux contingents étrangers : Polonais, Allemands, Italiens, Suisses et autres alliés.
 
-L'objectif est de contraindre [[Alexandre Ier de Russie]] à respecter de nouveau les accords diplomatiques et économiques conclus avec la France.
+L'objectif est de contraindre [[Alexandre Ier de Russie (23 décembre 1777-1er décembre 1825)]] à respecter de nouveau les accords diplomatiques et économiques conclus avec la France.
 
-[[Napoléon Bonaparte|Napoléon 1er]] espère obtenir une victoire rapide en détruisant l'armée russe lors d'une grande bataille.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] espère obtenir une victoire rapide en détruisant l'armée russe lors d'une grande bataille.
 
 Mais les Russes adoptent une stratégie différente.
 
@@ -138,7 +138,7 @@ La disposition du terrain favorise une bataille frontale particulièrement meurt
 
 ### **Les commandants des deux armées**
 
-**[[Napoléon Bonaparte|Napoléon 1er]]**
+**[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]]**
 
 Empereur des Français, 43 ans. Il commande personnellement la Grande Armée. Après plusieurs mois de campagne, il espère enfin obtenir une victoire décisive contre les Russes.
 
@@ -248,7 +248,7 @@ Cependant, elle ne permet pas de désorganiser le dispositif russe.
 
 Les principales fortifications se trouvent encore plus au sud et au centre du champ de bataille.
 
-[[Napoléon Bonaparte|Napoléon 1er]] doit désormais concentrer ses efforts contre les flèches de Bagration.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] doit désormais concentrer ses efforts contre les flèches de Bagration.
 
 ## 4. Les attaques contre les [[Flèches de Bagration]]
 
@@ -410,7 +410,7 @@ Plusieurs maréchaux souhaitent que Napoléon engage davantage de forces pour ob
 
 Certains espèrent notamment que la [[Garde impériale française]] sera utilisée pour porter le coup décisif.
 
-Mais [[Napoléon Bonaparte|Napoléon 1er]] refuse de l'engager pleinement.
+Mais [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] refuse de l'engager pleinement.
 
 Il considère que cette unité représente sa dernière grande réserve stratégique.
 
@@ -472,7 +472,7 @@ La retraite russe permet à Napoléon de poursuivre son avancée vers Moscou.
 
 Le **14 septembre 1812**, les premières troupes françaises entrent dans la ville.
 
-[[Napoléon Bonaparte|Napoléon 1er]] espère y trouver les autorités russes et obtenir une négociation avec [[Alexandre Ier]].
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] espère y trouver les autorités russes et obtenir une négociation avec [[Alexandre Ier]].
 
 Il pense que la perte de [[Moscou]] pourrait contraindre le tsar à accepter la paix.
 
@@ -480,7 +480,7 @@ Mais la ville est presque entièrement abandonnée.
 
 La population a fui et les autorités russes ont quitté les lieux.
 
-[[Napoléon Bonaparte|Napoléon 1er]] ne reçoit aucune délégation venue négocier la capitulation.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] ne reçoit aucune délégation venue négocier la capitulation.
 
 L'occupation de Moscou ne produit donc pas le résultat politique attendu.
 
@@ -494,7 +494,7 @@ Le gouverneur général [[Fiodor Rostopchine]] est régulièrement associé à l
 
 Une partie importante de la ville est détruite.
 
-[[Napoléon Bonaparte|Napoléon 1er]] doit même quitter temporairement le Kremlin face à la progression des flammes.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] doit même quitter temporairement le Kremlin face à la progression des flammes.
 
 L'incendie prive les Français de nombreux bâtiments, logements et ressources qui auraient pu servir à leur installation.
 
@@ -504,7 +504,7 @@ L'incendie de Moscou ne résulte pas d'une révolte populaire contre l'occupatio
 
 ## L'attente d'une paix qui ne vient pas
 
-Napoléon décide de rester à Moscou dans l'espoir qu'[[Alexandre Ier de Russie]] accepte finalement de négocier.
+Napoléon décide de rester à Moscou dans l'espoir qu'[[Alexandre Ier de Russie (23 décembre 1777-1er décembre 1825)]] accepte finalement de négocier.
 
 Il adresse plusieurs propositions de paix au souverain russe.
 
@@ -524,7 +524,7 @@ Le **19 octobre 1812**, la [[Grande Armée]] commence son retrait de [[Moscou]].
 
 La retraite devient rapidement une catastrophe pour l'armée française.
 
-[[Napoléon Bonaparte|Napoléon 1er]] espérait initialement emprunter une route différente de celle utilisée pendant l'invasion, afin de traverser des territoires moins dévastés.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] espérait initialement emprunter une route différente de celle utilisée pendant l'invasion, afin de traverser des territoires moins dévastés.
 
 Mais les Russes lui barrent le passage vers le sud.
 
@@ -564,7 +564,7 @@ L'Autriche rejoint également les adversaires de Napoléon.
 
 La guerre reprend à une échelle européenne.
 
-[[Napoléon Bonaparte|Napoléon 1er]] remporte encore plusieurs victoires, mais il ne parvient plus à retrouver la puissance militaire dont il disposait avant 1812.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] remporte encore plusieurs victoires, mais il ne parvient plus à retrouver la puissance militaire dont il disposait avant 1812.
 
 La défaite de la campagne de Russie marque ainsi le début du déclin militaire de son Empire.
 
@@ -580,7 +580,7 @@ Pourtant, cette victoire ne produit pas les conséquences espérées.
 
 L'armée russe conserve suffisamment de forces pour poursuivre la guerre et Moscou ne devient jamais un instrument de négociation efficace.
 
-[[Napoléon Bonaparte|Napoléon 1er]] a gagné une bataille, mais il n'a pas gagné la guerre.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] a gagné une bataille, mais il n'a pas gagné la guerre.
 
 ### Une bataille d'usure particulièrement meurtrière
 

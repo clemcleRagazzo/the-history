@@ -1,5 +1,5 @@
 
-Le traité de Lunéville, signé le **9 février 1801**, est un accord de paix conclu entre la République française et l'empereur [[François II du Saint-Empire]], qui représente également le [[Saint-Empire romain germanique (2 février 962-6 août 1806)]].
+Le traité de Lunéville, signé le **9 février 1801**, est un accord de paix conclu entre la République française et l'empereur [[François Ier d'Autriche (1768-1835)|François II du Saint-Empire]], qui représente également le [[Saint-Empire romain germanique (2 février 962-6 août 1806)]].
 
 Il met fin à la guerre entre la [[France]] et l'[[Autriche]] dans le cadre de la Deuxième Coalition, après plusieurs victoires françaises, notamment à Marengo et à Hohenlinden.
 
@@ -12,8 +12,8 @@ Il constitue une étape majeure dans l'expansion territoriale de la France révo
 - **Date de signature :** 9 février 1801 (20 pluviôse an IX).
 - **Lieu :** Lunéville, département de la Meurthe, République française.
 - **Signataires politiques :**
-	- République française, représentée par le Premier consul [[Napoléon Bonaparte]].
-	- [[François II du Saint-Empire]], empereur du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] et [[François Ier d'Autriche]], empereur d'Autriche.
+	- République française, représentée par le Premier consul [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]].
+	- [[François Ier d'Autriche (1768-1835)|François II du Saint-Empire]], empereur du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] et [[François Ier d'Autriche]], empereur d'Autriche.
 - **Principaux négociateurs :**
     - Pour la France : [[Joseph Bonaparte]], frère de Napoléon et conseiller d'État.
     - Pour l'Autriche : [[Louis de Cobenzl]], diplomate et chancelier autrichien.
@@ -24,7 +24,7 @@ Il constitue une étape majeure dans l'expansion territoriale de la France révo
 - **Enjeu principal :** mettre fin à la guerre entre la France et l'Autriche, confirmer les conquêtes françaises et établir un nouvel équilibre territorial en Europe.
 - **Conséquence majeure :** reconnaissance de la rive gauche du Rhin comme territoire français et consolidation de l'influence française en Italie et en Europe centrale.
 
-**Précision historique :** [[François II du Saint-Empire]] signe le traité à la fois en son nom personnel et au nom du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]]. Il ne faut donc pas considérer Lunéville comme un simple traité bilatéral entre la France et l'Autriche : il engage également le corps germanique, sous réserve de sa ratification.
+**Précision historique :** [[François Ier d'Autriche (1768-1835)|François II du Saint-Empire]] signe le traité à la fois en son nom personnel et au nom du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]]. Il ne faut donc pas considérer Lunéville comme un simple traité bilatéral entre la France et l'Autriche : il engage également le corps germanique, sous réserve de sa ratification.
 
 ## **Résumé — En bref**
 
@@ -36,7 +36,7 @@ En **1798**, le [[Royaume-Uni]], l'[[Autriche]], la [[Russie]] et plusieurs autr
 
 La situation militaire évolue d'abord défavorablement pour les Français, notamment en Italie, où les républiques sœurs sont menacées et parfois renversées.
 
-Mais en 1800, les armées françaises reprennent l'avantage. [[Napoléon Bonaparte|Napoléon 1er]] remporte la victoire de Marengo, tandis que le général Jean-Victor Moreau écrase les forces autrichiennes à Hohenlinden.
+Mais en 1800, les armées françaises reprennent l'avantage. [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] remporte la victoire de Marengo, tandis que le général Jean-Victor Moreau écrase les forces autrichiennes à Hohenlinden.
 
 L'Autriche se retrouve alors contrainte de négocier une nouvelle paix.
 
@@ -119,7 +119,7 @@ Cette succession de défaites fragilise considérablement le Directoire.
 
 ## 4. Le coup d'État du 18 Brumaire (9 novembre 1799)
 
-Alors que la [[France]] traverse une période de difficultés militaires et politiques, Napoléon Bonaparte|Napoléon 1er revient d'[[Égypte]].
+Alors que la [[France]] traverse une période de difficultés militaires et politiques, Napoléon Bonaparte|Napoléon Ier revient d'[[Égypte]].
 
 Le 9 novembre 1799, il participe au coup d'État du 18 Brumaire, qui met fin au régime du Directoire.
 
@@ -406,7 +406,7 @@ La France renforce ainsi sa présence dans le nord de l'Italie et consolide ses 
 
 La paix de Lunéville ne constitue pas une garantie de stabilité durable.
 
-En 1805, l'[[Autriche]] rejoint une nouvelle coalition contre [[Napoléon Bonaparte|Napoléon 1er]].
+En 1805, l'[[Autriche]] rejoint une nouvelle coalition contre [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]].
 
 La guerre de la [[Troisième Coalition]] se termine par la victoire française d'Austerlitz, puis par le [[Traité de Presbourg (26 décembre 1805)]] du **26 décembre 1805**.
 
@@ -418,9 +418,9 @@ Le [[Traité de Presbourg (26 décembre 1805)]] prolonge ainsi les transformatio
 
 Le [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] disparaît officiellement le **6 août 1806**.
 
-Cette disparition intervient après la création de la [[Confédération du Rhin (12 juillet 1806-1813)]], alliance de plusieurs États allemands placés sous la protection de [[Napoléon Bonaparte|Napoléon 1er]].
+Cette disparition intervient après la création de la [[Confédération du Rhin (12 juillet 1806-1813)]], alliance de plusieurs États allemands placés sous la protection de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]].
 
-[[François II du Saint-Empire]] renonce alors à sa dignité d'empereur du Saint-Empire.
+[[François Ier d'Autriche (1768-1835)|François II du Saint-Empire]] renonce alors à sa dignité d'empereur du Saint-Empire.
 
 Le traité de Lunéville avait déjà profondément réduit le territoire et l'influence de l'Empire, notamment avec la reconnaissance de la rive gauche du Rhin comme possession française.
 
@@ -428,7 +428,7 @@ La réorganisation de **1803**, puis la création de la [[Confédération du Rhi
 
 ### Le [[Congrès de Vienne (1814-1815)]] (1814-1815)
 
-Après la chute de [[Napoléon Bonaparte|Napoléon 1er]], les grandes puissances européennes se réunissent au congrès de Vienne afin de réorganiser le continent.
+Après la chute de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]], les grandes puissances européennes se réunissent au congrès de Vienne afin de réorganiser le continent.
 
 La France perd la plupart de ses conquêtes territoriales.
 
@@ -455,7 +455,7 @@ Il illustre plusieurs phénomènes historiques importants :
 - **La transformation de l'Allemagne :** la redistribution des territoires entraîne la disparition de nombreuses principautés ecclésiastiques et villes libres.
 - **La sécularisation des territoires religieux :** les possessions politiques de l'Église sont progressivement transférées aux princes laïcs.
 - **L'expansion de l'influence française :** les républiques sœurs deviennent des partenaires institutionnels et politiques de la France.
-- **L'ascension de [[Napoléon Bonaparte|Napoléon 1er]] :** la victoire diplomatique renforce la légitimité du Consulat et prépare les transformations politiques des années suivantes.
+- **L'ascension de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] :** la victoire diplomatique renforce la légitimité du Consulat et prépare les transformations politiques des années suivantes.
 
 Le traité constitue ainsi un jalon essentiel entre les conquêtes révolutionnaires, la réorganisation du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] et la construction de l'Europe napoléonienne.
 

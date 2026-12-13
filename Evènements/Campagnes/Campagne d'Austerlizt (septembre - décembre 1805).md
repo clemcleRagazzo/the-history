@@ -13,8 +13,8 @@ aliases:
     - Empire français et ses alliés (Bavière, Wurtemberg, Bade)
     - Empire d'Autriche et Empire russe
 - **Coalition adverse :** [[Troisième Coalition]]
-- **Commandants français :** [[Napoléon Bonaparte]], [[Louis-Alexandre Berthier]], [[Joachim Murat]], [[Jean-de-Dieu Soult]], [[Michel Ney]], [[Jean Lannes]].
-- **Commandants alliés :** Mikhaïl Koutouzov, [[Alexandre Ier de Russie]], [[François II du Saint-Empire]], [[Karl Mack von Leiberich]].
+- **Commandants français :** [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]], [[Louis-Alexandre Berthier]], [[Joachim Murat]], [[Jean-de-Dieu Soult]], [[Michel Ney]], [[Jean Lannes]].
+- **Commandants alliés :** Mikhaïl Koutouzov, [[Alexandre Ier de Russie (23 décembre 1777-1er décembre 1825)]], [[François Ier d'Autriche (1768-1835)|François II du Saint-Empire]], [[Karl Mack von Leiberich]].
 - **Forces françaises :** Grande Armée
 - **Principales opérations :** [[Campagne d'Allemagne]], [[encerclement d'Ulm]], [[prise de Vienne (novembre 1805)]], [[Bataille d'Austerlitz (2 décembre 1805)]].
 - **Bataille décisive :** [[Bataille d'Austerlitz (2 décembre 1805)]].
@@ -38,13 +38,13 @@ La situation devient particulièrement critique après la bataille navale de Tra
 
 L'invasion de l'Angleterre devient pratiquement impossible à court terme.
 
-[[Napoléon Bonaparte]] abandonne alors son projet immédiat et retourne son armée vers l'Europe centrale.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] abandonne alors son projet immédiat et retourne son armée vers l'Europe centrale.
 
 Le **29 août 1805**, il donne l'ordre de marche. L'armée du camp de Boulogne devient la Grande Armée.
 
 Ce déplacement est remarquable : les troupes françaises, initialement préparées à une opération amphibie, sont réorganisées en plusieurs corps capables de marcher séparément, de se déplacer rapidement et de se réunir au moment décisif.
 
-[[Napoléon Bonaparte]] vient de transformer une armée destinée à envahir l'[[Angleterre]] en une immense machine de guerre continentale.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] vient de transformer une armée destinée à envahir l'[[Angleterre]] en une immense machine de guerre continentale.
 
 
 ## La [[campagne d'Allemagne]] et l'[[encerclement d'Ulm]] (septembre-octobre 1805)
@@ -77,7 +77,7 @@ Le **13 novembre 1805**, les troupes françaises entrent dans [[Vienne]], capita
 
 La ville est prise sans bataille majeure. Les Français s'emparent notamment de ses ponts sur le Danube, ce qui leur permet de poursuivre leur progression vers l'est.
 
-[[Napoléon Bonaparte]] s'installe dans la capitale ennemie. Il dispose désormais d'une position stratégique considérable, mais la guerre n'est pas terminée.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] s'installe dans la capitale ennemie. Il dispose désormais d'une position stratégique considérable, mais la guerre n'est pas terminée.
 
 L'armée russe, commandée par [[Mikhaïl Koutouzov]], poursuit son mouvement vers l'ouest. Elle a évité d'être enfermée dans les mêmes conditions que les Autrichiens à Ulm.
 
@@ -87,9 +87,9 @@ Les Russes et les Autrichiens se regroupent progressivement en Moravie, dans la 
 
 Les deux camps se rapprochent d'un affrontement majeur.
 
-## Une situation dangereuse pour [[Napoléon Bonaparte|Napoléon 1er]]
+## Une situation dangereuse pour [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]]
 
-Malgré ses victoires, [[Napoléon Bonaparte|Napoléon 1er]] n'est pas dans une situation aussi confortable qu'on pourrait le croire.
+Malgré ses victoires, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] n'est pas dans une situation aussi confortable qu'on pourrait le croire.
 
 Ses lignes de communication sont étirées. Ses soldats ont parcouru des centaines de kilomètres et les difficultés de ravitaillement commencent à se faire sentir.
 

@@ -3,7 +3,7 @@
 - **Date :** 16 juin 1815.
 - **Lieu :** Ligny, près de Fleurus, dans la province de Namur, en Belgique actuelle.
 - **Belligérants :** Empire français contre Royaume de Prusse.
-- **Commandant français :** [[Napoléon Bonaparte|Napoléon Ier]], empereur des Français.
+- **Commandant français :** [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]], empereur des Français.
 - **Commandant prussien :** [[Gebhard Leberecht von Blücher]], maréchal prussien.
 - **Principaux généraux français :** [[Michel Ney]], [[Emmanuel de Grouchy]], [[Dominique-Joseph René Vandamme]], [[Étienne Maurice Gérard]], [[Jean-Baptiste Girard]] et [[Georges Mouton]].
 - **Principaux généraux prussiens :** [[Gebhard Leberecht von Blücher]], [[August von Gneisenau]], [[Friedrich Wilhelm von Bülow]] (absent du champ de bataille), [[Hans Ernst Karl von Zieten]] et [[Friedrich von Pirch]].
@@ -17,7 +17,7 @@
 
 # Contexte historique
 
-## La chute de [[Napoléon Bonaparte|Napoléon Ier]] et la première Restauration (1814)
+## La chute de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] et la première Restauration (1814)
 
 Depuis 1804, [[Napoléon Ier]] dirige l'[[Empire français]] et mène une politique d'expansion militaire qui place une grande partie de l'Europe sous domination française ou sous son influence.
 
@@ -27,13 +27,13 @@ En 1812, la campagne de Russie constitue un désastre pour la Grande Armée. Le 
 
 Les puissances européennes profitent de cet affaiblissement pour former une nouvelle coalition contre la France.
 
-En 1813, [[Napoléon Bonaparte|Napoléon 1er]] est battu à la [[Bataille de Leipzig]], également appelée [[Bataille de Leipzig|Bataille des nations]].
+En 1813, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] est battu à la [[Bataille de Leipzig (16-19 octobre 1813)]], également appelée [[Bataille de Leipzig (16-19 octobre 1813)|Bataille des nations]].
 
 Les armées de la coalition envahissent ensuite le territoire français.
 
 En mars 1814, les Alliés entrent dans Paris.
 
-[[Napoléon Bonaparte|Napoléon Ier]] est contraint d'abdiquer le **6 avril 1814**.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] est contraint d'abdiquer le **6 avril 1814**.
 
 Il est alors envoyé en exil sur l'[[île d'Elbe]], en Méditerranée, tandis que les puissances européennes rétablissent la monarchie des Bourbons en France.
 
@@ -43,7 +43,7 @@ Cette période est appelée la **[[Première Restauration]]**.
 
 ## Le [[Congrès de Vienne (1814-1815)]]
 
-Pendant que [[Napoléon Bonaparte]] est en exil, les grandes puissances européennes se réunissent au congrès de Vienne afin de réorganiser politiquement et territorialement l'Europe.
+Pendant que [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] est en exil, les grandes puissances européennes se réunissent au congrès de Vienne afin de réorganiser politiquement et territorialement l'Europe.
 
 Les puissances souhaitent rétablir un équilibre européen et empêcher qu'un État puisse à nouveau dominer le continent.
 
@@ -55,11 +55,11 @@ Cette nouvelle organisation place les puissances européennes dans une situation
 
 La Prusse obtient notamment des territoires sur la rive gauche du Rhin, tandis que les Britanniques conservent une forte influence dans les Pays-Bas.
 
-Les décisions du [[Congrès de Vienne (1814-1815)]] ne sont pas encore totalement achevées lorsque [[Napoléon Bonaparte|Napoléon 1er]] revient au pouvoir.
+Les décisions du [[Congrès de Vienne (1814-1815)]] ne sont pas encore totalement achevées lorsque [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] revient au pouvoir.
 
 ## Les [[Cent-Jours (1815)]]
 
-Le **1er mars 1815**, [[Napoléon Bonaparte|Napoléon Ier]] débarque à Golfe-Juan, dans le sud de la France, avec une petite troupe de soldats.
+Le **1er mars 1815**, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] débarque à Golfe-Juan, dans le sud de la France, avec une petite troupe de soldats.
 
 Il entreprend de rejoindre Paris afin de reprendre le pouvoir.
 
@@ -67,7 +67,7 @@ Il entreprend de rejoindre Paris afin de reprendre le pouvoir.
 
 Mais les soldats envoyés contre lui finissent par rejoindre son camp.
 
-Le **20 mars 1815**, [[Napoléon Bonaparte|Napoléon 1er]] entre à Paris et reprend le pouvoir.
+Le **20 mars 1815**, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] entre à Paris et reprend le pouvoir.
 
 [[Louis XVIII]] quitte la capitale et s'enfuit vers les Pays-Bas.
 
@@ -79,7 +79,7 @@ Les dirigeants réunis au [[Congrès de Vienne (1814-1815)]] le considèrent com
 
 Le **13 mars 1815**, avant même son arrivée à Paris, les grandes puissances déclarent Napoléon hors-la-loi et annoncent leur volonté de s'opposer à lui.
 
-## La septième coalition (1815)
+## La [[septième coalition (1815)]]
 
 Les puissances européennes forment une nouvelle alliance militaire contre Napoléon : la septième coalition.
 
@@ -93,7 +93,7 @@ Elle rassemble principalement :
 
 Les puissances de la coalition disposent de plusieurs armées qui doivent converger vers la France.
 
-[[Napoléon Bonaparte|Napoléon 1er]] comprend qu'il ne peut pas attendre leur arrivée.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] comprend qu'il ne peut pas attendre leur arrivée.
 
 Si les différentes armées alliées parviennent à se rejoindre, la France risque d'être confrontée à une supériorité numérique écrasante.
 
@@ -111,7 +111,7 @@ La seconde est commandée par le maréchal prussien [[Gebhard Leberecht von Blü
 
 Ces deux armées sont suffisamment proches pour se soutenir mutuellement, mais elles ne sont pas encore réunies.
 
-[[Napoléon Bonaparte|Napoléon 1er]] identifie cette situation comme une opportunité.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] identifie cette situation comme une opportunité.
 
 Il élabore un plan consistant à pénétrer en Belgique et à séparer les deux armées alliées.
 
@@ -119,13 +119,13 @@ Son objectif est de battre les Prussiens et les Anglo-Alliés successivement, av
 
 Cette stratégie repose sur la rapidité, la concentration des forces et la capacité à empêcher les adversaires de se rejoindre.
 
-[[Napoléon Bonaparte|Napoléon 1er]] confie une partie importante de ses troupes au maréchal [[Michel Ney]], tandis que le maréchal [[Emmanuel de Grouchy]] reçoit également un commandement majeur.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] confie une partie importante de ses troupes au maréchal [[Michel Ney]], tandis que le maréchal [[Emmanuel de Grouchy]] reçoit également un commandement majeur.
 
 ## La campagne de Belgique (juin 1815)
 
 Le **15 juin 1815**, l'armée française franchit la frontière belge.
 
-[[Napoléon Bonaparte|Napoléon Ier]] lance son offensive en direction de Charleroi.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] lance son offensive en direction de Charleroi.
 
 Les Français parviennent à prendre cette ville et à s'interposer entre les forces de Wellington et celles de Blücher.
 
@@ -175,7 +175,7 @@ Leur dispositif s'organise autour de plusieurs villages fortifiés, avec une con
 
 [[Gebhard Leberecht von Blücher]] espère tenir suffisamment longtemps pour recevoir des renforts ou bénéficier de l'intervention de Wellington.
 
-[[Napoléon Bonaparte|Napoléon 1er]], de son côté, souhaite concentrer ses forces contre le centre prussien et provoquer une rupture dans son dispositif.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]], de son côté, souhaite concentrer ses forces contre le centre prussien et provoquer une rupture dans son dispositif.
 
 Le plan français repose sur une attaque combinée :
 
@@ -259,7 +259,7 @@ Son rôle sera particulièrement controversé lors de la campagne qui conduit à
 
 Au matin du **16 juin 1815**, les armées françaises et prussiennes se préparent à un affrontement majeur.
 
-[[Napoléon Bonaparte|Napoléon 1er]] a installé son quartier général dans la région de Fleurus.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] a installé son quartier général dans la région de Fleurus.
 
 Il sait que [[Gebhard Leberecht von Blücher]] a concentré une grande partie de son armée autour de Ligny.
 
@@ -271,7 +271,7 @@ Il estime que ses positions sont suffisamment solides pour résister aux França
 
 Les deux armées disposent de forces importantes.
 
-Les Prussiens possèdent même une supériorité numérique globale, mais [[Napoléon Bonaparte|Napoléon 1er]] bénéficie d'une concentration plus importante de ses troupes sur le secteur où il souhaite frapper.
+Les Prussiens possèdent même une supériorité numérique globale, mais [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] bénéficie d'une concentration plus importante de ses troupes sur le secteur où il souhaite frapper.
 
 La bataille commence dans l'après-midi, après plusieurs retards dans le déploiement des unités françaises.
 
@@ -345,7 +345,7 @@ Les combats de Saint-Amand et de Ligny mobilisent une quantité considérable de
 
 La situation devient particulièrement difficile pour les deux armées.
 
-[[Napoléon Bonaparte|Napoléon Ier]] comprend que les Prussiens ne seront pas facilement repoussés.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] comprend que les Prussiens ne seront pas facilement repoussés.
 
 Il décide de poursuivre les attaques et de conserver une partie de ses réserves pour le moment décisif.
 
@@ -381,7 +381,7 @@ Pendant les combats, un événement particulièrement important se produit à l'
 
 Le Ier corps français, commandé par Jean-Baptiste Drouet d'Erlon, se trouve entre les deux affrontements de Ligny et de Quatre-Bras.
 
-[[Napoléon Bonaparte|Napoléon 1er]] souhaite que ce corps intervienne contre les Prussiens.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] souhaite que ce corps intervienne contre les Prussiens.
 
 Mais [[Michel Ney]], qui combat [[Arthur Wellesley|Wellington]] à Quatre-Bras, pense également pouvoir avoir besoin de ces troupes.
 
@@ -409,7 +409,7 @@ Les Français contrôlent une partie de Saint-Amand, mais les Prussiens conserve
 
 À Ligny, la résistance prussienne reste particulièrement forte.
 
-[[Napoléon Bonaparte|Napoléon 1er]] comprend que la bataille ne peut pas se terminer par une simple succession d'attaques frontales.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] comprend que la bataille ne peut pas se terminer par une simple succession d'attaques frontales.
 
 Il lui faut provoquer une rupture suffisamment importante pour désorganiser l'ensemble du dispositif adverse.
 
@@ -417,7 +417,7 @@ Il décide alors de préparer une offensive avec ses réserves.
 
 La Garde impériale, qui constitue l'une des formations les plus prestigieuses de l'armée française, est progressivement mise en mouvement.
 
-[[Napoléon Bonaparte|Napoléon 1er]] attend également de mieux connaître la situation de Wellington.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] attend également de mieux connaître la situation de Wellington.
 
 Il apprend que les Anglo-Alliés ne sont pas en mesure de venir soutenir Blücher.
 
@@ -447,7 +447,7 @@ Napoléon décide alors de passer à l'offensive générale.
 
 ## 9. L'intervention de la Garde impériale : le coup décisif
 
-Vers la fin de la journée, [[Napoléon Bonaparte|Napoléon 1er]] ordonne l'engagement de la Garde impériale.
+Vers la fin de la journée, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] ordonne l'engagement de la Garde impériale.
 
 Cette formation constitue la principale réserve de l'armée française.
 
@@ -547,7 +547,7 @@ Malgré les pertes, les soldats parviennent à se regrouper et à conserver une 
 
 La retraite s'effectue dans des conditions difficiles, mais les Prussiens échappent à l'encerclement.
 
-[[Napoléon Bonaparte|Napoléon 1er]] remporte ainsi la bataille sans parvenir à anéantir son adversaire.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] remporte ainsi la bataille sans parvenir à anéantir son adversaire.
 
 ## 13. Le soir du 16 juin : la victoire française
 
@@ -555,7 +555,7 @@ La retraite s'effectue dans des conditions difficiles, mais les Prussiens échap
 
 Les Prussiens ont abandonné Ligny et les positions qu'ils défendaient depuis le matin.
 
-[[Napoléon Bonaparte|Napoléon 1er]] vient de remporter une victoire importante.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] vient de remporter une victoire importante.
 
 L'armée de [[Gebhard Leberecht von Blücher]] a subi de lourdes pertes et doit battre en retraite.
 
@@ -632,11 +632,11 @@ Elle permet aux Prussiens de revenir sur le champ de bataille de Waterloo.
 
 La responsabilité du maréchal Grouchy dans la campagne de Belgique a longtemps fait débat.
 
-Après Ligny, [[Napoléon Bonaparte|Napoléon 1er]] lui confie la poursuite des Prussiens.
+Après Ligny, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] lui confie la poursuite des Prussiens.
 
 Mais [[Emmanuel de Grouchy]] ne parvient pas à empêcher leur retour vers Wellington.
 
-Le **18 juin 1815**, alors que [[Napoléon Bonaparte|Napoléon 1er]] combat à [[Bataille de Waterloo (18 juin 1805)]], Grouchy affronte une partie des forces prussiennes dans le secteur de Wavre.
+Le **18 juin 1815**, alors que [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] combat à [[Bataille de Waterloo (18 juin 1805)]], Grouchy affronte une partie des forces prussiennes dans le secteur de Wavre.
 
 Il remporte un succès tactique dans ce secteur, mais ne rejoint pas Napoléon à temps pour participer à la bataille principale.
 
@@ -677,7 +677,7 @@ Mais cette victoire intervient dans un contexte particulièrement défavorable.
 
 La France est isolée diplomatiquement et doit affronter une coalition disposant de ressources humaines et matérielles considérables.
 
-Même après Ligny, [[Napoléon Bonaparte|Napoléon 1er]] ne peut empêcher les armées alliées de se rejoindre.
+Même après Ligny, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] ne peut empêcher les armées alliées de se rejoindre.
 
 La défaite de Waterloo met définitivement fin à son pouvoir.
 
@@ -699,10 +699,10 @@ Ligny est souvent éclipsée par Waterloo dans les récits historiques.
 
 Pourtant, elle constitue un événement essentiel pour comprendre la campagne de Belgique.
 
-Elle montre que [[Napoléon Bonaparte|Napoléon 1er]] avait initialement réussi à mettre en œuvre sa stratégie : séparer les armées ennemies et les affronter successivement.
+Elle montre que [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] avait initialement réussi à mettre en œuvre sa stratégie : séparer les armées ennemies et les affronter successivement.
 
 Mais elle révèle également les limites de son dispositif militaire en **1815**.
 
 La coordination entre ses maréchaux, la transmission des ordres et la poursuite de l'ennemi ne fonctionnent pas suffisamment bien pour transformer la victoire en succès définitif.
 
-La bataille de Ligny demeure ainsi la dernière victoire de [[Napoléon Bonaparte|Napoléon 1er]], mais aussi l'une des dernières occasions de sauver son Empire.
+La bataille de Ligny demeure ainsi la dernière victoire de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]], mais aussi l'une des dernières occasions de sauver son Empire.

@@ -1,4 +1,4 @@
-Le traité de Presbourg, signé le **26 décembre 1805**, est un accord de paix conclu entre l'[[Empire français]] de [[Napoléon Bonaparte]] et l'[[Empire d'Autriche]] de [[François II du Saint-Empire]], à la suite de la victoire française lors de la guerre de la [[Troisième Coalition]].
+Le traité de Presbourg, signé le **26 décembre 1805**, est un accord de paix conclu entre l'[[Empire français]] de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] et l'[[Empire d'Autriche]] de [[François Ier d'Autriche (1768-1835)|François II du Saint-Empire]], à la suite de la victoire française lors de la guerre de la [[Troisième Coalition]].
 
 Il marque un tournant dans les rapports de force en Europe centrale : l'[[Autriche]] perd plusieurs territoires, voit son influence dans le [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] considérablement réduite et doit reconnaître les changements territoriaux provoqués par les conquêtes napoléoniennes.
 
@@ -10,7 +10,7 @@ Le traité contribue également à la disparition prochaine du [[Saint-Empire ro
 - **Lieu :** Presbourg, aujourd'hui Bratislava, en Slovaquie.
 - **Signataires politiques :**
     - [[Napoléon Ier]], empereur des Français et roi d'Italie.
-    - [[François II du Saint-Empire]], empereur du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] et, [[François Ier d'Autriche]] empereur d'[[Autriche]].
+    - [[François Ier d'Autriche (1768-1835)|François II du Saint-Empire]], empereur du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] et, [[François Ier d'Autriche]] empereur d'[[Autriche]].
 - **Représentants diplomatiques :**
     - Pour la [[France]] : [[Charles-Maurice de Talleyrand-Périgord]].
     - Pour l'[[Autriche]] : le prince [[Jean de Liechtenstein]] et le comte [[Ignace de Gyulai]].
@@ -73,13 +73,13 @@ La Troisième Coalition rassemble principalement :
 
 Le [[Royaume-Uni]] cherche à empêcher la domination française sur le continent européen. L'[[Autriche]] et la [[Russie]] veulent limiter l'expansion territoriale et politique de Napoléon.
 
-[[Napoléon Bonaparte|Napoléon 1er]] prépare initialement une invasion de l'Angleterre, mais la situation continentale l'oblige à déplacer ses forces vers l'Allemagne.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] prépare initialement une invasion de l'Angleterre, mais la situation continentale l'oblige à déplacer ses forces vers l'Allemagne.
 
 La campagne militaire de 1805 commence alors.
 
 # 3. La campagne d'Allemagne et la capitulation d'Ulm
 
-En septembre et octobre 1805, [[Napoléon Bonaparte|Napoléon 1er]] dirige la Grande Armée vers l'Allemagne afin d'affronter les forces autrichiennes.
+En septembre et octobre 1805, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] dirige la Grande Armée vers l'Allemagne afin d'affronter les forces autrichiennes.
 
 L'armée française contourne une partie des positions ennemies et réussit à encercler les troupes du général autrichien Karl Mack von Leiberich.
 
@@ -94,15 +94,15 @@ L'empereur François II et une partie de ses forces se replient alors vers la Mo
 Le **2 décembre 1805**, les armées françaises affrontent les forces austro-russes près d'[[Austerlitz]], dans l'actuelle République tchèque.
 
 Cette bataille, également appelée bataille des Trois Empereurs, oppose :
-- [[Napoléon Bonaparte|Napoléon 1er]], empereur des Français.
+- [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]], empereur des Français.
 - [[François Ier d'Autriche]], empereur d'Autriche.
-- [[Alexandre Ier de Russie]], tsar de Russie.
+- [[Alexandre Ier de Russie (23 décembre 1777-1er décembre 1825)]], tsar de Russie.
 
-[[Napoléon Bonaparte|Napoléon 1er]] exploite les mouvements de ses adversaires et parvient à désorganiser leur dispositif militaire.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] exploite les mouvements de ses adversaires et parvient à désorganiser leur dispositif militaire.
 
 La victoire française est décisive. Les armées austro-russes subissent une défaite qui compromet sérieusement la poursuite de la campagne.
 
-[[François II du Saint-Empire]] comprend qu'il ne peut plus continuer la guerre dans des conditions favorables. Il rencontre [[Napoléon Bonaparte|Napoléon 1er]] le **4 décembre 1805** et accepte le principe de négociations de paix.
+[[François Ier d'Autriche (1768-1835)|François II du Saint-Empire]] comprend qu'il ne peut plus continuer la guerre dans des conditions favorables. Il rencontre [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] le **4 décembre 1805** et accepte le principe de négociations de paix.
 
 La [[Russie]], quant à elle, retire progressivement ses forces du théâtre des opérations.
 
@@ -112,9 +112,9 @@ La défaite d'[[Austerlitz]] constitue donc le point de départ direct des négo
 
 ## **1. Les négociations diplomatiques**
 
-À la suite de la défaite autrichienne, les négociations s'ouvrent entre les représentants de Napoléon et ceux de [[François II du Saint-Empire]].
+À la suite de la défaite autrichienne, les négociations s'ouvrent entre les représentants de Napoléon et ceux de [[François Ier d'Autriche (1768-1835)|François II du Saint-Empire]].
 
-La [[France]] est représentée par [[Charles-Maurice de Talleyrand-Périgord]], ministre des Relations extérieures de [[Napoléon Bonaparte|Napoléon 1er]].
+La [[France]] est représentée par [[Charles-Maurice de Talleyrand-Périgord]], ministre des Relations extérieures de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]].
 
 L'[[Autriche]] est représentée par le prince [[Jean de Liechtenstein]] et le comte [[Ignace de Gyulai]].
 
@@ -126,7 +126,7 @@ Les négociations aboutissent à un accord particulièrement défavorable à Fra
 
 # 2. La reconnaissance des conquêtes françaises en Italie
 
-Le traité reconnaît officiellement plusieurs transformations territoriales réalisées sous l'autorité de [[Napoléon Bonaparte|Napoléon 1er]].
+Le traité reconnaît officiellement plusieurs transformations territoriales réalisées sous l'autorité de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]].
 
 L'[[Autriche]] renonce notamment aux territoires de l'ancienne [[République de Venise]] qu'elle avait obtenus lors du [[Traité de Campo-Formio]] de **1797** et confirmés par les accords ultérieurs.
 
@@ -140,7 +140,7 @@ Les possessions concernées comprennent notamment :
 - Les Bouches de Cattaro.
 - Plusieurs îles et possessions de l'Adriatique.
 
-L'article 5 prévoit également que [[François II du Saint-Empire]] reconnaît [[Napoléon Bonaparte|Napoléon 1er]] comme roi d'Italie.
+L'article 5 prévoit également que [[François Ier d'Autriche (1768-1835)|François II du Saint-Empire]] reconnaît [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] comme roi d'Italie.
 
 Il est toutefois prévu que les couronnes de France et d'Italie soient séparées à l'avenir et ne puissent plus être réunies sur une même tête, conformément à l'engagement pris par Napoléon lors de son couronnement italien.
 
@@ -148,7 +148,7 @@ Il est toutefois prévu que les couronnes de France et d'Italie soient séparée
 
 L'une des principales dispositions du traité concerne les territoires autrichiens situés dans le sud de l'[[Allemagne]].
 
-[[Napoléon Bonaparte|Napoléon 1er]] récompense ses alliés en leur attribuant des territoires appartenant auparavant aux Habsbourg.
+[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] récompense ses alliés en leur attribuant des territoires appartenant auparavant aux Habsbourg.
 
 **Au royaume de Bavière :**
 
@@ -184,7 +184,7 @@ Le traité reconnaît officiellement les titres royaux des souverains de Bavièr
 
 Les électeurs de Bavière et de Wurtemberg avaient pris le titre de roi dans le contexte des transformations politiques provoquées par Napoléon.
 
-[[François II du Saint-Empire]] doit désormais reconnaître ces nouveaux titres.
+[[François Ier d'Autriche (1768-1835)|François II du Saint-Empire]] doit désormais reconnaître ces nouveaux titres.
 
 Cette reconnaissance possède une importance politique majeure.
 
@@ -200,7 +200,7 @@ Le traité prévoit également des compensations territoriales au sein de la fam
 
 Salzbourg et Berchtesgaden, possessions de l'archiduc Ferdinand de Habsbourg, électeur de Salzbourg, sont intégrés à l'Empire d'Autriche sous le titre de duché.
 
-En contrepartie, [[Napoléon Bonaparte|Napoléon 1er]] s'engage à obtenir pour [[Ferdinand II de Toscane]] la principauté de Wurtzbourg, qui doit lui être cédée par la Bavière.
+En contrepartie, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] s'engage à obtenir pour [[Ferdinand II de Toscane]] la principauté de Wurtzbourg, qui doit lui être cédée par la Bavière.
 
 Son titre électoral est transféré à cette nouvelle possession.
 
@@ -246,8 +246,8 @@ Le traité est signé le **26 décembre 1805** par [[Charles-Maurice de Talleyra
 - **Renforcement de la Bavière :** elle obtient notamment le Tyrol et le Vorarlberg et devient un royaume reconnu.
 - **Renforcement du Wurtemberg :** il obtient plusieurs territoires allemands et voit son statut royal reconnu.
 - **Renforcement du Bade :** il étend considérablement son territoire dans le sud-ouest de l'Allemagne.
-- **Consolidation du royaume d'Italie :** [[Napoléon Bonaparte|Napoléon 1er]] confirme son contrôle sur les anciens territoires vénitiens.
-- **Affirmation de la puissance française :** [[Napoléon Bonaparte|Napoléon 1er]] devient l'arbitre principal des transformations territoriales en Europe centrale.
+- **Consolidation du royaume d'Italie :** [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] confirme son contrôle sur les anciens territoires vénitiens.
+- **Affirmation de la puissance française :** [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] devient l'arbitre principal des transformations territoriales en Europe centrale.
 
 ## À moyen terme (1806-1809)
 

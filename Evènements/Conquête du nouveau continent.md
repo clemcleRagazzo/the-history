@@ -85,7 +85,7 @@ Mais en 1500, une expédition portugaise commandée par [[Pedro Álvares Cabral]
 
 Dans un premier temps, les Portugais s'intéressent surtout à l'exploitation du [[bois-brésil]], un bois tropical très recherché en Europe pour sa teinture rouge. La colonisation reste limitée, car la Couronne concentre l'essentiel de ses moyens sur le commerce asiatique. Cependant, les Français commencent eux aussi à fréquenter les côtes brésiliennes, menaçant les prétentions portugaises.
 
-À partir de 1530, le roi [[Jean III]] de Portugal décide donc d'intensifier l'occupation du territoire. En 1534, il divise le littoral en grandes concessions héréditaires appelées [[Capitaineries du Brésil]], confiées à des nobles chargés de les développer et de les défendre. Les cultures de canne à sucre se développent rapidement et nécessitent une main-d'œuvre toujours plus importante, entraînant le recours massif à l'esclavage africain.
+À partir de 1530, le roi [[Jean III de Portugal]] de Portugal décide donc d'intensifier l'occupation du territoire. En 1534, il divise le littoral en grandes concessions héréditaires appelées [[Capitaineries du Brésil]], confiées à des nobles chargés de les développer et de les défendre. Les cultures de canne à sucre se développent rapidement et nécessitent une main-d'œuvre toujours plus importante, entraînant le recours massif à l'esclavage africain.
 
 En 1549, la Couronne renforce son administration en envoyant [[Tomé de Sousa]], premier gouverneur général du Brésil, qui fonde [[Salvador de Bahia]]. La colonisation portugaise devient alors plus organisée et permanente.
 
@@ -103,7 +103,7 @@ Le traité est toutefois annulé en 1761, avant qu'un nouvel accord, le [[Trait�
 
 En 1519, les Espagnols ne se contentent plus d'explorer les îles des Caraïbes. Ils cherchent désormais à pénétrer sur le continent américain, où circulent des récits faisant état de grandes cités et d'immenses richesses.
 
-Un homme va jouer un rôle déterminant dans cette expansion : [[Hernán Cortés]]. Le 18 février 1519, il quitte Cuba avec environ 500 soldats, onze navires et seize chevaux, en direction des côtes mexicaines.
+Un homme va jouer un rôle déterminant dans cette expansion : [[Hernán Cortés (1485-1547)]]. Le 18 février 1519, il quitte Cuba avec environ 500 soldats, onze navires et seize chevaux, en direction des côtes mexicaines.
 
 Il découvre rapidement que le territoire est dominé par un puissant ensemble politique : l'[[Empire aztèque]], dont la capitale est [[Tenochtitlan]]. Construite sur une île du lac Texcoco, la ville est reliée aux rives par de grandes chaussées et possède des canaux, des temples, des marchés et des infrastructures impressionnantes.
 
@@ -111,7 +111,7 @@ L'empire est dirigé par [[Moctezuma II]]. Il exerce son autorité sur de nombre
 
 Sur son chemin vers la capitale, il rencontre notamment les [[Tlaxcaltèques]], ennemis de longue date des Aztèques. Après plusieurs affrontements, ces derniers deviennent ses alliés. Des milliers de guerriers autochtones rejoignent alors les Espagnols, transformant considérablement leur puissance militaire.
 
-En novembre 1519, [[Hernán Cortés]] et ses alliés entrent dans [[Tenochtitlan]]. Moctezuma les accueille, mais Cortés finit par le faire prisonnier afin de contrôler indirectement l'empire.
+En novembre 1519, [[Hernán Cortés (1485-1547)]] et ses alliés entrent dans [[Tenochtitlan]]. Moctezuma les accueille, mais Cortés finit par le faire prisonnier afin de contrôler indirectement l'empire.
 
 La situation dégénère en 1520. Pendant une fête religieuse, les Espagnols massacrent des membres de la noblesse aztèque. La population se soulève et les combats éclatent dans la capitale. Moctezuma meurt dans ces événements, dans des circonstances encore discutées.
 
@@ -119,7 +119,7 @@ Dans la nuit du **30 juin au 1er juillet 1520**, les Espagnols tentent de quitte
 
 Mais les Aztèques sont bientôt frappés par une épidémie de variole, introduite par les Européens. La maladie décime la population et emporte notamment le nouvel empereur [[Cuitláhuac]].
 
-[[Hernán Cortés]] reconstitue alors ses forces avec l'aide de ses alliés autochtones. En mai 1521, il lance le siège de Tenochtitlan. Les Espagnols construisent des embarcations pour contrôler le lac et couper les approvisionnements de la ville.
+[[Hernán Cortés (1485-1547)]] reconstitue alors ses forces avec l'aide de ses alliés autochtones. En mai 1521, il lance le siège de Tenochtitlan. Les Espagnols construisent des embarcations pour contrôler le lac et couper les approvisionnements de la ville.
 
 Après plusieurs mois de combats, de famine et d'épidémie, la capitale tombe le **13 août 1521**. Le dernier souverain aztèque, [[Cuauhtémoc]], est capturé.
 
@@ -135,7 +135,7 @@ Son réseau de routes dépasse plusieurs dizaines de milliers de kilomètres. Le
 
 À partir de 1527, l'empire est fragilisé par une épidémie, probablement la variole, qui provoque notamment la mort de l'empereur [[Huayna Capac]]. Une guerre de succession éclate alors entre ses fils, [[Atahualpa]] et [[Huascar]]. Après plusieurs années de combats, Atahualpa l'emporte et fait prisonnier son frère.
 
-C'est précisément à ce moment qu'arrive [[Francisco Pizarro]], un conquistador espagnol qui cherche à s'emparer des richesses de l'empire.
+C'est précisément à ce moment qu'arrive [[Francisco Pizarro (1478-26 juin 1541)]], un conquistador espagnol qui cherche à s'emparer des richesses de l'empire.
 
 En 1532, il pénètre dans le territoire inca avec une troupe d'environ 168 hommes. Le 16 novembre, il rencontre Atahualpa dans la ville de [[Cajamarca]]. Le souverain accepte de rencontrer les étrangers, accompagné de milliers de ses sujets.
 
@@ -208,7 +208,7 @@ Mais cette répartition ne satisfait personne. Les colons britanniques souhaiten
 
 Au milieu du XVIIIe siècle, les tensions entre la [[France]] et la [[Grande-Bretagne]] atteignent leur paroxysme en Amérique du Nord.
 
-Les colons britanniques cherchent à s'étendre dans la vallée de l'Ohio, un territoire également revendiqué par les Français. En 1754, un jeune officier britannique de Virginie, [[George Washington]], participe à une escarmouche contre des soldats français près de l'actuel Pittsburgh. Cet affrontement contribue au déclenchement de la [[Guerre de la Conquête]], qui s'inscrit dans le conflit mondial de la [[Guerre de Sept Ans]] (1756-1763).
+Les colons britanniques cherchent à s'étendre dans la vallée de l'Ohio, un territoire également revendiqué par les Français. En 1754, un jeune officier britannique de Virginie, [[George Washington]], participe à une escarmouche contre des soldats français près de l'actuel Pittsburgh. Cet affrontement contribue au déclenchement de la [[Guerre de la Conquête]], qui s'inscrit dans le conflit mondial de la [[Guerre de Sept Ans (1756-1763)]] (1756-1763).
 
 Les Français disposent de plusieurs alliés autochtones et remportent d'abord des succès. Mais la Grande-Bretagne mobilise progressivement davantage de soldats et de navires.
 
@@ -228,7 +228,7 @@ Cette décision va provoquer une nouvelle crise, cette fois entre la Grande-Bret
 
 # Indépendance des Etats-Unis
 
-Après la [[guerre de Sept Ans]], le gouvernement britannique impose de nouvelles taxes à ses colonies américaines afin de rembourser ses dettes. Les colons contestent ces prélèvements, estimant qu'ils ne doivent pas être soumis à des décisions fiscales prises par un Parlement dans lequel ils ne sont pas représentés.
+Après la [[Guerre de Sept Ans (1756-1763)]], le gouvernement britannique impose de nouvelles taxes à ses colonies américaines afin de rembourser ses dettes. Les colons contestent ces prélèvements, estimant qu'ils ne doivent pas être soumis à des décisions fiscales prises par un Parlement dans lequel ils ne sont pas représentés.
 
 Les tensions s'aggravent au fil des années. En décembre 1773, des colons déguisés en Amérindiens jettent une cargaison de thé dans le port de Boston : c'est la [[Boston Tea Party]].
 
@@ -250,7 +250,7 @@ Le conflit oppose les insurgés aux autorités françaises, mais également aux 
 
 Le **1er janvier 1804**, [[Haïti]] proclame son indépendance. C'est le premier État indépendant issu d'une révolte victorieuse d'esclaves et le deuxième État indépendant des Amériques après les États-Unis. C'est la [[Déclaration d'indépendance d'Haïti]]
 
-Quelques années plus tard, l'Europe connaît de nouveaux bouleversements. En 1808, [[Napoléon Bonaparte]] envahit l'Espagne et place son frère Joseph sur le trône. La monarchie espagnole est profondément déstabilisée et perd une grande partie de son autorité sur ses possessions américaines.
+Quelques années plus tard, l'Europe connaît de nouveaux bouleversements. En 1808, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] envahit l'Espagne et place son frère Joseph sur le trône. La monarchie espagnole est profondément déstabilisée et perd une grande partie de son autorité sur ses possessions américaines.
 
 Dans plusieurs colonies, les élites locales commencent à réclamer davantage d'autonomie, puis l'indépendance. Des guerres éclatent à travers l'Amérique espagnole.
 
