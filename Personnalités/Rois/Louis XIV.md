@@ -1,4 +1,4 @@
-## Informations générales
+# Informations générales
 
 - **Nom complet :** Louis XIV de Bourbon
 - **Surnom :** Le Roi-Soleil
@@ -71,14 +71,14 @@ Il meurt en 1715 et son arrière-petit-fils [[Louis XV]] lui succède.
 
 ## Repères chronologiques
 
-|Date|Événement|
-|---|---|
-|1638|Naissance de Louis XIV|
-|1643|Devient roi de France|
-|1661|Début de son gouvernement personnel|
-|1682|Installation de la cour à Versailles|
-|1685|Révocation de l'édit de Nantes|
-|1715|Mort de Louis XIV|
+| Date | Événement                            |
+| ---- | ------------------------------------ |
+| 1638 | Naissance de Louis XIV               |
+| 1643 | Devient roi de France                |
+| 1661 | Début de son gouvernement personnel  |
+| 1682 | Installation de la cour à Versailles |
+| 1685 | Révocation de l'édit de Nantes       |
+| 1715 | Mort de Louis XIV                    |
 
 ## Sources et références
 

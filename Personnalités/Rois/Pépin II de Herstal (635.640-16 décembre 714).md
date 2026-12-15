@@ -13,7 +13,7 @@
 - **Grand-père maternel :** [[Pépin de Landen]]
 - **Grand-père paternel :** [[Arnoul de Metz]]
 - **Épouses et compagnes :** [[Plectrude]] et [[Alpaïde]]
-- **Fils :** [[Drogon de Champagne]], [[Grimoald II]] et [[Charles Martel (688-22 octobre 741)]]
+- **Fils :** [[Drogon de Champagne]], [[Grimoald II]] et [[Charles Martel (vers 688-22 octobre 741)]]
 - **Petit-fils :** [[Théodoald]]
 
 # 1. L'héritage des Pippinides et les premières années (vers 635–680)
@@ -108,9 +108,9 @@ Pépin II de Herstal organise ainsi progressivement la transmission de son pouvo
 
 Il épouse [[Plectrude]], issue d'une puissante famille aristocratique. De cette union naissent notamment [[Drogon de Champagne]] et [[Grimoald II]].
 
-Il entretient également une relation avec [[Alpaïde]], dont naît notamment [[Charles Martel (688-22 octobre 741)]].
+Il entretient également une relation avec [[Alpaïde]], dont naît notamment [[Charles Martel (vers 688-22 octobre 741)]].
 
-Cette situation familiale provoque des tensions autour de la succession. Les descendants de [[Plectrude]] disposent d'une position dynastique privilégiée, tandis que [[Charles Martel (688-22 octobre 741)]], né d'une union considérée comme secondaire, demeure initialement à l'écart de la succession officielle.
+Cette situation familiale provoque des tensions autour de la succession. Les descendants de [[Plectrude]] disposent d'une position dynastique privilégiée, tandis que [[Charles Martel (vers 688-22 octobre 741)]], né d'une union considérée comme secondaire, demeure initialement à l'écart de la succession officielle.
 
 En **708**, [[Drogon de Champagne]] meurt. Cette disparition constitue une première perte importante pour la succession organisée par Pépin de Herstal.
 
@@ -140,15 +140,15 @@ Cette disparition fragilise considérablement les projets de succession de Pépi
 
 Le fils de [[Grimoald II]], [[Théodoald]], devient alors l'un des principaux héritiers de la famille. Pépin de Herstal lui confie progressivement des responsabilités politiques et envisage de lui transmettre la mairie du palais.
 
-Cependant, [[Charles Martel (688-22 octobre 741)]], fils de Pépin II de Herstal et d'[[Alpaïde]], représente une autre branche de la famille susceptible de revendiquer le pouvoir.
+Cependant, [[Charles Martel (vers 688-22 octobre 741)]], fils de Pépin II de Herstal et d'[[Alpaïde]], représente une autre branche de la famille susceptible de revendiquer le pouvoir.
 
-Les tensions entre les partisans de [[Plectrude]] et ceux de [[Charles Martel (688-22 octobre 741)]] s'accentuent à mesure que Pépin de Herstal vieillit.
+Les tensions entre les partisans de [[Plectrude]] et ceux de [[Charles Martel (vers 688-22 octobre 741)]] s'accentuent à mesure que Pépin de Herstal vieillit.
 
 Pépin II de Herstal meurt le **16 décembre 714**, à [[Jupille]], dans l'actuelle Belgique.
 
 Sa disparition ouvre une grave crise de succession. [[Plectrude]] cherche à préserver le pouvoir de sa famille et fait reconnaître son petit-fils [[Théodoald]] comme successeur à la mairie du palais.
 
-Elle exerce alors la régence au nom de l'enfant et tente d'écarter [[Charles Martel (688-22 octobre 741)]] de la succession.
+Elle exerce alors la régence au nom de l'enfant et tente d'écarter [[Charles Martel (vers 688-22 octobre 741)]] de la succession.
 
 Cependant, ce dernier rassemble progressivement des partisans et entreprend de reprendre le contrôle du pouvoir franc.
 
@@ -162,11 +162,11 @@ Sa victoire lors de la [[bataille de Tertry (680-687)]] en **687** constitue une
 
 En réunissant progressivement les différents royaumes francs sous son autorité, Pépin de Herstal prépare la transformation de sa famille en une nouvelle dynastie dirigeante.
 
-Son fils [[Charles Martel (688-22 octobre 741)]] finit par s'imposer après plusieurs années de conflits contre les partisans de [[Plectrude]] et de [[Théodoald]].
+Son fils [[Charles Martel (vers 688-22 octobre 741)]] finit par s'imposer après plusieurs années de conflits contre les partisans de [[Plectrude]] et de [[Théodoald]].
 
 Il reprend la mairie du palais et poursuit l'expansion militaire et politique engagée par son père.
 
-Son petit-fils, [[Pépin le Bref|Pépin III]], dit [[Pépin le Bref]], franchit finalement une étape supplémentaire en mettant fin à la dynastie mérovingienne en **751** et en devenant roi des Francs.
+Son petit-fils, [[Pépin III le Bref (vers 714-24 septembre 768)|Pépin III]], dit [[Pépin III le Bref (vers 714-24 septembre 768)]], franchit finalement une étape supplémentaire en mettant fin à la dynastie mérovingienne en **751** et en devenant roi des Francs.
 
 La famille de Pépin II de Herstal donne ainsi naissance à la dynastie carolingienne, qui atteint son apogée sous le règne de son arrière-petit-fils [[Charlemagne]].
 

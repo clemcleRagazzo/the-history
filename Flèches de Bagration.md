@@ -2,7 +2,8 @@
 aliases:
   - Flèches de Semionovskoïe
 ---
-## Informations générales
+
+# Informations générales
 
 -   **Nom :** Flèches de Bagration, également appelées Flèches de Semionovskoïe.
 -   **Date de construction :** quelques jours avant la [[Bataille de la Moskova (7 septembre 1812)|Bataille de la Moskova]], au début de septembre 1812.
@@ -11,18 +12,18 @@ aliases:
 -   **Constructeurs :** troupes russes, avec le concours de miliciens mobilisés pour les travaux.
 -   **Commandement du secteur :** général [[Piotr Ivanovitch Bagration]].
 -   **Nature :** fortifications de campagne en terre, destinées à
-    renforcer une position exposée.
--   **Rôle :** protéger l'aile gauche russe et soutenir sa défense par des tirs d'infanterie et d'artillerie. 
+      renforcer une position exposée.
+-   **Rôle :** protéger l'aile gauche russe et soutenir sa défense par des tirs d'infanterie et d'artillerie.
 
 ## Description
 
 Les flèches de Bagration étaient un ensemble de trois ouvrages de défense en terre construits sur une hauteur proche du village de Semionovskoïe. Ils ne formaient pas une forteresse permanente : il s'agissait de fortifications de campagne, édifiées rapidement avant l'arrivée des Français.
 
-Le terme *flèche* vient de la forme en pointe ou en angle saillant de ce type d'ouvrage. En français militaire, une flèche est un ouvrage de campagne dont deux faces se rejoignent en un angle tourné vers l'ennemi.
+Le terme _flèche_ vient de la forme en pointe ou en angle saillant de ce type d'ouvrage. En français militaire, une flèche est un ouvrage de campagne dont deux faces se rejoignent en un angle tourné vers l'ennemi.
 
 Les trois ouvrages étaient disposés en échelon, c'est-à-dire décalés les uns par rapport aux autres, afin de couvrir plusieurs directions.
 
-**Précision sur leur forme :** l'appellation collective « flèches » est couramment utilisée, mais les descriptions techniques distinguent les ouvrages. Deux des fortifications avancées étaient plutôt des lunettes --- des ouvrages ouverts à l'arrière, avec plusieurs côtés --- tandis que le troisième, placé en retrait, correspondait plus strictement à une flèche en V. Les plans et les descriptions ne sont pas tous identiques dans leurs détails. 
+**Précision sur leur forme :** l'appellation collective « flèches » est couramment utilisée, mais les descriptions techniques distinguent les ouvrages. Deux des fortifications avancées étaient plutôt des lunettes --- des ouvrages ouverts à l'arrière, avec plusieurs côtés --- tandis que le troisième, placé en retrait, correspondait plus strictement à une flèche en V. Les plans et les descriptions ne sont pas tous identiques dans leurs détails.
 
 ## Construction et aménagement
 
@@ -47,7 +48,7 @@ La prise des flèches ne provoqua pas à elle seule l'effondrement de l'armée r
 ## Importance historique
 
 Les flèches de Bagration sont l'un des principaux points de mémoire de la [[Bataille de la Moskova (7 septembre 1812)]]. Elles illustrent l'emploi de fortifications de campagne pour compenser la faiblesse d'un secteur défensif et concentrer les tirs sur les approches ennemies.
-  
+
 Elles ne doivent pas être confondues avec la grande redoute de Raïevski, autre ouvrage russe majeur situé plus au nord, au centre du dispositif.
 
 Les deux positions avaient des emplacements, des dimensions et des fonctions tactiques distincts.
@@ -55,7 +56,7 @@ Les deux positions avaient des emplacements, des dimensions et des fonctions tac
 ## Vocabulaire
 
 -   **Fortification de campagne :** ouvrage défensif construit
-    rapidement pour une opération militaire, souvent avec de la terre,  du bois et des fossés.
+      rapidement pour une opération militaire, souvent avec de la terre,  du bois et des fossés.
 -   **Parapet :** levée de terre ou mur derrière lequel les soldats peuvent se protéger.
 -   **Fossé :** excavation placée devant ou autour d'un ouvrage pour gêner l'approche ennemie.
 -   **Embrasure :** ouverture aménagée dans une protection pour permettre le tir d'un canon ou d'une arme.

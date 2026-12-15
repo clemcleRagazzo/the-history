@@ -9,7 +9,7 @@
 - **Religion** : Christiannisme
 - **Père :** [[Pépin II de Herstal (635.640-16 décembre 714)]]
 - **Mère :** Alpaïde
-- **Successeurs :** [[Carloman]] et [[Pépin le Bref]], ses fils
+- **Successeurs :** [[Carloman]] et [[Pépin III le Bref (vers 714-24 septembre 768)]], ses fils
 
 # 1. La prise du pouvoir (714–718)
 
@@ -63,7 +63,7 @@ Il meurt le **22 octobre 741** à Quierzy. Il est enterré dans la **[[basilique
 
 Il aura soutenu le christiannisme grâce aux missions de saint Boniface. Il favorise l'expansion du christianisme dans les régions germaniques et renforce les relations entre le pouvoir franc et l'Église.
 
-Charles Martel laisse derrière lui un royaume à ses deux fils. Il prépare la dynastie carolingienne avec son dernier fils [[Pépin le Bref]]. Ce dernier deviendra roi des Francs en **751**, mettant officiellement fin à la dynastie mérovingienne et fondant la dynastie carolingienne. Le fils ainé recevra l'Austrasie, l'Alémanie et la Thuringe.
+Charles Martel laisse derrière lui un royaume à ses deux fils. Il prépare la dynastie carolingienne avec son dernier fils [[Pépin III le Bref (vers 714-24 septembre 768)]]. Ce dernier deviendra roi des Francs en **751**, mettant officiellement fin à la dynastie mérovingienne et fondant la dynastie carolingienne. Le fils ainé recevra l'Austrasie, l'Alémanie et la Thuringe.
 
 Ce partage respecte en partie les anciennes divisions territoriales des royaumes francs. Les deux frères deviennent maires du palais et gouvernent chacun leur partie du royaume.
 

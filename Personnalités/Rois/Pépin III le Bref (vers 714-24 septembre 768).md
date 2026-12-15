@@ -2,7 +2,6 @@
 aliases:
   - Pepin III
 ---
-
 # Informations générales
 
 - **Nom complet :** Pépin III, dit Pépin le Bref
@@ -13,19 +12,19 @@ aliases:
 - **Dates de règne :** 751 à 768, soit 17 ans
 - **Dynastie :** Carolingiens (fondateur de la dynastie royale carolingienne)
 - **Religion :** Christianisme, catholicisme
-- **Père :** [[Charles Martel (688-22 octobre 741)]]
+- **Père :** [[Charles Martel (vers 688-22 octobre 741)]]
 - **Mère :** [[Rotrude de Trèves]]
 - **Épouse :** [[Bertrade de Laon]] (dite Berthe au Grand Pied)
 - **Frères :** [[Carloman]] et Grifo (demi-frère)
 - **Successeur :** [[Charlemagne]] et [[Carloman Ier]], ses fils
 
-# 1. L'héritage de [[Charles Martel (688-22 octobre 741)]] (741–747)
+# 1. L'héritage de [[Charles Martel (vers 688-22 octobre 741)]] (741–747)
 
-À la mort de son père, [[Charles Martel (688-22 octobre 741)]], en **741**, Pépin le Bref hérite d'une partie du pouvoir franc avec son frère aîné [[Carloman]]. Conformément aux dernières volontés de leur père, les deux frères se partagent les territoires et les responsabilités politiques.
+À la mort de son père, [[Charles Martel (vers 688-22 octobre 741)]], en **741**, Pépin le Bref hérite d'une partie du pouvoir franc avec son frère aîné [[Carloman]]. Conformément aux dernières volontés de leur père, les deux frères se partagent les territoires et les responsabilités politiques.
 
 Pépin le Bref reçoit principalement la [[Neustrie]], la [[Bourgogne]] et la [[Provence]], tandis que [[Carloman]] gouverne l'[[Austrasie]], l'[[Alémanie]] et la [[Thuringe]]. Ils exercent ensemble la fonction de maire du palais et assurent la direction effective des royaumes francs, toujours officiellement placés sous l'autorité des rois mérovingiens.
 
-Cette succession provoque néanmoins des contestations. Leur demi-frère [[Grifo]], fils de [[Charles Martel (688-22 octobre 741)]] et de Swanahilde, revendique également une part de l'héritage paternel. Les deux frères le font finalement capturer et emprisonner.
+Cette succession provoque néanmoins des contestations. Leur demi-frère [[Grifo]], fils de [[Charles Martel (vers 688-22 octobre 741)]] et de Swanahilde, revendique également une part de l'héritage paternel. Les deux frères le font finalement capturer et emprisonner.
 
 Les premières années de leur gouvernement sont marquées par plusieurs révoltes régionales. Ils doivent notamment intervenir en Aquitaine et en Bavière afin de préserver l'unité de leur autorité.
 
@@ -43,7 +42,7 @@ En **751**, après avoir obtenu l'approbation pontificale, Pépin le Bref fait d
 
 Pépin le Bref est ensuite élu roi des Francs par l'assemblée des grands du royaume, à Soissons. Il reçoit également une consécration religieuse des mains de l'évêque saint Boniface.
 
-Cet événement marque la naissance officielle de la dynastie carolingienne. Pour la première fois, la famille de [[Charles Martel (688-22 octobre 741)]] accède directement à la royauté.
+Cet événement marque la naissance officielle de la dynastie carolingienne. Pour la première fois, la famille de [[Charles Martel (vers 688-22 octobre 741)]] accède directement à la royauté.
 
 # 3. L'alliance avec la papauté et le sacre royal (754)
 

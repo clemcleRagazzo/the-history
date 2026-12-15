@@ -18,29 +18,29 @@ Sa position géographique en fait un point d'appui stratégique pour les opérat
 
 La Septimanie demeure ainsi sous domination musulmane pendant plusieurs décennies, malgré les campagnes militaires entreprises par les souverains francs.
 
-## Les premières tentatives de [[Charles Martel (688-22 octobre 741)]]
+## Les premières tentatives de [[Charles Martel (vers 688-22 octobre 741)]]
 
-En **737**, [[Charles Martel (688-22 octobre 741)]] mène une importante campagne militaire dans le sud de la Gaule. Il reprend notamment Avignon et affronte une armée musulmane venue porter secours à Narbonne, près de la rivière Berre.
+En **737**, [[Charles Martel (vers 688-22 octobre 741)]] mène une importante campagne militaire dans le sud de la Gaule. Il reprend notamment Avignon et affronte une armée musulmane venue porter secours à Narbonne, près de la rivière Berre.
 
 Malgré cette victoire, il ne parvient pas à prendre la ville. Narbonne conserve sa garnison et reste sous domination musulmane.
 
-À la mort de [[Charles Martel (688-22 octobre 741)]], en **741**, la situation demeure donc inchangée sur ce point.
+À la mort de [[Charles Martel (vers 688-22 octobre 741)]], en **741**, la situation demeure donc inchangée sur ce point.
 
-## L'arrivée au pouvoir de [[Pépin le Bref]]
+## L'arrivée au pouvoir de [[Pépin III le Bref (vers 714-24 septembre 768)]]
 
-En **751**, [[Pépin le Bref]] devient roi des Francs après avoir écarté le dernier souverain mérovingien, [[Childéric III]].
+En **751**, [[Pépin III le Bref (vers 714-24 septembre 768)]] devient roi des Francs après avoir écarté le dernier souverain mérovingien, [[Childéric III]].
 
 Il cherche à consolider son autorité sur l'ensemble du royaume et à sécuriser ses frontières méridionales.
 
 La reconquête de la [[Septimanie]] représente un objectif stratégique important. La présence musulmane à [[Narbonne]] constitue toujours une menace pour les territoires francs du sud.
 
-En **752**, [[Pépin le Bref]] entreprend une nouvelle campagne militaire afin de reprendre la région.
+En **752**, [[Pépin III le Bref (vers 714-24 septembre 768)]] entreprend une nouvelle campagne militaire afin de reprendre la région.
 
 # Déroulement du siège
 
 ## **La conquête des villes de Septimanie**
 
-[[Pépin le Bref]] bénéficie du soutien d'une partie de l'aristocratie wisigothique locale, notamment d'Ansemund.
+[[Pépin III le Bref (vers 714-24 septembre 768)]] bénéficie du soutien d'une partie de l'aristocratie wisigothique locale, notamment d'Ansemund.
 
 Plusieurs villes de la région se rallient au pouvoir franc, parmi lesquelles Nîmes, Maguelone, Agde et Béziers.
 
@@ -50,7 +50,7 @@ Narbonne demeure toutefois un obstacle majeur. Sa garnison musulmane refuse de s
 
 ## L'encerclement de Narbonne
 
-À partir de 752, [[Pépin le Bref]] entreprend le siège de la ville.
+À partir de 752, [[Pépin III le Bref (vers 714-24 septembre 768)]] entreprend le siège de la ville.
 
 Les forces franques cherchent à isoler Narbonne et à empêcher ses défenseurs de recevoir des renforts ou des approvisionnements.
 
@@ -66,7 +66,7 @@ En **756**, [[Abd al-Rahman Ier]] prend le contrôle de Cordoue et fonde l'émir
 
 Ces changements contribuent à transformer les rapports politiques entre les territoires musulmans de la péninsule Ibérique et les Francs.
 
-[[Pépin le Bref]] poursuit néanmoins ses opérations autour de Narbonne. La ville reste le dernier grand obstacle à la domination franque sur la Septimanie.
+[[Pépin III le Bref (vers 714-24 septembre 768)]] poursuit néanmoins ses opérations autour de Narbonne. La ville reste le dernier grand obstacle à la domination franque sur la Septimanie.
 
 # Conséquences
 

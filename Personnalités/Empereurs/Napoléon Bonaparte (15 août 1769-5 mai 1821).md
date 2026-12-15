@@ -4,6 +4,7 @@ aliases:
   - Napoléon Ier
   - Empereur suprême
 ---
+
 # Informations générales
 
 - **Nom complet :** Napoléon Bonaparte
@@ -20,11 +21,11 @@ aliases:
 - **Régimes politiques dirigés :** [[Consulat (1799-1804)]], [[Premier Empire]] (1804-1814, puis 1815)
 - **Père :** Charles Bonaparte (Carlo Buonaparte, 1746-1785)
 - **Mère :** Maria Letizia Ramolino (1750-1836)
-- **Première épouse : [[Joséphine de Beauharnais (23 juin 1763-19 mai 1814)]] (mariage en 1796, divorce en 1810)
+- \*\*Première épouse : [[Joséphine de Beauharnais (23 juin 1763-19 mai 1814)]] (mariage en 1796, divorce en 1810)
 - **Seconde épouse :** [[Marie-Louise d'Autriche (12 décembre 1791-17 décembre 1847)]] (mariage en 1810)
 - **Enfants :**
-	- Napoléon II ([[Napoléon François Joseph Charles Bonaparte]], 1811-1832), fils de [[Marie-Louise d'Autriche (12 décembre 1791-17 décembre 1847)]]
-	- Plusieurs enfants naturels, dont Charles Léon (1806-1881) et Alexandre Walewski (1810-1868).
+  - Napoléon II ([[Napoléon François Joseph Charles Bonaparte]], 1811-1832), fils de [[Marie-Louise d'Autriche (12 décembre 1791-17 décembre 1847)]]
+  - Plusieurs enfants naturels, dont Charles Léon (1806-1881) et Alexandre Walewski (1810-1868).
 
 Napoléon naît dans une période de profonds bouleversements politiques en Europe. La monarchie française traverse une crise financière et sociale qui aboutira à la Révolution française de 1789. Les monarchies européennes, inquiètes de la propagation des idées révolutionnaires, entrent progressivement en guerre contre la France. Ces conflits vont profondément transformer le continent et permettre à Napoléon de gravir les échelons du pouvoir.
 
@@ -101,6 +102,7 @@ Le **9 novembre 1799**, correspondant au 18 Brumaire de l'an VIII, Napoléon par
 Il met en place le [[Consulat]], un nouveau régime politique dans lequel il devient Premier consul. Bien que plusieurs consuls existent officiellement, Napoléon concentre rapidement l'essentiel du pouvoir entre ses mains.
 
 Il entreprend de réorganiser profondément la France :
+
 - Création de la [[Banque de France]] en 1800.
 - Réorganisation de l'administration territoriale autour des préfets.
 - Création des lycées pour former les futures élites.
@@ -301,9 +303,9 @@ L'autopsie conclut à un cancer de l'estomac, même si les circonstances exactes
 
 En 1840, ses cendres sont rapatriées en France sous le règne de [[Louis-Philippe Ier]]. Il repose depuis 1861 aux Invalides, à Paris.
 
-La disparition de Napoléon Ier ne marque pas seulement la fin d'un homme, mais aussi l'échec de la dynastie qu'il avait tant cherché à établir. Son fils, [[Napoléon II]], qui devait un jour lui succéder, ne régnera finalement jamais réellement sur la France. 
+La disparition de Napoléon Ier ne marque pas seulement la fin d'un homme, mais aussi l'échec de la dynastie qu'il avait tant cherché à établir. Son fils, [[Napoléon II]], qui devait un jour lui succéder, ne régnera finalement jamais réellement sur la France.
 
-Après la seconde abdication de son père en **1815**, il est brièvement reconnu comme empereur par les institutions françaises, mais reste en Autriche, loin du pouvoir. Il meurt le La disparition de Napoléon ne marque pas seulement la fin d'un homme, mais aussi l'échec de la dynastie qu'il avait tant cherché à établir. 
+Après la seconde abdication de son père en **1815**, il est brièvement reconnu comme empereur par les institutions françaises, mais reste en Autriche, loin du pouvoir. Il meurt le La disparition de Napoléon ne marque pas seulement la fin d'un homme, mais aussi l'échec de la dynastie qu'il avait tant cherché à établir.
 
 Son fils, Napoléon II, qui devait un jour lui succéder, ne régnera finalement jamais réellement sur la France. Après la seconde abdication de son père en 1815, il est brièvement reconnu comme empereur par les institutions françaises, mais reste en Autriche, loin du pouvoir. Il meurt le **22 juillet 1832**, à seulement 21 ans, emporté par la tuberculose, sans avoir eu de descendances.
 

@@ -90,7 +90,7 @@ Son lieutenant, [[Abd al-Rahman al-Ghafiqi]], organise le repli des troupes surv
 
 **La [[Bataille de Toulouse (721)]] (721) :** La mort d'Al-Samh et la défaite de ses troupes devant [[Toulouse]] interrompent temporairement leur progression. [[Narbonne]] demeure toutefois sous domination musulmane.
 
-**La future confrontation avec les Francs :** La présence musulmane en Septimanie devient un enjeu stratégique pour les souverains francs. [[Charles Martel (688-22 octobre 741)]] entreprendra plusieurs campagnes contre ces territoires, notamment en **737**, sans parvenir à reprendre Narbonne.
+**La future confrontation avec les Francs :** La présence musulmane en Septimanie devient un enjeu stratégique pour les souverains francs. [[Charles Martel (vers 688-22 octobre 741)]] entreprendra plusieurs campagnes contre ces territoires, notamment en **737**, sans parvenir à reprendre Narbonne.
 
 # Une conquête aux sources limitées
 
@@ -102,4 +102,4 @@ La date exacte de la conquête reste discutée. Certaines chroniques la situent 
 
 Il existe également des récits arabes attribuant certaines conquêtes au nord des Pyrénées à Moussa ibn Noçaïr, gouverneur d'Al-Andalus entre 712 et 714. Ces récits sont cependant tardifs et leur fiabilité chronologique est incertaine.
 
-La prise de Narbonne constitue néanmoins un événement majeur : elle marque le début de plusieurs décennies de domination musulmane en Septimanie, jusqu'à sa reconquête par [[Pépin le Bref]] en **759**.
+La prise de Narbonne constitue néanmoins un événement majeur : elle marque le début de plusieurs décennies de domination musulmane en Septimanie, jusqu'à sa reconquête par [[Pépin III le Bref (vers 714-24 septembre 768)]] en **759**.

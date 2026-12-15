@@ -1,4 +1,4 @@
-## Informations générales
+# Informations générales
 
 - **Nom complet :** Alexandre Pavlovitch Romanov
 - **Nom impérial :** Alexandre Ier de Russie
@@ -16,8 +16,8 @@
 - **Grand-mère :** [[Catherine II de Russie (1729-1796)]]
 - **Épouse :** [[Élisabeth Alexeïevna (1779-1826)]], née princesse Louise de Bade (mariage en 1793)
 - **Enfants :**
-    - [[Maria Alexandrovna (1799-1800)]]
-    - [[Élisabeth Alexandrovna (1806-1808)]]
+  - [[Maria Alexandrovna (1799-1800)]]
+  - [[Élisabeth Alexandrovna (1806-1808)]]
 - **Successeur :** [[Nicolas Ier de Russie (1796-1855)]]
 
 Alexandre Ier de Russie naît dans une période où l'[[Empire russe]] cherche à renforcer sa puissance face aux grandes monarchies européennes. Sa grand-mère, [[Catherine II de Russie (1729-1796)]], a considérablement étendu les territoires russes et modernisé une partie de l'administration impériale. Cependant, le règne de son père, Paul Ier, est marqué par des tensions avec la noblesse et par une politique autoritaire.
@@ -315,7 +315,7 @@ Cette évolution se traduit par une politique intérieure plus conservatrice :
 - Limitation de certaines libertés intellectuelles.
 - Renforcement de l'influence de l'Église orthodoxe dans l'éducation.
 
-En **1820**, une révolte éclate au sein du régiment [[Semionovski ]] de la garde impériale. Elle trouve son origine dans les méthodes particulièrement brutales de son nouveau commandant, le colonel [[Fiodor Schwarz]], qui impose aux soldats une discipline excessive, accompagnée d'humiliations, d'insultes et de châtiments corporels.
+En **1820**, une révolte éclate au sein du régiment [[Semionovski]] de la garde impériale. Elle trouve son origine dans les méthodes particulièrement brutales de son nouveau commandant, le colonel [[Fiodor Schwarz]], qui impose aux soldats une discipline excessive, accompagnée d'humiliations, d'insultes et de châtiments corporels.
 
 Le **16 octobre 1820**, les hommes de la première compagnie tentent collectivement de déposer une plainte contre leur supérieur. L'arrestation de plusieurs d'entre eux provoque la solidarité du reste du régiment, qui refuse à son tour d'obéir aux ordres. Il ne s'agit pas initialement d'une révolte contre l'autorité du tsar, mais d'une protestation contre les abus du commandement. Toutefois, Alexandre Ier, inquiet de la propagation des idées libérales et révolutionnaires dans l'armée, interprète cet épisode comme un signe de menace politique. Le **2 novembre 1820**, il ordonne la dissolution du régiment et la dispersion de ses soldats. Cet événement renforce sa méfiance envers l'armée et contribue à son durcissement politique.
 

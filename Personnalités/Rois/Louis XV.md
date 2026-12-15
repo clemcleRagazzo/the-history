@@ -1,5 +1,5 @@
+# Informations générales
 
-## Informations générales
 - Nom complet : Louis XV de Bourbon
 - Surnom : Le Bien-Aimé
 - Naissance : 15 février 1710, à Versailles

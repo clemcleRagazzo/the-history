@@ -1,4 +1,4 @@
-## Informations générales
+# Informations générales
 
 - **Nom de l'événement :** [[Révolution haïtienne]]
 - **Événement final :** Déclaration d'indépendance d'Haïti
@@ -414,18 +414,18 @@ Cette victoire constitue un événement majeur dans l'histoire de l'abolition de
 
 # Les principales batailles à retenir
 
-|Date|Bataille ou événement|Résultat|
-|---|---|---|
-|Août 1791|[[Insurrection du Nord]]|Début de la révolution|
-|22 mars 1792|[[Combat de la Croix-des-Bouquets]]|Affrontements révolutionnaires|
-|1793–1794|[[Campagnes contre les Britanniques]]|Progression des forces de Toussaint|
-|1799–1800|[[Guerre des Couteaux]]|Victoire de Toussaint Louverture|
-|23 février 1802|[[Bataille de la Ravine-à-Couleuvres]]|Repli des forces de Toussaint|
-|Février 1802|[[Bataille de Plaisance]]|Avancée française|
-|4–24 mars 1802|[[Bataille de la Crête-à-Pierrot]]|Évacuation du fort par les révolutionnaires|
-|Octobre 1803|[[Siège de Port-au-Prince]]|Recul français|
-|18 novembre 1803|[[Bataille de Vertières]]|Victoire décisive haïtienne|
-|4 décembre 1803|[[Capitulation du Môle-Saint-Nicolas]]|Retrait des dernières forces françaises|
+| Date             | Bataille ou événement                  | Résultat                                    |
+| ---------------- | -------------------------------------- | ------------------------------------------- |
+| Août 1791        | [[Insurrection du Nord]]               | Début de la révolution                      |
+| 22 mars 1792     | [[Combat de la Croix-des-Bouquets]]    | Affrontements révolutionnaires              |
+| 1793–1794        | [[Campagnes contre les Britanniques]]  | Progression des forces de Toussaint         |
+| 1799–1800        | [[Guerre des Couteaux]]                | Victoire de Toussaint Louverture            |
+| 23 février 1802  | [[Bataille de la Ravine-à-Couleuvres]] | Repli des forces de Toussaint               |
+| Février 1802     | [[Bataille de Plaisance]]              | Avancée française                           |
+| 4–24 mars 1802   | [[Bataille de la Crête-à-Pierrot]]     | Évacuation du fort par les révolutionnaires |
+| Octobre 1803     | [[Siège de Port-au-Prince]]            | Recul français                              |
+| 18 novembre 1803 | [[Bataille de Vertières]]              | Victoire décisive haïtienne                 |
+| 4 décembre 1803  | [[Capitulation du Môle-Saint-Nicolas]] | Retrait des dernières forces françaises     |
 
 ---
 

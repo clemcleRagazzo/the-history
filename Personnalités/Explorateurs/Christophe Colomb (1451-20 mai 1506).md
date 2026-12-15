@@ -1,4 +1,4 @@
-## Informations générales
+# Informations générales
 
 - **Nom complet :** Cristoforo Colombo
 - **Nom espagnol :** Cristóbal Colón
@@ -18,14 +18,14 @@
 - **Épouse :** Filipa Moniz Perestrelo (mariage vers 1479)
 - **Compagne :** Beatriz Enríquez de Arana
 - **Enfants :**
-    - [[Diego Colomb]] (vers 1480 – 1526)
-    - [[Fernando (Hernando) Colomb]] (1488 – 1539)
+  - [[Diego Colomb]] (vers 1480 – 1526)
+  - [[Fernando (Hernando) Colomb]] (1488 – 1539)
 
 Christophe Colomb traverse une période de profondes transformations politiques et géographiques. L'Europe cherche de nouvelles routes commerciales vers l'Asie, tandis que les grandes monarchies renforcent leur puissance et financent des expéditions maritimes.
 
 ---
 
-## Origines et jeunesse
+# Origines et jeunesse
 
 Christophe Colomb naît vers 1451 à [[Gênes]], une puissante république maritime située dans l'actuelle Italie.
 
@@ -37,7 +37,7 @@ Christophe Colomb naît vers 1451 à [[Gênes]], une puissante république marit
 - Les [[États pontificaux]]
 - Le [[Royaume de Naples]]
 
-Son père, Domenico Colombo, est tisserand et marchand. 
+Son père, Domenico Colombo, est tisserand et marchand.
 Sa mère se nomme Susanna Fontanarossa.
 
 Colomb grandit dans un environnement marqué par le commerce maritime. [[Gênes]] est alors une importante puissance commerciale en Méditerranée, ce qui favorise son intérêt pour la navigation.
@@ -50,7 +50,7 @@ Il épouse Filipa Moniz Perestrelo vers 1479. De cette union naît son premier f
 
 Après la mort de son épouse, il entretient une relation avec Beatriz Enríquez de Arana. Ils ont un fils, [[Fernando (Hernando) Colomb]], né en 1488.
 
-## Le projet : rejoindre l'Asie par l'ouest
+# Le projet : rejoindre l'Asie par l'ouest
 
 Au XVe siècle, les Européens recherchent de nouvelles routes commerciales vers l'Asie.
 
@@ -73,16 +73,18 @@ Après plusieurs années de négociations, [[Isabelle de Castille]] et [[Ferdina
 Les accords sont formalisés par les [[Capitulations de Santa Fe]], signées le 17 avril 1492.
 
 En échange de son expédition, Colomb obtient notamment :
+
 - Le titre d'amiral de la mer Océane.
 - Le titre de vice-roi des terres qu'il découvrirait.
 - Des fonctions de gouverneur général.
 - Une part des richesses commerciales issues de ses découvertes.
 
-## La première expédition (1492 – 1493)
+# La première expédition (1492 – 1493)
 
 Le 3 août 1492, Christophe Colomb quitte le port de [[Palos de la Frontera]], dans l'actuelle [[Espagne]].
 
 Il commande une expédition composée de trois navires :
+
 - La [[Santa María]], son navire amiral.
 - La [[Pinta]].
 - La [[Niña]].
@@ -97,9 +99,10 @@ Il la rebaptise San Salvador et prend possession du territoire au nom des souver
 
 Il pense alors avoir atteint les abords de l'Asie, et non un continent inconnu des Européens.
 
-### Les territoires rencontrés
+# Les territoires rencontrés
 
 Durant cette première expédition, Colomb explore notamment :
+
 - Les [[Bahamas]] actuelles.
 - [[Cuba]], qu'il pense pouvoir être une partie du continent asiatique.
 - [[Hispaniola]], une île correspondant aujourd'hui à [[Haïti]] et à la [[République dominicaine]].
@@ -116,7 +119,7 @@ Il revient en Europe en mars 1493.
 
 Son retour suscite un grand intérêt auprès des souverains espagnols et des cours européennes.
 
-## La deuxième expédition (1493 – 1496)
+# La deuxième expédition (1493 – 1496)
 
 Encouragé par les résultats de son premier voyage, Colomb organise une seconde expédition beaucoup plus importante.
 
@@ -125,6 +128,7 @@ Il quitte l'Espagne en septembre 1493 avec environ 17 navires et plus d'un milli
 Cette fois, l'objectif ne consiste plus uniquement à explorer, mais également à installer durablement une présence espagnole dans les territoires revendiqués.
 
 Il découvre ou explore notamment :
+
 - [[Dominique]]
 - [[Guadeloupe]]
 - [[Porto Rico]]
@@ -136,6 +140,7 @@ En arrivant à Hispaniola, il découvre que l'établissement de [[La Navidad]] a
 Il fonde alors une nouvelle colonie : [[La Isabela]], dans l'actuelle République dominicaine.
 
 Cette colonisation rencontre rapidement des difficultés :
+
 - Maladies et manque de nourriture.
 - Conflits entre les colons espagnols.
 - Résistance des populations autochtones.
@@ -147,7 +152,7 @@ Colomb impose progressivement un système de domination et de travail forcé aux
 
 Il retourne en [[Espagne]] en 1496.
 
-## La troisième expédition (1498 – 1500)
+# La troisième expédition (1498 – 1500)
 
 En mai 1498, Colomb entreprend son troisième voyage vers l'ouest.
 
@@ -171,7 +176,7 @@ Il est finalement libéré, mais perd une grande partie de son autorité politiq
 
 Les souverains espagnols conservent toutefois un intérêt pour ses expéditions.
 
-## La quatrième expédition (1502 – 1504)
+# La quatrième expédition (1502 – 1504)
 
 En 1502, Christophe Colomb organise son quatrième et dernier voyage.
 
@@ -180,6 +185,7 @@ Il quitte l'Espagne avec quatre navires.
 Son objectif reste de trouver un passage maritime permettant de rejoindre l'Asie.
 
 Il explore les côtes de l'Amérique centrale, notamment les territoires correspondant aujourd'hui au :
+
 - [[Honduras]]
 - [[Nicaragua]]
 - [[Costa Rica]]
@@ -199,7 +205,7 @@ Il ne repartira plus explorer les Amériques.
 
 ---
 
-## La conquête du Nouveau Monde : les conséquences de ses expéditions
+# La conquête du Nouveau Monde : les conséquences de ses expéditions
 
 Les voyages de Christophe Colomb marquent le début d'une transformation majeure de l'histoire mondiale.
 
@@ -207,7 +213,7 @@ Son arrivée dans les Caraïbes en 1492 ouvre la voie à l'expansion coloniale e
 
 Il faut cependant distinguer l'exploration de la conquête : Colomb n'a pas conquis seul l'ensemble du continent américain. Il a participé à l'établissement de la présence espagnole dans les Caraïbes, qui devient ensuite le point de départ de conquêtes beaucoup plus vastes.
 
-### La prise de possession des territoires
+## La prise de possession des territoires
 
 Dès son premier voyage, Christophe Colomb revendique les terres rencontrées au nom des souverains espagnols.
 
@@ -217,7 +223,7 @@ Les territoires caribéens deviennent progressivement des possessions de la [[Co
 
 Les Espagnols fondent des établissements, construisent des fortifications, recherchent de l'or et imposent leur autorité aux populations locales.
 
-### Les populations autochtones
+## Les populations autochtones
 
 Avant l'arrivée des Européens, les Caraïbes sont habitées par différentes populations autochtones.
 
@@ -266,6 +272,7 @@ Plusieurs chefs autochtones importants apparaissent dans les événements de cet
 La colonisation entraîne rapidement des violences et une exploitation massive des populations autochtones.
 
 Les Espagnols imposent notamment :
+
 - Le travail forcé.
 - La recherche et l'extraction de l'or.
 - La confiscation des terres.
@@ -280,7 +287,7 @@ Les guerres, les déplacements forcés, la malnutrition et les épidémies provo
 
 Les Taïnos, notamment, sont proches de la disparition en tant que population distincte au milieu du XVIe siècle, même si leurs descendants et leur héritage culturel perdurent.
 
-### Le partage du monde entre l'Espagne et le Portugal
+## Le partage du monde entre l'Espagne et le Portugal
 
 L'arrivée de Colomb dans les Caraïbes provoque des tensions entre l'[[Espagne]] et le [[Portugal]].
 
@@ -291,12 +298,13 @@ En 1493, le pape [[Alexandre VI]] publie plusieurs bulles pontificales concernan
 En 1494, les deux monarchies signent le [[traité de Tordesillas]].
 
 Ce traité établit une ligne de démarcation dans l'Atlantique :
+
 - Les territoires situés à l'ouest de cette ligne sont attribués aux prétentions espagnoles.
 - Les territoires situés à l'est sont réservés aux prétentions portugaises.
 
 Cette division explique notamment pourquoi le [[Brésil]] deviendra une colonie portugaise, tandis que la majeure partie de l'Amérique hispanique sera colonisée par l'Espagne.
 
-### Les grandes conquêtes espagnoles après Colomb
+## Les grandes conquêtes espagnoles après Colomb
 
 Les expéditions de Colomb ouvrent la voie à d'autres explorateurs et conquistadors.
 
@@ -328,11 +336,11 @@ Ces conquêtes étendent considérablement les possessions espagnoles sur le con
 
 ---
 
-## Les enfants de Christophe Colomb
+# Les enfants de Christophe Colomb
 
 Christophe Colomb a deux fils connus.
 
-### [[Diego Colomb]] (vers 1480 – 1526)
+## [[Diego Colomb]] (vers 1480 – 1526)
 
 - Fils de Christophe Colomb et de Filipa Moniz Perestrelo.
 - Hérite d'une partie des titres et privilèges de son père.
@@ -352,7 +360,7 @@ Diego poursuit ainsi l'influence politique de la famille Colomb dans les territo
 
 ---
 
-## La mort de Christophe Colomb (1506)
+# La mort de Christophe Colomb (1506)
 
 Après son quatrième voyage, Christophe Colomb retourne en Espagne en 1504.
 
@@ -368,7 +376,7 @@ Il n'a donc jamais pleinement compris la véritable nature géographique des ter
 
 La question de l'identification des terres américaines comme un continent distinct est notamment associée aux travaux d'autres explorateurs et géographes, dont [[Amerigo Vespucci]].
 
-## Héritage historique
+# Héritage historique
 
 Christophe Colomb est une figure majeure, mais controversée, de l'histoire mondiale.
 Pendant longtemps, il a été présenté en Europe comme le grand découvreur du Nouveau Monde.

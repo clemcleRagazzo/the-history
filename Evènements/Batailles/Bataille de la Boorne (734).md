@@ -11,17 +11,17 @@
 
 ## Les rivalités entre Francs et Frisons
 
-Au début du VIIIe siècle, [[Charles Martel (688-22 octobre 741)]] cherche à consolider et à étendre l'autorité franque vers le nord. La Frise représente un territoire particulièrement stratégique en raison de sa position sur la mer du Nord et de ses importants réseaux commerciaux. Sa soumission permettrait aux Francs de sécuriser leurs frontières, de mieux contrôler les échanges régionaux et d'accroître leur influence économique.
+Au début du VIIIe siècle, [[Charles Martel (vers 688-22 octobre 741)]] cherche à consolider et à étendre l'autorité franque vers le nord. La Frise représente un territoire particulièrement stratégique en raison de sa position sur la mer du Nord et de ses importants réseaux commerciaux. Sa soumission permettrait aux Francs de sécuriser leurs frontières, de mieux contrôler les échanges régionaux et d'accroître leur influence économique.
 
-Cette expansion répond également à des objectifs politiques et religieux. Les victoires militaires renforcent le prestige de [[Charles Martel (688-22 octobre 741)]] et lui permettent de consolider son autorité sur les territoires francs, tandis que leur conquête facilite la progression du christianisme dans les régions septentrionales.
+Cette expansion répond également à des objectifs politiques et religieux. Les victoires militaires renforcent le prestige de [[Charles Martel (vers 688-22 octobre 741)]] et lui permettent de consolider son autorité sur les territoires francs, tandis que leur conquête facilite la progression du christianisme dans les régions septentrionales.
 
 La Frise constitue une région stratégique. Ses voies fluviales et maritimes favorisent les échanges commerciaux entre les territoires francs, les îles Britanniques et les régions de la mer du Nord. Le contrôle de ces espaces représente donc un intérêt économique et politique considérable.
 
 Les relations entre les deux peuples sont marquées par des affrontements récurrents. Au VIIe siècle, les Francs ont déjà tenté d'étendre leur autorité sur les territoires frisons, sans parvenir à établir une domination durable.
 
-Le roi frison Radbod (ou Redbad), mort en **719**, avait notamment résisté à plusieurs reprises aux ambitions franques. Après sa disparition, le pouvoir frison semble s'être affaibli, facilitant les avancées de [[Charles Martel (688-22 octobre 741)]].
+Le roi frison Radbod (ou Redbad), mort en **719**, avait notamment résisté à plusieurs reprises aux ambitions franques. Après sa disparition, le pouvoir frison semble s'être affaibli, facilitant les avancées de [[Charles Martel (vers 688-22 octobre 741)]].
 
-## L'expansion franque sous [[Charles Martel (688-22 octobre 741)]]
+## L'expansion franque sous [[Charles Martel (vers 688-22 octobre 741)]]
 
 À partir des années 720, Charles Martel entreprend plusieurs campagnes militaires afin de consolider les frontières septentrionales du royaume franc.
 
@@ -29,13 +29,13 @@ Il cherche notamment à contrôler les territoires situés entre le Rhin et les 
 
 Une partie des territoires frisons occidentaux passe progressivement sous influence franque. Toutefois, les populations locales conservent leurs propres structures politiques et résistent à cette domination.
 
-En **734**, [[Charles Martel (688-22 octobre 741)]] organise une nouvelle expédition militaire destinée à soumettre les Frisons et à consolider les conquêtes précédentes.
+En **734**, [[Charles Martel (vers 688-22 octobre 741)]] organise une nouvelle expédition militaire destinée à soumettre les Frisons et à consolider les conquêtes précédentes.
 
 # Déroulement de la bataille
 
-## L'expédition de [[Charles Martel (688-22 octobre 741)]]
+## L'expédition de [[Charles Martel (vers 688-22 octobre 741)]]
 
-Pour mener cette campagne, [[Charles Martel (688-22 octobre 741)]] rassemble une importante flotte et prépare une expédition maritime.
+Pour mener cette campagne, [[Charles Martel (vers 688-22 octobre 741)]] rassemble une importante flotte et prépare une expédition maritime.
 
 Selon la continuation de la chronique de Frédégaire, les forces franques traversent la mer et pénètrent dans les territoires frisons. Elles atteignent notamment les régions de Westergo et d'Oostergo, deux territoires situés de part et d'autre de la rivière Boorne.
 
@@ -49,7 +49,7 @@ Les Frisons sont commandés par Bubo, également désigné sous le nom de Poppo 
 
 Les deux armées s'affrontent à proximité de la rivière Boorne. Les sources rapportent une défaite des Frisons et la mort de leur chef au cours des combats.
 
-La chronique de Frédégaire présente [[Charles Martel (688-22 octobre 741)]] comme le vainqueur de cet affrontement. Elle insiste également sur la destruction des sanctuaires religieux frisons par les troupes franques.
+La chronique de Frédégaire présente [[Charles Martel (vers 688-22 octobre 741)]] comme le vainqueur de cet affrontement. Elle insiste également sur la destruction des sanctuaires religieux frisons par les troupes franques.
 
 Les circonstances précises de la bataille demeurent inconnues. Aucun récit suffisamment détaillé ne permet de reconstituer les formations militaires, les mouvements des troupes ou les différentes phases du combat.
 
@@ -69,7 +69,7 @@ Les circonstances précises de la bataille demeurent inconnues. Aucun récit suf
 
 La bataille de la Boorne est principalement connue grâce à la continuation de la chronique de Frédégaire, une source franque relativement proche des événements.
 
-Ce récit présente l'expédition comme une victoire éclatante de [[Charles Martel (688-22 octobre 741)]] sur les Frisons. Il mentionne notamment la mort de leur chef, la défaite de leur armée et la destruction de leurs sanctuaires religieux.
+Ce récit présente l'expédition comme une victoire éclatante de [[Charles Martel (vers 688-22 octobre 741)]] sur les Frisons. Il mentionne notamment la mort de leur chef, la défaite de leur armée et la destruction de leurs sanctuaires religieux.
 
 Cependant, les informations disponibles restent limitées. L'identité exacte de Bubo, son statut politique et les circonstances précises de sa mort ne sont pas entièrement établis. Il est notamment difficile de déterminer s'il portait réellement le titre de roi ou s'il exerçait plutôt une autorité militaire régionale.
 

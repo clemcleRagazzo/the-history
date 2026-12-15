@@ -1,5 +1,5 @@
+# Informations générales
 
-## Informations générales
 - Nom complet : Louis XVI de Bourbon
 - Surnom : Louis Capet (après la chute de la monarchie)
 - Naissance : 23 août 1754, à Versailles
@@ -23,6 +23,7 @@ Le 10 août 1792, la monarchie est renversée et Louis XVI est emprisonné. Il e
 Il est guillotiné le 21 janvier 1793, à Paris. Sa mort marque la fin de la monarchie française traditionnelle et ouvre une nouvelle période de l'histoire de France.
 
 ## Ses principales réalisations
+
 - Réformes économiques : Il tente de réformer les impôts et les finances du royaume pour réduire les dettes de l'État.
 - Soutien à l'indépendance américaine : Il aide les insurgés américains contre la Grande-Bretagne lors de la guerre d'indépendance des États-Unis.
 - Convocation des [[États généraux de 1789]] : Il convoque cette assemblée pour tenter de résoudre la crise financière du royaume.

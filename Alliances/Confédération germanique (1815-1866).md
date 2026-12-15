@@ -139,4 +139,4 @@ Toutefois, elle ne parvient pas à devenir un véritable État allemand unifié.
 - **Guerre austro-prussienne de 1866 :** les tensions entre les deux principales puissances débouchent sur une guerre. La Prusse remporte la victoire à Sadowa, le **3 juillet 1866**.
 - **Dissolution de la Confédération :** elle cesse officiellement d'exister en 1866, après la victoire prussienne et le traité de Prague du 23 août.
 - **Création de la Confédération de l'Allemagne du Nord :** en 1867, la Prusse établit une nouvelle organisation politique regroupant les États allemands situés au nord du Main, sans l'Autriche.
-- **Unification allemande :** en 1871, après la guerre franco-prussienne, l'Empire allemand est proclamé sous l'autorité du roi de Prusse [[Guillaume Ier]].
+- **Unification allemande :** en 1871, après la guerre franco-prussienne, l'Empire allemand est proclamé sous l'autorité du roi de Prusse [[Guillaume Ier de Prusse]].

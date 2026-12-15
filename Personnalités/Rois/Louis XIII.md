@@ -1,4 +1,4 @@
-## Informations générales
+# Informations générales
 
 - Nom complet : Louis XIII de Bourbon
 - Surnom : Louis le Juste
