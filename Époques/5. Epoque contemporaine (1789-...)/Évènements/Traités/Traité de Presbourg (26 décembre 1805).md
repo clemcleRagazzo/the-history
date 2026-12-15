@@ -128,7 +128,7 @@ Les négociations aboutissent à un accord particulièrement défavorable à Fra
 
 Le traité reconnaît officiellement plusieurs transformations territoriales réalisées sous l'autorité de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]].
 
-L'[[Autriche]] renonce notamment aux territoires de l'ancienne [[République de Venise]] qu'elle avait obtenus lors du [[Traité de Campo-Formio]] de **1797** et confirmés par les accords ultérieurs.
+L'[[Autriche]] renonce notamment aux territoires de l'ancienne [[République de Venise]] qu'elle avait obtenus lors du [[Traité de Campo-Formio (17 octobre 1797)]] de **1797** et confirmés par les accords ultérieurs.
 
 Ces territoires sont désormais intégrés au royaume d'Italie, dont Napoléon est le souverain.
 

@@ -553,7 +553,7 @@ La victoire contribue ainsi à stabiliser le nouveau régime.
 
 La bataille devient rapidement un symbole de la réussite du [[Consulat]].
 
-## La paix avec l'Autriche : le [[Traité de Lunéville (1801)]]
+## La paix avec l'Autriche : le [[Traité de Lunéville (9 février 1801)]]
 
 Malgré la victoire de la bataille de Marengo, la guerre n'est pas immédiatement terminée.
 
@@ -563,7 +563,7 @@ Le général français [[Jean Victor Marie Moreau]] remporte notamment une victo
 
 Cette défaite fragilise davantage l'Empire autrichien.
 
-Le **9 février 1801**, la France et l'Autriche signent le [[Traité de Lunéville (1801)]].
+Le **9 février 1801**, la France et l'Autriche signent le [[Traité de Lunéville (9 février 1801)]].
 
 L'Autriche reconnaît notamment les dispositions territoriales issues des accords précédents et accepte de renoncer à une partie importante de son influence en Italie et en Allemagne.
 
@@ -652,7 +652,7 @@ Elle marque son premier grand succès militaire après son accession au pouvoir 
 
 Cette victoire lui permet de reprendre le contrôle de l'Italie, de fragiliser durablement la position autrichienne et de renforcer considérablement son prestige politique.
 
-Elle prépare également le terrain aux négociations qui aboutiront au [[Traité de Lunéville (1801)]] en 1801.
+Elle prépare également le terrain aux négociations qui aboutiront au [[Traité de Lunéville (9 février 1801)]] en 1801.
 
 Mais Marengo ne doit pas être considérée comme la fin des guerres napoléoniennes.
 

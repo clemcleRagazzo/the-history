@@ -29,15 +29,15 @@ Il cherche à rétablir l'autorité du gouvernement omeyyade et à renforcer la 
 
 Son objectif est notamment de poursuivre l'expansion militaire musulmane en [[Gaule]], où les armées omeyyades ont déjà établi plusieurs positions dans la région de [[Septimanie]], autour de [[Narbonne]].
 
-# 3. La campagne contre [[Eudes d'Aquitaine]] (732)
+# 3. La campagne contre [[Eudes d'Aquitaine (vers 660-vers 735)]] (732)
 
-En **732**, Abd al-Rahman al-Ghafiqi organise une importante expédition militaire en direction de l'Aquitaine, territoire gouverné par le duc [[Eudes d'Aquitaine]].
+En **732**, Abd al-Rahman al-Ghafiqi organise une importante expédition militaire en direction de l'Aquitaine, territoire gouverné par le duc [[Eudes d'Aquitaine (vers 660-vers 735)]].
 
 Après avoir franchi les Pyrénées, ses troupes progressent à travers les territoires aquitains. Elles affrontent les forces d'Eudes, notamment lors d'un combat sur les rives de la Garonne ou de la Dordogne.
 
 Les forces aquitaines subissent une lourde défaite. Abd al-Rahman al-Ghafiqi poursuit alors sa progression et s'empare de [[Bordeaux]], qui est pillée par ses troupes.
 
-Face à cette situation, [[Eudes d'Aquitaine]] se retrouve dans une position particulièrement difficile. Incapable de repousser seul l'offensive, il décide de solliciter l'aide de son ancien adversaire, [[Charles Martel (vers 688-22 octobre 741)]].
+Face à cette situation, [[Eudes d'Aquitaine (vers 660-vers 735)]] se retrouve dans une position particulièrement difficile. Incapable de repousser seul l'offensive, il décide de solliciter l'aide de son ancien adversaire, [[Charles Martel (vers 688-22 octobre 741)]].
 
 Cette demande conduit à un rapprochement entre les deux dirigeants, qui unissent leurs forces face à l'armée omeyyade.
 
@@ -45,7 +45,7 @@ Cette demande conduit à un rapprochement entre les deux dirigeants, qui unissen
 
 Après sa victoire en [[Aquitaine]], Abd al-Rahman al-Ghafiqi poursuit son avancée vers le nord. Ses troupes progressent notamment en direction de [[Poitiers]] et de [[Tours]], où se trouve la basilique Saint-Martin, un important centre religieux et un lieu particulièrement riche.
 
-Charles Martel rassemble alors ses forces pour arrêter cette progression. Il bénéficie notamment du soutien des troupes aquitaines d'[[Eudes d'Aquitaine]].
+Charles Martel rassemble alors ses forces pour arrêter cette progression. Il bénéficie notamment du soutien des troupes aquitaines d'[[Eudes d'Aquitaine (vers 660-vers 735)]].
 
 Les deux armées se rencontrent en **732**, quelque part entre [[Poitiers]] et [[Tours]]. La localisation exacte du champ de bataille demeure discutée par les historiens.
 
@@ -65,6 +65,6 @@ Sa campagne de 732 reste l'une des principales expéditions militaires omeyyades
 
 Pour [[Charles Martel (vers 688-22 octobre 741)]], cette victoire constitue une étape majeure dans l'affirmation de son autorité. Elle lui permet notamment de renforcer son prestige militaire auprès des aristocraties franques et de consolider progressivement son influence sur les territoires méridionaux.
 
-Pour [[Eudes d'Aquitaine]], l'alliance avec [[Charles Martel (vers 688-22 octobre 741)]] marque un tournant dans ses relations avec le pouvoir franc. Son duché perd progressivement une partie de son autonomie au profit des Pippinides.
+Pour [[Eudes d'Aquitaine (vers 660-vers 735)]], l'alliance avec [[Charles Martel (vers 688-22 octobre 741)]] marque un tournant dans ses relations avec le pouvoir franc. Son duché perd progressivement une partie de son autonomie au profit des Pippinides.
 
 Abd al-Rahman al-Ghafiqi demeure ainsi l'un des principaux adversaires militaires de [[Charles Martel (vers 688-22 octobre 741)]]. Leurs noms sont durablement associés à la [[Bataille de Poitiers (octobre 732)]], affrontement qui occupe une place importante dans l'histoire médiévale de l'Europe occidentale.

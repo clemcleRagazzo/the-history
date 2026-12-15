@@ -96,7 +96,7 @@ La [[Conquête de Narbonne (752-759)]] constitue une étape importante dans l'ex
 
 Pépin doit également faire face à une longue révolte en Aquitaine, territoire qui avait conservé une importante autonomie sous les Mérovingiens et les premiers Pippinides.
 
-Après la mort d'[[Eudes d'Aquitaine]], son fils [[Hunald Ier d'Aquitaine]] avait hérité du duché. Son successeur, le duc [[Waïfre d'Aquitaine]], cherche à préserver l'indépendance du territoire face aux ambitions franques.
+Après la mort d'[[Eudes d'Aquitaine (vers 660-vers 735)]], son fils [[Hunald Ier d'Aquitaine]] avait hérité du duché. Son successeur, le duc [[Waïfre d'Aquitaine]], cherche à préserver l'indépendance du territoire face aux ambitions franques.
 
 À partir de **760**, Pépin le Bref entreprend plusieurs campagnes militaires contre Waïfre. Le conflit s'étend sur plusieurs années et entraîne de nombreuses destructions dans les régions aquitaines.
 

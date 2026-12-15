@@ -74,11 +74,11 @@ La domination musulmane s'étend ainsi progressivement sur une grande partie de 
 
 Après avoir consolidé ses positions dans la région, [[Al-Samh ibn Malik al-Khawlani]] entreprend une nouvelle campagne militaire en direction de Toulouse.
 
-En **721**, ses forces assiègent la ville, qui est alors défendue par [[Eudes d'Aquitaine]], duc d'Aquitaine.
+En **721**, ses forces assiègent la ville, qui est alors défendue par [[Eudes d'Aquitaine (vers 660-vers 735)]], duc d'Aquitaine.
 
 Celui-ci rassemble une armée et vient porter secours à [[Toulouse]]. Les forces musulmanes subissent une lourde défaite lors de la [[Bataille de Toulouse (721)]], au cours de laquelle [[Al-Samh ibn Malik al-Khawlani]] trouve la mort.
 
-Son lieutenant, [[Abd al-Rahman al-Ghafiqi]], organise le repli des troupes survivantes vers [[Narbonne]] et la péninsule Ibérique.
+Son lieutenant, [[Abd al-Rahman al-Ghafiqi (-octobre 732)]], organise le repli des troupes survivantes vers [[Narbonne]] et la péninsule Ibérique.
 
 # Conséquences
 

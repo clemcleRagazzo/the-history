@@ -9,8 +9,8 @@ aliases:
 - **Lieu :** Entre Poitiers et Tours, dans l'actuelle France (emplacement exact inconnu)
 - **Belligérants :** Royaume franc contre armée omeyyade d'Al-Andalus
 - **Commandants francs :** [[Charles Martel (vers 688-22 octobre 741)]]
-- **Commandant omeyyade :** [[Abd al-Rahman al-Ghafiqi]]
-- **Alliés des Francs :** Forces aquitaines d'[[Eudes d'Aquitaine]]
+- **Commandant omeyyade :** [[Abd al-Rahman al-Ghafiqi (-octobre 732)]]
+- **Alliés des Francs :** Forces aquitaines d'[[Eudes d'Aquitaine (vers 660-vers 735)]]
 - **Issue :** Victoire franque
 - **Conséquence immédiate :** Retraite de l'armée omeyyade et mort de son commandant
 
@@ -24,19 +24,19 @@ En 711, les forces musulmanes franchissent le [[détroit de Gibraltar]] et entre
 
 Les campagnes militaires se poursuivent au-delà des Pyrénées. En **719**, les forces omeyyades s'emparent de [[Narbonne]], ancienne cité wisigothique située en Septimanie. C'est la [[Prise de Narbonne (719-720)]], en **719**. La ville devient un important point d'appui militaire pour leurs opérations en Gaule. La région, qui comprend notamment [[Carcassonne]], [[Nîmes]] et [[Béziers]], constitue désormais une zone stratégique pour poursuivre les incursions vers le nord.
 
-En **721**, le gouverneur omeyyade [[Al-Samh ibn Malik al-Khawlani]] lance une expédition contre l'Aquitaine et met le siège devant [[Toulouse]]. La ville est défendue par le duc [[Eudes d'Aquitaine]], qui rassemble des troupes et parvient à surprendre l'armée assiégeante. Les forces musulmanes subissent une lourde défaite et Al-Samh trouve la mort pendant les combats. C'est la [[Bataille de Toulouse (721)]].
+En **721**, le gouverneur omeyyade [[Al-Samh ibn Malik al-Khawlani]] lance une expédition contre l'Aquitaine et met le siège devant [[Toulouse]]. La ville est défendue par le duc [[Eudes d'Aquitaine (vers 660-vers 735)]], qui rassemble des troupes et parvient à surprendre l'armée assiégeante. Les forces musulmanes subissent une lourde défaite et Al-Samh trouve la mort pendant les combats. C'est la [[Bataille de Toulouse (721)]].
 
 Cette victoire constitue un coup d'arrêt important à l'expansion omeyyade en Aquitaine. Elle ne met cependant pas fin aux incursions en Gaule.
 
-### L'expédition d'[[Abd al-Rahman al-Ghafiqi]] (732)
+### L'expédition d'[[Abd al-Rahman al-Ghafiqi (-octobre 732)]] (732)
 
-Une dizaine d'années plus tard, [[Abd al-Rahman al-Ghafiqi]], gouverneur d'[[Al-Andalus]], organise une nouvelle expédition militaire au-delà des Pyrénées.
+Une dizaine d'années plus tard, [[Abd al-Rahman al-Ghafiqi (-octobre 732)]], gouverneur d'[[Al-Andalus]], organise une nouvelle expédition militaire au-delà des Pyrénées.
 
-Son armée pénètre en [[Aquitaine]] et affronte les forces d'[[Eudes d'Aquitaine]]. Celui-ci subit une lourde défaite au cours d'un affrontement situé au-delà de la Garonne ou de la Dordogne, selon les sources.
+Son armée pénètre en [[Aquitaine]] et affronte les forces d'[[Eudes d'Aquitaine (vers 660-vers 735)]]. Celui-ci subit une lourde défaite au cours d'un affrontement situé au-delà de la Garonne ou de la Dordogne, selon les sources.
 
 Les troupes omeyyades poursuivent leur progression dans la région. Plusieurs territoires sont ravagés et des établissements religieux sont pillés. Leur progression menace notamment le sanctuaire de Saint-Martin, à Tours, qui constitue l'un des centres religieux les plus importants et les plus riches de la Gaule.
 
-Affaibli par sa défaite, [[Eudes d'Aquitaine]] comprend qu'il ne pourra probablement pas arrêter seul cette nouvelle offensive. Il se tourne alors vers Charles Martel, maire du palais des Francs, pour obtenir son aide.
+Affaibli par sa défaite, [[Eudes d'Aquitaine (vers 660-vers 735)]] comprend qu'il ne pourra probablement pas arrêter seul cette nouvelle offensive. Il se tourne alors vers Charles Martel, maire du palais des Francs, pour obtenir son aide.
 
 Malgré leurs rivalités politiques antérieures, les deux dirigeants s'allient face à la menace commune.
 
@@ -44,7 +44,7 @@ Malgré leurs rivalités politiques antérieures, les deux dirigeants s'allient 
 
 ### La marche vers Tours
 
-Après sa victoire contre [[Eudes d'Aquitaine]], [[Abd al-Rahman al-Ghafiqi]] poursuit sa progression vers le nord. Son armée traverse l'[[Aquitaine]] et se dirige vers [[Tours]], vraisemblablement attirée par les richesses de la région et notamment celles de la [[basilique Saint-Martin]].
+Après sa victoire contre [[Eudes d'Aquitaine (vers 660-vers 735)]], [[Abd al-Rahman al-Ghafiqi (-octobre 732)]] poursuit sa progression vers le nord. Son armée traverse l'[[Aquitaine]] et se dirige vers [[Tours]], vraisemblablement attirée par les richesses de la région et notamment celles de la [[basilique Saint-Martin]].
 
 Charles Martel, informé de l'avancée de l'armée omeyyade, rassemble ses forces. Il mobilise principalement des guerriers issus de ses territoires austrasiens et prépare une intervention militaire.
 
@@ -76,7 +76,7 @@ Les Francs opposent ainsi une résistance particulièrement efficace. Leurs adve
 
 Les affrontements se prolongent jusqu'à la tombée de la nuit. Le combat ne semble pas avoir donné lieu à une victoire immédiatement décisive, puisque les deux armées demeurent face à face à la fin de la journée.
 
-C'est alors qu'un événement vient bouleverser la situation : [[Abd al-Rahman al-Ghafiqi]] trouve la mort pendant les combats.
+C'est alors qu'un événement vient bouleverser la situation : [[Abd al-Rahman al-Ghafiqi (-octobre 732)]] trouve la mort pendant les combats.
 
 La disparition du commandant omeyyade constitue un coup dur pour son armée. Les circonstances précises de sa mort ne sont pas connues, mais sa disparition contribue probablement à fragiliser le commandement et la cohésion des troupes.
 
@@ -88,7 +88,7 @@ Craignant une embuscade, [[Charles Martel (vers 688-22 octobre 741)]] fait véri
 
 Ils découvrent finalement que l'armée adverse a quitté les lieux pendant la nuit, dans le plus grand silence.
 
-Les raisons exactes de ce retrait restent incertaines. La mort d'[[Abd al-Rahman al-Ghafiqi]], les pertes subies pendant les combats et les difficultés à poursuivre l'expédition ont probablement joué un rôle important.
+Les raisons exactes de ce retrait restent incertaines. La mort d'[[Abd al-Rahman al-Ghafiqi (-octobre 732)]], les pertes subies pendant les combats et les difficultés à poursuivre l'expédition ont probablement joué un rôle important.
 
 [[Charles Martel (vers 688-22 octobre 741)]] ne se lance pas immédiatement à la poursuite de l'armée en fuite. Ses hommes récupèrent les richesses et les équipements abandonnés dans le camp avant de regagner leurs territoires.
 
@@ -98,9 +98,9 @@ La bataille se termine ainsi par une victoire franque, sans que les sources perm
 
 **Le renforcement de [[Charles Martel (vers 688-22 octobre 741)]] :** Cette victoire constitue un événement majeur dans l'affirmation de son autorité. Il apparaît comme un dirigeant capable de défendre les territoires francs contre une armée extérieure et de rallier à lui des forces auparavant rivales.
 
-**L'affaiblissement de l'expédition omeyyade :** La mort d'[[Abd al-Rahman al-Ghafiqi]] et le retrait de son armée mettent fin à cette campagne militaire. Toutefois, la présence musulmane au nord des Pyrénées ne disparaît pas immédiatement. [[Narbonne]] demeure notamment sous domination musulmane jusqu'en 759.
+**L'affaiblissement de l'expédition omeyyade :** La mort d'[[Abd al-Rahman al-Ghafiqi (-octobre 732)]] et le retrait de son armée mettent fin à cette campagne militaire. Toutefois, la présence musulmane au nord des Pyrénées ne disparaît pas immédiatement. [[Narbonne]] demeure notamment sous domination musulmane jusqu'en 759.
 
-**L'affirmation des Francs en Aquitaine :** Le duc [[Eudes d'Aquitaine]], désormais affaibli, dépend davantage de l'intervention de Charles Martel. Cette situation contribue à renforcer l'influence franque sur le sud-ouest de la Gaule.
+**L'affirmation des Francs en Aquitaine :** Le duc [[Eudes d'Aquitaine (vers 660-vers 735)]], désormais affaibli, dépend davantage de l'intervention de Charles Martel. Cette situation contribue à renforcer l'influence franque sur le sud-ouest de la Gaule.
 
 **La consolidation du pouvoir carolingien :** La victoire participe au prestige de [[Charles Martel (vers 688-22 octobre 741)]] et de sa famille. Elle contribue indirectement à préparer l'ascension de son fils [[Pépin III le Bref (vers 714-24 septembre 768)]], puis celle de son petit-fils [[Charlemagne]].
 

@@ -35,7 +35,7 @@ Après avoir consolidé les positions musulmanes en [[Septimanie]], il rassemble
 
 La ville est assiégée. Sa position stratégique et ses fortifications en font un objectif majeur pour les Omeyyades, qui souhaitent étendre leur domination au-delà de la région narbonnaise.
 
-[[Eudes d'Aquitaine]] ne parvient pas à empêcher l'installation des assiégeants devant la ville. Il rassemble alors des forces dans le reste de son territoire afin de préparer une contre-offensive et de délivrer Toulouse.
+[[Eudes d'Aquitaine (vers 660-vers 735)]] ne parvient pas à empêcher l'installation des assiégeants devant la ville. Il rassemble alors des forces dans le reste de son territoire afin de préparer une contre-offensive et de délivrer Toulouse.
 
 ## Déroulement de la bataille
 
@@ -45,7 +45,7 @@ L'armée d'[[Al-Samh ibn Malik al-Khawlani]] met le siège devant [[Toulouse]]. 
 
 Les habitants résistent derrière les fortifications de la ville. La défense toulousaine permet de retarder les assiégeants, mais la situation devient progressivement préoccupante.
 
-[[Eudes d'Aquitaine]] comprend qu'il ne pourra probablement pas laisser la ville résister indéfiniment. Il entreprend de réunir une armée suffisamment importante pour affronter les forces omeyyades.
+[[Eudes d'Aquitaine (vers 660-vers 735)]] comprend qu'il ne pourra probablement pas laisser la ville résister indéfiniment. Il entreprend de réunir une armée suffisamment importante pour affronter les forces omeyyades.
 
 Il sollicite notamment les populations et les chefs militaires de son territoire, ainsi que les Vascons, installés dans les régions pyrénéennes et leurs environs.
 
@@ -53,11 +53,11 @@ Le siège se prolonge pendant plusieurs mois. Les sources historiques locales é
 
 ### La préparation de la contre-offensive
 
-Pendant que [[Toulouse]] résiste, [[Eudes d'Aquitaine]] rassemble ses forces à distance du siège. Il cherche à réunir suffisamment de combattants pour prendre l'armée assiégeante à revers.
+Pendant que [[Toulouse]] résiste, [[Eudes d'Aquitaine (vers 660-vers 735)]] rassemble ses forces à distance du siège. Il cherche à réunir suffisamment de combattants pour prendre l'armée assiégeante à revers.
 
 La situation est particulièrement délicate : les Omeyyades disposent d'une armée importante et ont déjà établi leur campement devant la ville.
 
-[[Eudes d'Aquitaine]] doit donc profiter d'un moment favorable pour intervenir. Il ne s'agit plus seulement de défendre [[Toulouse]] derrière ses murailles, mais de détruire ou de disperser les forces qui l'encerclent.
+[[Eudes d'Aquitaine (vers 660-vers 735)]] doit donc profiter d'un moment favorable pour intervenir. Il ne s'agit plus seulement de défendre [[Toulouse]] derrière ses murailles, mais de détruire ou de disperser les forces qui l'encerclent.
 
 Son armée comprend des combattants aquitains et vascons. Les récits historiques attribuent notamment un rôle important aux Vascons dans la victoire.
 
@@ -65,9 +65,9 @@ Les effectifs exacts des deux armées sont inconnus. Les chiffres très élevés
 
 ### L'affrontement et la défaite omeyyade
 
-En juin 721, [[Eudes d'Aquitaine]] revient finalement avec son armée et engage le combat contre les forces d'[[Al-Samh ibn Malik al-Khawlani]].
+En juin 721, [[Eudes d'Aquitaine (vers 660-vers 735)]] revient finalement avec son armée et engage le combat contre les forces d'[[Al-Samh ibn Malik al-Khawlani]].
 
-Les troupes aquitaines attaquent les assiégeants alors que ceux-ci sont installés devant [[Toulouse]]. L'intervention d'[[Eudes d'Aquitaine]] surprend l'armée omeyyade et provoque un affrontement particulièrement violent.
+Les troupes aquitaines attaquent les assiégeants alors que ceux-ci sont installés devant [[Toulouse]]. L'intervention d'[[Eudes d'Aquitaine (vers 660-vers 735)]] surprend l'armée omeyyade et provoque un affrontement particulièrement violent.
 
 Les forces aquitaines parviennent à prendre l'avantage. Les combattants omeyyades subissent de lourdes pertes et leur dispositif militaire est désorganisé.
 
@@ -89,13 +89,13 @@ Eudes remporte une victoire militaire majeure. Il parvient à repousser une exp�
 
 **La sauvegarde de Toulouse :** La victoire permet de mettre fin au siège et d'éviter la prise de l'une des principales villes d'Aquitaine. Toulouse demeure sous le contrôle d'Eudes et constitue un obstacle à l'expansion omeyyade vers l'ouest.
 
-**Le renforcement du prestige d'[[Eudes d'Aquitaine]] :** En remportant cette victoire sans intervention décisive des Francs, Eudes démontre sa capacité à défendre son territoire et à mobiliser des forces importantes. Il apparaît comme l'un des principaux adversaires de l'expansion omeyyade en Gaule.
+**Le renforcement du prestige d'[[Eudes d'Aquitaine (vers 660-vers 735)]] :** En remportant cette victoire sans intervention décisive des Francs, Eudes démontre sa capacité à défendre son territoire et à mobiliser des forces importantes. Il apparaît comme l'un des principaux adversaires de l'expansion omeyyade en Gaule.
 
 **La mort d'[[Al-Samh ibn Malik al-Khawlani]] :** La disparition du gouverneur d'[[Al-Andalus]] constitue un revers politique et militaire pour les Omeyyades. Son successeur, [[Anbasa ibn Suhaym al-Kalbi]], poursuit néanmoins les opérations militaires en Gaule.
 
-**Le maintien de la présence omeyyade en Gaule :** Malgré cette défaite, les Omeyyades conservent Narbonne et plusieurs positions en Septimanie. La victoire d'[[Eudes d'Aquitaine]] ne met donc pas fin à leur présence au nord des Pyrénées.
+**Le maintien de la présence omeyyade en Gaule :** Malgré cette défaite, les Omeyyades conservent Narbonne et plusieurs positions en Septimanie. La victoire d'[[Eudes d'Aquitaine (vers 660-vers 735)]] ne met donc pas fin à leur présence au nord des Pyrénées.
 
-**La préparation indirecte de la [[Bataille de Poitiers (octobre 732)]] :** Onze ans plus tard, [[Eudes d'Aquitaine]] doit de nouveau affronter une importante offensive omeyyade. Après avoir subi une défaite contre [[Abd al-Rahman al-Ghafiqi]] en 732, il sollicite cette fois l'aide de Charles Martel. La bataille de Toulouse constitue ainsi un épisode important pour comprendre les événements qui conduisent à la [[Bataille de Poitiers (octobre 732)]].
+**La préparation indirecte de la [[Bataille de Poitiers (octobre 732)]] :** Onze ans plus tard, [[Eudes d'Aquitaine (vers 660-vers 735)]] doit de nouveau affronter une importante offensive omeyyade. Après avoir subi une défaite contre [[Abd al-Rahman al-Ghafiqi (-octobre 732)]] en 732, il sollicite cette fois l'aide de Charles Martel. La bataille de Toulouse constitue ainsi un épisode important pour comprendre les événements qui conduisent à la [[Bataille de Poitiers (octobre 732)]].
 
 ## Une victoire oubliée derrière celle de Poitiers
 
@@ -103,7 +103,7 @@ La bataille de Toulouse de **721** occupe une place moins importante dans la mé
 
 Cette différence s'explique notamment par le rôle joué par [[Charles Martel (vers 688-22 octobre 741)]] dans la construction de la dynastie carolingienne et par l'importance symbolique acquise par sa victoire de 732 dans les récits historiques européens.
 
-Pourtant, la victoire d'[[Eudes d'Aquitaine]] constitue un épisode militaire majeur. Elle démontre que les forces omeyyades ne sont pas invincibles et qu'une armée régionale peut leur infliger une défaite importante.
+Pourtant, la victoire d'[[Eudes d'Aquitaine (vers 660-vers 735)]] constitue un épisode militaire majeur. Elle démontre que les forces omeyyades ne sont pas invincibles et qu'une armée régionale peut leur infliger une défaite importante.
 
 Elle permet également de préserver temporairement l'autonomie politique de l'[[Aquitaine]] et de protéger Toulouse contre une conquête qui aurait pu modifier durablement l'équilibre politique du sud de la Gaule.
 

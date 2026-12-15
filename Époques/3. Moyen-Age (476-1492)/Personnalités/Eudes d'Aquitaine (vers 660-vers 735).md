@@ -55,11 +55,11 @@ En **731**, [[Charles Martel (vers 688-22 octobre 741)]] mène une expédition m
 
 Mais une nouvelle offensive musulmane vient bouleverser la situation.
 
-En **732**, une armée omeyyade dirigée par **[[Abd al-Rahman al-Ghafiqi]]**, gouverneur d'[[Al-Andalus]], franchit les Pyrénées et pénètre en [[Aquitaine]]. Eudes tente de lui résister, mais subit une lourde défaite lors des combats autour de [[Bordeaux]] et de la Garonne.
+En **732**, une armée omeyyade dirigée par **[[Abd al-Rahman al-Ghafiqi (-octobre 732)]]**, gouverneur d'[[Al-Andalus]], franchit les Pyrénées et pénètre en [[Aquitaine]]. Eudes tente de lui résister, mais subit une lourde défaite lors des combats autour de [[Bordeaux]] et de la Garonne.
 
 Face à cette menace, il décide de solliciter l'aide de son ancien adversaire, [[Charles Martel (vers 688-22 octobre 741)]].
 
-Les deux hommes unissent alors leurs forces pour affronter l'armée omeyyade. En octobre 732, les Francs remportent la **[[Bataille de Poitiers (octobre 732)]]**, également appelée bataille de Tours. [[Abd al-Rahman al-Ghafiqi]] est tué et son armée se retire.
+Les deux hommes unissent alors leurs forces pour affronter l'armée omeyyade. En octobre 732, les Francs remportent la **[[Bataille de Poitiers (octobre 732)]]**, également appelée bataille de Tours. [[Abd al-Rahman al-Ghafiqi (-octobre 732)]] est tué et son armée se retire.
 
 Cette victoire renforce considérablement la position de [[Charles Martel (vers 688-22 octobre 741)]], dont l'influence s'étend désormais davantage vers le sud
 

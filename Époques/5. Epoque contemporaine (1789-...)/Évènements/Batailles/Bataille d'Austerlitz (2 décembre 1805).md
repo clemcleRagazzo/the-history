@@ -160,7 +160,7 @@ Les colonnes austro-russes doivent se mettre en mouvement pendant la nuit.
 
 ## 4. Le matin du 2 décembre : le brouillard sur le champ de bataille
 
-Après la [[Nuit des torches]], à l'aube, les deux armées se préparent à combattre.
+Après la [[Nuit des torches (1er décembre 1805)]], à l'aube, les deux armées se préparent à combattre.
 
 La matinée est froide et brumeuse. Une partie du terrain est dissimulée par un épais brouillard.
 

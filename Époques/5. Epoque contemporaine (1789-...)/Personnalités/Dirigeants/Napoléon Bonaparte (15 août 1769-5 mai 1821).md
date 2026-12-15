@@ -71,7 +71,7 @@ Il remporte successivement plusieurs victoires :
 - [[Bataille d'Arcole]] (novembre 1796) : après plusieurs affrontements difficiles, il parvient à repousser les forces autrichiennes.
 - [[Bataille de Rivoli]] (janvier 1797) : il écrase une nouvelle tentative autrichienne de secourir Mantoue.
 
-La capitulation de Mantoue permet ensuite aux Français de progresser vers l'[[Autriche]]. Napoléon impose finalement la paix avec le [[Traité de Campo-Formio]], signé en **octobre 1797**.
+La capitulation de Mantoue permet ensuite aux Français de progresser vers l'[[Autriche]]. Napoléon impose finalement la paix avec le [[Traité de Campo-Formio (17 octobre 1797)]], signé en **octobre 1797**.
 
 Cette campagne transforme profondément sa réputation. Il devient l'un des généraux les plus populaires de France et acquiert une influence politique considérable.
 
@@ -125,7 +125,7 @@ Sur le plan militaire, la guerre reprend contre l'Autriche.
 
 En **1800**, Napoléon franchit les Alpes avec son armée et remporte la [[Bataille de Marengo (1800)]] en juin. Cette victoire permet de consolider les positions françaises en Italie et contribue à imposer la paix à l'Autriche.
 
-Le **9 février 1801**, la France et l'Autriche signent le [[Traité de Lunéville (1801)]]. Cet accord met officiellement fin à la guerre entre les deux puissances et confirme les dispositions du [[Traité de Campo-Formio]] de 1797. L'[[Autriche]] reconnaît notamment la frontière française sur le Rhin et renonce à ses prétentions sur plusieurs territoires italiens. La France consolide ainsi sa domination sur une grande partie de l'Europe occidentale et de l'Italie.
+Le **9 février 1801**, la France et l'Autriche signent le [[Traité de Lunéville (9 février 1801)]]. Cet accord met officiellement fin à la guerre entre les deux puissances et confirme les dispositions du [[Traité de Campo-Formio (17 octobre 1797)]] de 1797. L'[[Autriche]] reconnaît notamment la frontière française sur le Rhin et renonce à ses prétentions sur plusieurs territoires italiens. La France consolide ainsi sa domination sur une grande partie de l'Europe occidentale et de l'Italie.
 
 En 1802, Napoléon devient consul à vie.
 
@@ -141,7 +141,7 @@ L'expédition française de Saint-Domingue constitue un échec majeur pour Napol
 
 Malgré l'arrestation de ce dernier, la résistance se poursuit sous la direction de Jean-Jacques Dessalines. La politique de Napoléon, notamment le rétablissement de l'esclavage dans certaines colonies, renforce la méfiance des insurgés.
 
-Après la défaite française à Vertières en novembre 1803, les Français abandonnent leurs dernières positions. Le **1er janvier 1804**, [[Déclaration d'indépendance d'Haïti]].
+Après la défaite française à Vertières en novembre 1803, les Français abandonnent leurs dernières positions. Le **1er janvier 1804**, [[Déclaration d'indépendance d'Haïti (août 1791-1er janvier 1804)]].
 
 Cet échec met fin aux ambitions coloniales françaises dans les Caraïbes et contribue à la décision de Napoléon de vendre la [[Louisiane]] aux États-Unis en 1803.
 

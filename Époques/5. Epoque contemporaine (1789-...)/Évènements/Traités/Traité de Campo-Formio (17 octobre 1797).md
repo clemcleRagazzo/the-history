@@ -358,9 +358,9 @@ La République cisalpine est notamment renversée temporairement par les forces 
 
 Le traité de Campo-Formio perd alors une grande partie de sa portée politique et territoriale.
 
-### **Le [[Traité de Lunéville (1801)]] (1801)**
+### **Le [[Traité de Lunéville (9 février 1801)]] (1801)**
 
-La guerre se termine finalement par le [[Traité de Lunéville (1801)]], signé le **9 février 1801** entre la France et l'Autriche.
+La guerre se termine finalement par le [[Traité de Lunéville (9 février 1801)]], signé le **9 février 1801** entre la France et l'Autriche.
 
 Cet accord confirme notamment :
 
@@ -412,7 +412,7 @@ Le règlement territorial issu de Campo-Formio est donc profondément remanié a
 
 # Importance historique
 
-Le [[Traité de Campo-Formio]] constitue un événement majeur de la période révolutionnaire et napoléonienne.
+Le [[Traité de Campo-Formio (17 octobre 1797)]] constitue un événement majeur de la période révolutionnaire et napoléonienne.
 
 Il représente bien davantage qu'un simple accord mettant fin à une guerre : il marque l'émergence d'un nouvel ordre territorial en Europe, construit autour des victoires militaires françaises.
 
@@ -427,4 +427,4 @@ Il illustre plusieurs phénomènes historiques importants :
 
 Le traité constitue ainsi un jalon essentiel entre les guerres révolutionnaires et la construction de l'Europe napoléonienne.
 
-Il annonce également les transformations territoriales qui seront confirmées par le [[Traité de Lunéville (1801)]] en 1801, puis remaniées par le [[Traité de Presbourg (26 décembre 1805)]] en 1805.
+Il annonce également les transformations territoriales qui seront confirmées par le [[Traité de Lunéville (9 février 1801)]] en 1801, puis remaniées par le [[Traité de Presbourg (26 décembre 1805)]] en 1805.

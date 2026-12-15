@@ -23,21 +23,21 @@ Une fois son pouvoir établi, Charles Martel entreprend de réunifier les territ
 
 Il mène plusieurs campagnes militaires contre les peuples voisins et les pouvoirs locaux qui contestent son autorité. Il intervient notamment en Aquitaine, en Bourgogne, en Bavière et en Frise. Ces expéditions lui permettent de soumettre progressivement plusieurs territoires et de rétablir l'autorité franque sur une grande partie de l'Europe occidentale.
 
-En **732**, il affronte une armée omeyyade dirigée par [[Abd al-Rahman al-Ghafiqi]], gouverneur d'[[Al-Andalus]], lors de la [[Bataille de Poitiers (octobre 732)]] (également appelée bataille de Tours). La victoire franque renforce considérablement son prestige militaire. Cet affrontement devient par la suite un événement majeur de la mémoire historique européenne, même si les conséquences stratégiques de la bataille ont parfois été exagérées.
+En **732**, il affronte une armée omeyyade dirigée par [[Abd al-Rahman al-Ghafiqi (-octobre 732)]], gouverneur d'[[Al-Andalus]], lors de la [[Bataille de Poitiers (octobre 732)]] (également appelée bataille de Tours). La victoire franque renforce considérablement son prestige militaire. Cet affrontement devient par la suite un événement majeur de la mémoire historique européenne, même si les conséquences stratégiques de la bataille ont parfois été exagérées.
 
-# 3. Les relations avec [[Eudes d'Aquitaine]]
+# 3. Les relations avec [[Eudes d'Aquitaine (vers 660-vers 735)]]
 
-Charles Martel entretient des relations conflictuelles avec **[[Eudes d'Aquitaine]]**, duc d'[[Aquitaine]] et de [[Vasconie]]. Ce dernier gouverne un vaste territoire du sud-ouest de la Gaule qui conserve une importante autonomie vis-à-vis du royaume franc.
+Charles Martel entretient des relations conflictuelles avec **[[Eudes d'Aquitaine (vers 660-vers 735)]]**, duc d'[[Aquitaine]] et de [[Vasconie]]. Ce dernier gouverne un vaste territoire du sud-ouest de la Gaule qui conserve une importante autonomie vis-à-vis du royaume franc.
 
 Les deux dirigeants s'opposent notamment sur le contrôle de l'Aquitaine et sur l'autorité que les maires du palais francs cherchent à imposer dans les territoires méridionaux.
 
 En **721**, Eudes remporte une victoire importante contre les forces omeyyades lors de la [[Bataille de Toulouse (721)]], en **721**. Cette victoire renforce son prestige et son autorité dans le sud-ouest.
 
-En **731**, Charles Martel intervient militairement en Aquitaine et affaiblit la position du duc. L'année suivante, Eudes subit une défaite face aux troupes omeyyades dirigées par [[Abd al-Rahman al-Ghafiqi]], notamment autour de Bordeaux. Contraint de rechercher des alliés, il sollicite alors l'aide de Charles Martel.
+En **731**, Charles Martel intervient militairement en Aquitaine et affaiblit la position du duc. L'année suivante, Eudes subit une défaite face aux troupes omeyyades dirigées par [[Abd al-Rahman al-Ghafiqi (-octobre 732)]], notamment autour de Bordeaux. Contraint de rechercher des alliés, il sollicite alors l'aide de Charles Martel.
 
-Les deux anciens adversaires unissent leurs forces contre les Omeyyades. En **732**, ils participent à la victoire franque de la [[Bataille de Poitiers (octobre 732)]], en **732**, au cours de laquelle [[Abd al-Rahman al-Ghafiqi]] trouve la mort.
+Les deux anciens adversaires unissent leurs forces contre les Omeyyades. En **732**, ils participent à la victoire franque de la [[Bataille de Poitiers (octobre 732)]], en **732**, au cours de laquelle [[Abd al-Rahman al-Ghafiqi (-octobre 732)]] trouve la mort.
 
-À la mort d'Eudes, vers **735**, Charles Martel profite de la succession pour intervenir davantage en Aquitaine. Il mène plusieurs campagnes militaires et impose progressivement sa domination sur le duché, dont le gouvernement revient à [[Hunald Ier]], fils d'[[Eudes d'Aquitaine]].
+À la mort d'Eudes, vers **735**, Charles Martel profite de la succession pour intervenir davantage en Aquitaine. Il mène plusieurs campagnes militaires et impose progressivement sa domination sur le duché, dont le gouvernement revient à [[Hunald Ier]], fils d'[[Eudes d'Aquitaine (vers 660-vers 735)]].
 
 Cette rivalité marque une étape importante dans l'intégration progressive de l'[[Aquitaine]] à l'espace politique franc.
 

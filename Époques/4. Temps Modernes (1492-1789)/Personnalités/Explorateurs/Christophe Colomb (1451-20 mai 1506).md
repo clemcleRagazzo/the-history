@@ -295,7 +295,7 @@ Les deux puissances souhaitent contrôler les nouvelles routes maritimes et les 
 
 En 1493, le pape [[Alexandre VI]] publie plusieurs bulles pontificales concernant les prétentions territoriales espagnoles.
 
-En 1494, les deux monarchies signent le [[traité de Tordesillas]].
+En 1494, les deux monarchies signent le [[Traité de Tordesillas]].
 
 Ce traité établit une ligne de démarcation dans l'Atlantique :
 

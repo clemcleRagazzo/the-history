@@ -28,7 +28,7 @@ Il constitue une étape majeure dans l'expansion territoriale de la France révo
 
 ## **Résumé — En bref**
 
-Après le [[Traité de Campo-Formio]] de 1797, la [[France]] et l'[[Autriche]] avaient conclu une paix qui semblait stabiliser leurs relations.
+Après le [[Traité de Campo-Formio (17 octobre 1797)]] de 1797, la [[France]] et l'[[Autriche]] avaient conclu une paix qui semblait stabiliser leurs relations.
 
 Cependant, les ambitions territoriales françaises et la formation d'une nouvelle coalition européenne provoquent une reprise des hostilités.
 
@@ -60,7 +60,7 @@ napoleon.org+2
 
 ## 1. Le traité de Campo-Formio et une paix fragile (1797-1798)
 
-En **octobre 1797**, le [[Traité de Campo-Formio]] met fin à la guerre entre la France et l'Autriche.
+En **octobre 1797**, le [[Traité de Campo-Formio (17 octobre 1797)]] met fin à la guerre entre la France et l'Autriche.
 
 La France obtient les Pays-Bas autrichiens et consolide son influence en Italie, tandis que l'Autriche reçoit notamment Venise, l'Istrie et la Dalmatie.
 

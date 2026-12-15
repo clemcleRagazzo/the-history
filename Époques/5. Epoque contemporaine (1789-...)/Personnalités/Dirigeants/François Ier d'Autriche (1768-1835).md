@@ -121,7 +121,7 @@ En **1797**, les armées françaises progressent jusqu'aux territoires autrichie
 
 François II doit alors négocier la paix.
 
-Le **17 octobre 1797**, il signe le [[Traité de Campo-Formio]] avec la France.
+Le **17 octobre 1797**, il signe le [[Traité de Campo-Formio (17 octobre 1797)]] avec la France.
 
 Cet accord entraîne notamment :
 
@@ -156,7 +156,7 @@ Cette victoire permet à la France de reprendre l'avantage en Italie.
 
 François II du Saint-Empire est contraint de négocier une nouvelle fois.
 
-Le **9 février 1801**, il signe le [[Traité de Lunéville (1801)]] qui confirme largement les dispositions de Campo-Formio.
+Le **9 février 1801**, il signe le [[Traité de Lunéville (9 février 1801)]] qui confirme largement les dispositions de Campo-Formio.
 
 L'Autriche reconnaît notamment la domination française sur la rive gauche du Rhin.
 
