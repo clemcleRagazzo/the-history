@@ -17,9 +17,9 @@
     - Souverain ayant conduit la reconquête du royaume pendant la [[Guerre de Cent Ans (1337-1453)]].
 - **Père :** [[Charles VI (1368-1422)|Charles VI de France]] (1368-1422), roi de France.
 - **Mère :** [[Isabeau de Bavière (1370-1435)]] (1370-1435), reine de France.
-- **Épouse :** [[Marie d'Anjou (1404-1463)]] (1404-1463), mariée en **1422**.
+- **Épouse :** [[Marie d'Anjou (1404-1463)]], mariée en **1422**.
 - **Maîtresse principale :** [[Agnès Sorel (1422-1450)]] (vers 1422-1450), favorite du roi à partir des années 1440.
-- **Enfants :** Charles VII et Marie d'Anjou ont eu quatorze enfants, dont plusieurs sont morts en bas âge. Parmi les plus importants :
+- **Enfants :** Charles VII et [[Marie d'Anjou (1404-1463)]] ont eu quatorze enfants, dont plusieurs sont morts en bas âge. Parmi les plus importants :
     - [[Louis XI (1423-1483)]], futur roi de France.
     - [[Jean de France (1426-1426)]].
     - [[Radegonde de France (1428-1445)]].
