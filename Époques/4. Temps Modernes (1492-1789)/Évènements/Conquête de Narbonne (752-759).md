@@ -1,4 +1,6 @@
-# **Informations générales**
+# Conquête de Narbonne (752-759)
+
+## **Informations générales**
 
 - **Date :** 752-759
 - **Lieu :** [[Narbonne]], en [[Septimanie]] (actuelle France)
@@ -9,9 +11,9 @@
 - **Issue :** Victoire franque
 - **Conséquence immédiate :** Récupération de Narbonne dans le Royaume des Francs et fin de la domination musulmane sur la [[Septimanie]]
 
-# Contexte historique
+## Contexte historique
 
-## La conquête musulmane de la [[Septimanie]]
+### La conquête musulmane de la [[Septimanie]]
 
 Au début du VIIIe siècle, les armées musulmanes venues d'Afrique du Nord entreprennent la conquête de la péninsule Ibérique. Après avoir renversé le royaume wisigothique, elles poursuivent leur progression vers le nord des Pyrénées.
 
@@ -23,7 +25,7 @@ Les forces musulmanes poursuivent leur progression dans le sud de la Gaule. Elle
 
 La présence musulmane au nord des Pyrénées ne se limite donc pas à des incursions militaires ponctuelles : plusieurs villes et territoires restent durablement sous leur autorité.
 
-## Les campagnes de Charles Martel
+### Les campagnes de Charles Martel
 
 À partir des années 720, [[Charles Martel (vers 688-22 octobre 741)]] cherche à contenir l'expansion musulmane dans le sud du royaume franc.
 
@@ -37,7 +39,7 @@ La ville demeure solidement défendue et sa conquête nécessiterait des moyens 
 
 Charles Martel finit par abandonner le siège et poursuit ses opérations dans d'autres régions. À sa mort, en **741**, Narbonne demeure toujours sous domination musulmane.
 
-## L'arrivée au pouvoir de [[Pépin III le Bref (vers 714-24 septembre 768)]]
+### L'arrivée au pouvoir de [[Pépin III le Bref (vers 714-24 septembre 768)]]
 
 Après la mort de [[Charles Martel (vers 688-22 octobre 741)]], ses fils [[Pépin III le Bref (vers 714-24 septembre 768)]] et [[Carloman]] se partagent l'exercice du pouvoir franc.
 
@@ -47,9 +49,9 @@ La [[Septimanie]] représente un objectif stratégique important. Sa conquête p
 
 Contrairement à certaines campagnes précédentes, Pépin bénéficie également du soutien d'une partie de l'aristocratie wisigothe locale, qui souhaite se rapprocher du pouvoir franc.
 
-# Déroulement du siège
+## Déroulement du siège
 
-## Le début de la campagne (752)
+### Le début de la campagne (752)
 
 En **752**, [[Pépin III le Bref (vers 714-24 septembre 768)]] lance une nouvelle expédition militaire en Septimanie.
 
@@ -61,7 +63,7 @@ Ces ralliements permettent aux Francs de prendre le contrôle d'une grande parti
 
 [[Pépin III le Bref (vers 714-24 septembre 768)]] entreprend alors son siège, mais ne parvient pas à prendre immédiatement la cité. Il maintient néanmoins une pression militaire sur la ville et laisse des forces chargées de poursuivre les opérations.
 
-## **Un siège prolongé (752-759)**
+### **Un siège prolongé (752-759)**
 
 La résistance de Narbonne s'explique notamment par la solidité de ses défenses et par la présence d'une garnison musulmane déterminée à conserver cette position stratégique.
 
@@ -73,7 +75,7 @@ Ces bouleversements contribuent à modifier les rapports de force entre les terr
 
 Pendant ce temps, Pépin poursuit ses efforts pour isoler Narbonne et négocie avec les populations locales, notamment les élites wisigothiques qui conservent une influence importante dans la ville.
 
-## La prise de Narbonne (759)
+### La prise de Narbonne (759)
 
 La conquête de Narbonne ne résulte finalement pas uniquement d'une victoire militaire franque.
 
@@ -87,7 +89,7 @@ En **759**, les Wisigoths de Narbonne prennent le contrôle de la ville et massa
 
 Après plusieurs années de siège, [[Narbonne]] passe finalement sous domination franque. Les forces musulmanes se replient au sud des Pyrénées.
 
-# **Conséquences**
+## **Conséquences**
 
 **La fin de la domination musulmane en Septimanie :** La reconquête de Narbonne met fin à plusieurs décennies de présence musulmane dans cette région. Les principales villes de Septimanie passent sous l'autorité du royaume franc.
 
@@ -99,7 +101,7 @@ Après plusieurs années de siège, [[Narbonne]] passe finalement sous dominatio
 
 **La préparation de l'expansion carolingienne :** La conquête de la Septimanie contribue à sécuriser les territoires méridionaux du royaume franc. Elle prépare également les futures campagnes de [[Charlemagne]] dans la péninsule Ibérique, notamment vers la région de Barcelone.
 
-# **Une conquête entre guerre et négociations**
+## **Une conquête entre guerre et négociations**
 
 La reconquête de Narbonne constitue un événement important dans l'histoire des relations entre les Francs et [[Al-Andalus]].
 

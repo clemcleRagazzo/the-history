@@ -1,4 +1,6 @@
-# Informations générales
+# Marie-Louise d'Autriche (12 décembre 1791-17 décembre 1847)
+
+## Informations générales
 
 - **Nom complet :** Marie-Louise Léopoldine Françoise Thérèse Josèphe Lucie de Habsbourg-Lorraine
 - **Nom usuel :** Marie-Louise d'Autriche
@@ -19,9 +21,9 @@
     - [[Albertine de Montenuovo]] (1817-1867), fille d'[[Adam Albert de Neipperg]]
     - [[Guillaume Albert de Montenuovo]] (1819-1895), fils d'[[Adam Albert de Neipperg]]
 
-# Biographie
+## Biographie
 
-## 1. Jeunesse et formation à la cour d'Autriche (1791-1809)
+### 1. Jeunesse et formation à la cour d'Autriche (1791-1809)
 
 Marie-Louise naît le **12 décembre 1791** au [[palais de la Hofburg]], à [[Vienne]]. Elle est la fille aînée de [[François Ier d'Autriche (1768-1835)|François II du Saint-Empire]], empereur du Saint-Empire romain germanique, et de [[Marie-Thérèse de Bourbon-Naples]].
 
@@ -35,7 +37,7 @@ Les guerres napoléoniennes bouleversent cependant son enfance. En **1805**, les
 
 Elle grandit ainsi dans un environnement profondément hostile à l'Empereur des Français.
 
-## 2. Le mariage diplomatique avec Napoléon Ier (1809-1810)
+### 2. Le mariage diplomatique avec Napoléon Ier (1809-1810)
 
 En juillet 1809, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] remporte la [[Bataille de Wagram]] contre l'[[Autriche]]. Cette nouvelle défaite contraint l'empereur [[François Ier d'Autriche (1768-1835)|François II du Saint-Empire]] à accepter des conditions de paix défavorables.
 
@@ -57,7 +59,7 @@ Le mariage civil est célébré le **1er avril 1810**, puis la cérémonie relig
 
 À seulement **18 ans**, Marie-Louise d'Autriche devient impératrice des Français.
 
-## 3. L'impératrice des Français et la naissance de l'héritier (1810-1811)
+### 3. L'impératrice des Français et la naissance de l'héritier (1810-1811)
 
 Après son mariage, Marie-Louise d'Autriche découvre la vie de la cour impériale française.
 
@@ -73,7 +75,7 @@ L'enfant est également surnommé « l'Aiglon ». Son éducation est confiée à
 
 À partir de cette naissance, la dynastie napoléonienne semble assurée.
 
-## 4. L'impératrice et la régence (1812-1814)
+### 4. L'impératrice et la régence (1812-1814)
 
 En 1812, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] lance la [[Campagne de Russie (24 juin au 14-30 décembre 1812)]]. Il quitte la [[France]] avec une immense armée afin de contraindre le tsar [[Alexandre Ier]] à respecter le blocus continental contre la [[Grande-Bretagne]].
 
@@ -95,13 +97,13 @@ Quelques jours plus tard, Paris tombe aux mains des Alliés. [[Napoléon Bonapar
 
 Le Premier Empire prend fin et la dynastie des Bourbons est restaurée avec [[Louis XVIII]].
 
-## 5. La chute de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] et le retour en Autriche (1814-1815)
+### 5. La chute de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] et le retour en Autriche (1814-1815)
 
 Après son abdication, Napoléon Ier est exilé sur l'[[île d'Elbe]], en Méditerranée. Marie-Louise envisage initialement de le rejoindre, mais Napoléon lui demande de retourner auprès de sa famille en Autriche, notamment afin de préserver les intérêts de leur fils, [[Napoléon II]].
 
 Elle retrouve alors son père, [[François Ier d'Autriche]], tandis que leur enfant demeure à la cour impériale de Vienne. Les autorités autrichiennes lui attribuent le comte [[Adam Albert de Neipperg]], général autrichien chargé de l'accompagner durant son séjour. Leur relation évolue progressivement et devient amoureuse. Malgré plusieurs échanges et les demandes de Napoléon pour qu'elle le rejoigne à l'île d'Elbe, Marie-Louise ne quitte pas l'Autriche. 
 
-En 1815, lorsque Napoléon revient en France pour reprendre le pouvoir durant les [[Cent-Jours (1815)]], elle ne le rejoint toujours pas et reste auprès de son fils à Vienne. Après la défaite française à la [[Bataille de Waterloo (18 juin 1805)]], et la seconde abdication de Napoléon, leur séparation devient définitive. Napoléon part en exil sur l'[[île de Sainte-Hélène]], tandis que Marie-Louise conserve la garde de leur fils, qui grandit sous la tutelle de la cour autrichienne. Napoléon ne reverra ni son épouse ni son fils.
+En 1815, lorsque Napoléon revient en France pour reprendre le pouvoir durant les [[Cent-Jours (1815)]], elle ne le rejoint toujours pas et reste auprès de son fils à Vienne. Après la défaite française à la [[Bataille de Waterloo (18 juin 1815)]], et la seconde abdication de Napoléon, leur séparation devient définitive. Napoléon part en exil sur l'[[île de Sainte-Hélène]], tandis que Marie-Louise conserve la garde de leur fils, qui grandit sous la tutelle de la cour autrichienne. Napoléon ne reverra ni son épouse ni son fils.
 
 Marie-Louise d'Autriche souhaite initialement retrouver son époux et envisage même de le rejoindre dans son exil. [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] lui demande cependant de retourner auprès de sa famille en Autriche, espérant qu'elle pourra contribuer à préserver ses intérêts et ceux de leur fils.
 
@@ -115,9 +117,9 @@ En mars 1815, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] q
 
 Marie-Louise d'Autriche ne le rejoint pas et demeure en Autriche avec son fils.
 
-La défaite française à la [[Bataille de Waterloo (18 juin 1805)]], le 18 juin 1815, met définitivement fin aux ambitions impériales de Napoléon.
+La défaite française à la [[Bataille de Waterloo (18 juin 1815)]], le 18 juin 1815, met définitivement fin aux ambitions impériales de Napoléon.
 
-## 6. Le [[Congrès de Vienne (1814-1815)]] et le [[duché de Parme]] (1814-1816)
+### 6. Le [[Congrès de Vienne (1814-1815)]] et le [[duché de Parme]] (1814-1816)
 
 Après la chute de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]], les grandes puissances européennes se réunissent lors du [[Congrès de Vienne (1814-1815)]], entre 1814 et 1815.
 
@@ -135,7 +137,7 @@ Elle devient ainsi duchesse de Parme, fonction qu'elle exercera jusqu'à sa mort
 
 Le territoire constitue désormais le centre de sa nouvelle vie politique et personnelle.
 
-## 7. Le gouvernement du duché de Parme (1816-1829)
+### 7. Le gouvernement du duché de Parme (1816-1829)
 
 Marie-Louise d'Autriche s'installe durablement dans son nouveau duché et commence à exercer ses responsabilités de souveraine.
 
@@ -163,7 +165,7 @@ Le mariage, longtemps resté secret, est désormais reconnu officiellement.
 
 Cependant, cette période est également marquée par une séparation douloureuse : son fils [[Napoléon François Joseph Charles Bonaparte]] grandit à Vienne, loin de sa mère.
 
-## 8. La mort de Napoléon II (1832)
+### 8. La mort de Napoléon II (1832)
 
 Malgré son installation en Italie, Marie-Louise d'Autriche conserve des liens avec son fils, qui grandit à la cour autrichienne.
 
@@ -181,7 +183,7 @@ Avec lui disparaît l'héritier direct de [[Napoléon Bonaparte (15 août 1769-5
 
 Marie-Louise perd ainsi son seul enfant issu de son premier mariage, celui qui aurait dû assurer la continuité de la dynastie napoléonienne.
 
-## 9. Le second mariage et les difficultés politiques (1829-1834)
+### 9. Le second mariage et les difficultés politiques (1829-1834)
 
 En 1829, [[Adam Albert de Neipperg]] meurt.
 
@@ -197,7 +199,7 @@ Ce dernier joue également un rôle important dans l'administration du duché et
 
 Marie-Louise poursuit son règne dans un contexte politique marqué par les tensions entre les aspirations libérales italiennes et les monarchies conservatrices.
 
-## 10. Les dernières années et la mort (1834-1847)
+### 10. Les dernières années et la mort (1834-1847)
 
 Durant les dernières années de sa vie, Marie-Louise d'Autriche continue de régner sur le duché de Parme.
 

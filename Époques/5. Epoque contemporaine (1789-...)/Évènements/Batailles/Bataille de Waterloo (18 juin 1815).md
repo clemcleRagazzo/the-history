@@ -1,4 +1,9 @@
-# Informations générales
+# Bataille de Waterloo (18 juin 1815)
+
+![[assets/Battle_of_Waterloo_1815.png|700]]
+*La bataille de Waterloo, W. Sadler, 1815*
+
+## Informations générales
 
 - **Date :** 18 juin 1815
 - **Lieu :** Waterloo, dans l'actuelle Belgique, à environ 15 km au sud de Bruxelles.
@@ -15,9 +20,9 @@
 - **Conséquence immédiate :** Abdication définitive de Napoléon et fin de son règne.
 - **Importance historique :** Waterloo marque la fin des guerres napoléoniennes et de l'Empire français.
 
-# Contexte historique
+## Contexte historique
 
-## Le retour de Napoléon : les Cent-Jours (1815)
+### Le retour de Napoléon : les Cent-Jours (1815)
 
 Le **6 avril 1814**, après la défaite de la France face à la Sixième Coalition, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] abdique une première fois.
 
@@ -43,7 +48,7 @@ Cette période de retour au pouvoir est appelée les **Cent-Jours**.
 
 Cependant, les monarchies européennes refusent de reconnaître ce retour. Elles considèrent [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] comme une menace pour l'équilibre politique du continent.
 
-## La [[Septième Coalition]] (1815)
+### La [[Septième Coalition]] (1815)
 
 Dès le retour de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]], les grandes puissances européennes décident de reprendre les armes.
 
@@ -71,9 +76,9 @@ Son objectif est de les battre séparément, avant qu'ils ne puissent réunir le
 
 C'est le début de la **[[Campagne de Belgique]]**, en **1815**.
 
-# Le théâtre des opérations
+## Le théâtre des opérations
 
-## La région de Waterloo
+### La région de Waterloo
 
 Le champ de bataille se situe dans l'actuelle [[Belgique]], au sud de [[Bruxelles]].
 
@@ -97,7 +102,7 @@ La route de Bruxelles traverse le champ de bataille et constitue un axe stratég
 
 Enfin, le terrain est fortement détrempé par les pluies tombées pendant la nuit du 17 au 18 juin. La boue ralentit les déplacements et complique notamment l'utilisation de l'artillerie et de la cavalerie.
 
-## Les commandants des deux armées
+### Les commandants des deux armées
 
 **[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]]**
 
@@ -113,7 +118,7 @@ Maréchal prussien, 72 ans. Il commande l'armée prussienne. Surnommé « Marsch
 
 Il entretient une relation de coopération militaire avec Wellington et s'est engagé à lui apporter son soutien si les Français l'attaquent.
 
-## Les principaux généraux français
+### Les principaux généraux français
 
 - **[[Michel Ney]] :** maréchal de France, il commande une partie importante des forces françaises et joue un rôle central dans les attaques contre le centre allié.
 - **[[Emmanuel de Grouchy]] :** maréchal de France, il reçoit la mission de poursuivre les forces prussiennes après leur défaite à Ligny.
@@ -121,7 +126,7 @@ Il entretient une relation de coopération militaire avec Wellington et s'est en
 - **[[Honoré Charles Reille]] :** général commandant le IIe corps, il mène notamment les attaques contre Hougoumont.
 - **[[Henri-Gatien Bertrand]] :** général et proche collaborateur de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]], il accompagne l'empereur pendant la campagne.
 
-## Les principaux généraux alliés
+### Les principaux généraux alliés
 
 - **[[Arthur Wellesley|Wellington]] :** commandant en chef de l'armée anglo-alliée.
 - **[[Gebhard Leberecht von Blücher]] :** commandant en chef de l'armée prussienne.
@@ -131,9 +136,9 @@ Il entretient une relation de coopération militaire avec Wellington et s'est en
 - **[[Hans Ernst Karl von Zieten]] :** général prussien commandant le Ier corps, qui rejoint progressivement l'aile gauche de Wellington.
 - **[[Carl von Gneisenau]] :** chef d'état-major de Blücher, il participe à l'organisation des mouvements de l'armée prussienne.
 
-# Déroulement de la campagne et de la bataille
+## Déroulement de la campagne et de la bataille
 
-## 1. L'offensive française en Belgique (15 juin 1815)
+### 1. L'offensive française en Belgique (15 juin 1815)
 
 Le **15 juin 1815**, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] franchit la frontière française et pénètre sur le territoire du **Royaume uni des Pays-Bas**, dans les provinces correspondant aujourd'hui à la Belgique. Les historiens l'appelle la [[Campagne de Belgique]].
 
@@ -153,7 +158,7 @@ Il ordonne à ses maréchaux de poursuivre l'offensive.
 
 La campagne entre dans sa phase décisive.
 
-## 2. La [[Bataille des Quatre-Bras]] (16 juin 1815)
+### 2. La [[Bataille des Quatre-Bras]] (16 juin 1815)
 
 Le **16 juin 1815**, le maréchal [[Michel Ney]] reçoit la mission de s'emparer du carrefour des [[Quatre-Bras]].
 
@@ -175,7 +180,7 @@ Le Ier corps de [[Jean-Baptiste Drouet d'Erlon]], qui aurait pu intervenir dans 
 
 Cette confusion prive les Français d'un renfort potentiellement important.
 
-## 3. La [[Bataille de Ligny (16 juin 1815)]] : Napoléon bat les Prussiens (16 juin 1815)
+### 3. La [[Bataille de Ligny (16 juin 1815)]] : Napoléon bat les Prussiens (16 juin 1815)
 
 Pendant que Ney combat aux Quatre-Bras, Napoléon dirige personnellement l'attaque contre l'armée prussienne de [[Gebhard Leberecht von Blücher]].
 
@@ -205,7 +210,7 @@ Malgré ses pertes, elle conserve une partie importante de ses effectifs et parv
 
 Il pense néanmoins avoir suffisamment affaibli les Prussiens pour pouvoir concentrer ses forces contre Wellington.
 
-## 4. La retraite des armées alliées et l'erreur d'appréciation française (17 juin 1815)
+### 4. La retraite des armées alliées et l'erreur d'appréciation française (17 juin 1815)
 
 Après les combats du **16 juin**, [[Arthur Wellesley|Wellington]] décide de se retirer vers le nord.
 
@@ -235,7 +240,7 @@ Pendant la nuit, les pluies rendent le terrain particulièrement difficile.
 
 [[Gebhard Leberecht von Blücher]], de son côté, promet de lui envoyer des renforts.
 
-## 5. Le matin du 18 juin : les deux armées se font face
+### 5. Le matin du 18 juin : les deux armées se font face
 
 Le matin du **18 juin 1815**, les deux armées se préparent à combattre.
 
@@ -257,7 +262,7 @@ Ce délai est important : il réduit le temps dont il dispose pour vaincre Welli
 
 Vers la fin de la matinée, les premiers mouvements offensifs commencent.
 
-## 6. L'attaque contre Hougoumont : une diversion qui devient une bataille majeure (vers 11 h 30)
+### 6. L'attaque contre Hougoumont : une diversion qui devient une bataille majeure (vers 11 h 30)
 
 [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] ordonne au IIe corps de [[Honoré Charles Reille]] d'attaquer la ferme fortifiée de [[Hougoumont]]. **[[Hougoumont]]** est un château-ferme fortifié situé à Braine-l'Alleud, en Belgique, devenu célèbre lors de la **bataille de Waterloo**, le **18 juin 1815**
 
@@ -283,7 +288,7 @@ L'attaque, qui devait initialement détourner l'attention de Wellington, mobilis
 
 [[Hougoumont]] devient ainsi l'un des principaux points de résistance de la bataille.
 
-## 7. L'attaque française contre le centre allié (vers 13 h 30)
+### 7. L'attaque française contre le centre allié (vers 13 h 30)
 
 Pendant que les combats se poursuivent à [[Hougoumont]], [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] ordonne une offensive contre le centre gauche de Wellington.
 
@@ -311,7 +316,7 @@ L'offensive de [[Jean-Baptiste Drouet d'Erlon]] ne permet pas de briser la ligne
 
 Le centre allié tient toujours.
 
-## 8. Les charges de cavalerie du maréchal Ney (après-midi)
+### 8. Les charges de cavalerie du maréchal Ney (après-midi)
 
 L'un des épisodes les plus célèbres de Waterloo concerne les charges répétées de la cavalerie française.
 
@@ -341,7 +346,7 @@ La cavalerie française s'épuise progressivement sans obtenir le résultat atte
 
 Cette décision constitue un épisode particulièrement coûteux pour l'armée française : la cavalerie a été engagée massivement sans soutien d'infanterie suffisant pour exploiter une éventuelle rupture.
 
-## 9. L'arrivée des Prussiens : Napoléon menacé sur son flanc droit (vers 16 h)
+### 9. L'arrivée des Prussiens : Napoléon menacé sur son flanc droit (vers 16 h)
 
 Pendant que les Français poursuivent leurs attaques contre [[Arthur Wellesley|Wellington]], les premières forces prussiennes approchent du champ de bataille.
 
@@ -367,7 +372,7 @@ Wellington, qui subit depuis plusieurs heures les attaques françaises, peut dé
 
 L'armée de [[Gebhard Leberecht von Blücher]] est en train de rejoindre la bataille.
 
-## 10. La chute de La Haye Sainte (vers 18 h)
+### 10. La chute de La Haye Sainte (vers 18 h)
 
 Au centre du champ de bataille, une position demeure particulièrement importante : la ferme de [[La Haye Sainte]].
 
@@ -397,7 +402,7 @@ Il ne peut pas engager immédiatement toutes ses réserves contre [[Arthur Welle
 
 Cette hésitation donne aux Alliés un temps précieux pour renforcer leur ligne.
 
-## 11. Les combats de Plancenoit : les Français résistent aux Prussiens
+### 11. Les combats de Plancenoit : les Français résistent aux Prussiens
 
 Sur le flanc droit français, les combats autour de [[Plancenoit]] deviennent de plus en plus difficiles.
 
@@ -423,7 +428,7 @@ La position française devient de plus en plus difficile à maintenir.
 
 Les combats obligent l'empereur à détourner une partie de ses forces de la bataille principale contre Wellington.
 
-## 12. L'ultime décision : engager la Garde impériale (vers 19 h 30 – 20 h)
+### 12. L'ultime décision : engager la Garde impériale (vers 19 h 30 – 20 h)
 
 La journée avance et [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] comprend que le temps joue désormais contre lui.
 
@@ -461,7 +466,7 @@ La retraite commence à se transformer en déroute.
 
 National Army Museum, London+1
 
-## 13. L'effondrement de l'armée française : la victoire alliée (soirée du 18 juin)
+### 13. L'effondrement de l'armée française : la victoire alliée (soirée du 18 juin)
 
 Après le recul de la Garde impériale, les lignes françaises commencent à se désorganiser.
 
@@ -493,9 +498,9 @@ Après près de neuf heures de combats, Napoléon a perdu son armée et sa derni
 
 La bataille de Waterloo est devenue le symbole de la fin de l'Empire napoléonien.
 
-# Conséquences
+## Conséquences
 
-## La seconde abdication de Napoléon (22 juin 1815)
+### La seconde abdication de Napoléon (22 juin 1815)
 
 Après sa défaite, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] retourne à Paris.
 
@@ -513,7 +518,7 @@ Les dirigeants français doivent donc organiser un nouveau gouvernement.
 
 Les Cent-Jours viennent de prendre fin.
 
-## *La restauration de [[Louis XVIII]]
+### *La restauration de [[Louis XVIII]]
 
 Après la seconde abdication de Napoléon, [[Louis XVIII]] retrouve le trône de France.
 
@@ -525,7 +530,7 @@ La France entre dans une nouvelle période politique appelée la **Seconde Resta
 
 Les autorités royalistes doivent désormais gérer les conséquences de la défaite et négocier avec les puissances victorieuses.
 
-## La seconde paix de Paris (20 novembre 1815)
+### La seconde paix de Paris (20 novembre 1815)
 
 La défaite de Waterloo entraîne une nouvelle occupation militaire de la France.
 
@@ -544,9 +549,9 @@ La France doit notamment :
 
 Cette paix marque la fin de la période des guerres napoléoniennes.
 
-## Une bataille devenue mythique
+### Une bataille devenue mythique
 
-### La fin du génie militaire napoléonien ?
+#### La fin du génie militaire napoléonien ?
 
 Waterloo occupe une place particulière dans l'histoire militaire.
 
@@ -564,7 +569,7 @@ Mais à Waterloo, plusieurs éléments se retournent contre lui.
 
 Waterloo démontre qu'une victoire militaire ne dépend pas uniquement de la qualité d'un général ou de la valeur de ses soldats, mais également de la coordination des armées et de leur capacité à exploiter les situations.
 
-### Le mythe de la défaite inévitable
+#### Le mythe de la défaite inévitable
 
 Waterloo a souvent été présenté comme une bataille où Napoléon était condamné à perdre.
 
@@ -578,7 +583,7 @@ La possibilité d'une victoire française existait encore, mais elle dépendait 
 
 L'intervention de Blücher a finalement bouleversé l'équilibre de la bataille.
 
-## Le rôle de Wellington et de Blücher
+### Le rôle de Wellington et de Blücher
 
 ###### Commandant britannique
 
@@ -594,7 +599,7 @@ Leur coopération est essentielle.
 
 Sans cette coordination, l'issue de Waterloo aurait pu être différente.
 
-### **Une bataille qui clôt les guerres napoléoniennes**
+#### **Une bataille qui clôt les guerres napoléoniennes**
 
 Waterloo est souvent considérée comme la dernière grande bataille des guerres napoléoniennes.
 
@@ -606,7 +611,7 @@ Le nom de Waterloo devient progressivement synonyme de défaite définitive.
 
 Il entre même dans le langage courant pour désigner un échec particulièrement important.
 
-## **Chronologie récapitulative**
+### **Chronologie récapitulative**
 
 |Date|Événement|
 |---|---|

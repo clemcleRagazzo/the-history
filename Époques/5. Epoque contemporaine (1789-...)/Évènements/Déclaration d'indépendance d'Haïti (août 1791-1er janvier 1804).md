@@ -1,4 +1,6 @@
-# Informations générales
+# Déclaration d'indépendance d'Haïti (août 1791-1er janvier 1804)
+
+## Informations générales
 
 - **Nom de l'événement :** [[Révolution haïtienne]]
 - **Événement final :** Déclaration d'indépendance d'Haïti
@@ -13,7 +15,7 @@
 - **Principaux adversaires européens :** France, Royaume-Uni et Espagne, selon les périodes du conflit.
 - **Résultat :** Victoire des insurgés et fondation de l'État indépendant d'Haïti.
 
-## Contexte : [[Saint-Domingue]], la colonie la plus riche de France
+### Contexte : [[Saint-Domingue]], la colonie la plus riche de France
 
 Au XVIIIe siècle, [[Saint-Domingue]] est une colonie française située dans la partie occidentale de l'île d'[[Hispaniola]], dans les Caraïbes.
 
@@ -37,11 +39,11 @@ La société coloniale est profondément divisée :
 
 La société est donc traversée par des tensions économiques, politiques et raciales considérables.
 
-## Les dirigeants et souverains de cette période
+### Les dirigeants et souverains de cette période
 
 La Révolution haïtienne se déroule pendant une période de bouleversements politiques en France.
 
-### En France
+#### En France
 
 **[[Louis XVI]] (1754 – 1793)**
 
@@ -70,7 +72,7 @@ La Révolution haïtienne se déroule pendant une période de bouleversements po
 - Le rétablissement de l'esclavage dans plusieurs colonies françaises en 1802 renforce la méfiance des révolutionnaires haïtiens.
 - Devient empereur des Français en mai 1804, après l'indépendance d'Haïti.
 
-### En Espagne
+#### En Espagne
 
 **[[Charles IV d'Espagne]] (1748 – 1819)**
 
@@ -78,7 +80,7 @@ La Révolution haïtienne se déroule pendant une période de bouleversements po
 - Son royaume possède la partie orientale d'Hispaniola, appelée [[Saint-Domingue espagnol]], correspondant aujourd'hui à la République dominicaine.
 - L'Espagne intervient dans le conflit contre la France avant de signer la paix avec elle.
 
-### Au Royaume-Uni
+#### Au Royaume-Uni
 
 **[[George III d'Angleterre]] (1738 – 1820)**
 
@@ -88,11 +90,11 @@ La Révolution haïtienne se déroule pendant une période de bouleversements po
 
 ---
 
-# Chronologie de la Révolution haïtienne
+## Chronologie de la Révolution haïtienne
 
-## 1. Le début de la révolte (1791)
+### 1. Le début de la révolte (1791)
 
-### Août 1791 – Le rassemblement du Bois Caïman
+#### Août 1791 – Le rassemblement du Bois Caïman
 
 Le [[Bois Caïman]] est associé à une réunion clandestine organisée dans la nuit du 14 au 15 août 1791, dans le nord de Saint-Domingue.
 
@@ -107,7 +109,7 @@ La réunion devient un symbole fondateur de la révolution haïtienne.
 
 Il faut toutefois noter que les détails précis de cette cérémonie sont discutés par les historiens, les sources contemporaines étant limitées.
 
-### 22 au 23 août 1791 – Le grand soulèvement du Nord
+#### 22 au 23 août 1791 – Le grand soulèvement du Nord
 
 Quelques jours après le rassemblement du Bois Caïman, une insurrection massive éclate dans la plaine du Nord.
 
@@ -126,7 +128,7 @@ Les autorités françaises sont incapables de reprendre immédiatement le contr�
 - [[Georges Biassou]]
 - [[Toussaint Louverture]], qui rejoint progressivement le mouvement révolutionnaire.
 
-### 1791 – 1792 : extension de la révolte
+#### 1791 – 1792 : extension de la révolte
 
 La révolution prend rapidement une dimension politique et militaire.
 
@@ -141,7 +143,7 @@ La colonie est désormais plongée dans une guerre opposant plusieurs groupes :
 - Les libres de couleur.
 - Les insurgés réduits en esclavage.
 
-### 22 mars 1792 – Combat de la Croix-des-Bouquets
+#### 22 mars 1792 – Combat de la Croix-des-Bouquets
 
 Les tensions entre les libres de couleur et les autorités coloniales débouchent sur des affrontements armés.
 
@@ -149,9 +151,9 @@ La région de [[Croix-des-Bouquets]], dans l'actuelle Haïti, devient l'un des p
 
 Les affrontements illustrent la complexité de la révolution : la lutte contre les discriminations raciales, la lutte contre l'esclavage et les rivalités entre groupes sociaux se mêlent.
 
-## 2. La guerre internationale et l'abolition de l'esclavage (1793 – 1794)
+### 2. La guerre internationale et l'abolition de l'esclavage (1793 – 1794)
 
-### 1793 – Intervention britannique et espagnole
+#### 1793 – Intervention britannique et espagnole
 
 La situation devient internationale.
 
@@ -163,13 +165,13 @@ Les Espagnols soutiennent notamment certains chefs insurgés de Saint-Domingue, 
 
 La guerre oppose désormais plusieurs puissances européennes et différents groupes révolutionnaires.
 
-### Août 1793 – Proclamation de l'abolition de l'esclavage à Saint-Domingue
+#### Août 1793 – Proclamation de l'abolition de l'esclavage à Saint-Domingue
 
 Le commissaire civil français [[Léger-Félicité Sonthonax]] proclame l'abolition de l'esclavage dans le Nord de Saint-Domingue en août 1793.
 
 Cette décision intervient dans un contexte militaire : les autorités françaises cherchent notamment à obtenir le soutien des populations insurgées face aux menaces espagnoles et britanniques.
 
-### 4 février 1794 – Abolition de l'esclavage par la Convention nationale
+#### 4 février 1794 – Abolition de l'esclavage par la Convention nationale
 
 La [[Convention nationale]] vote l'abolition de l'esclavage dans toutes les colonies françaises.
 
@@ -181,9 +183,9 @@ Toussaint Louverture, qui combat alors aux côtés des Espagnols, finit par rejo
 
 Il devient progressivement l'un des chefs militaires les plus puissants de Saint-Domingue.
 
-## 3. L'ascension de [[Toussaint Louverture]] (1794 – 1801)
+### 3. L'ascension de [[Toussaint Louverture]] (1794 – 1801)
 
-### 1794 – 1798 : guerre contre les Britanniques
+#### 1794 – 1798 : guerre contre les Britanniques
 
 Toussaint Louverture développe une armée disciplinée et devient un chef militaire incontournable.
 
@@ -195,7 +197,7 @@ Les Britanniques finissent par évacuer Saint-Domingue en 1798.
 
 Cette victoire renforce considérablement le pouvoir de Toussaint.
 
-### 1799 – 1800 : la guerre du Sud
+#### 1799 – 1800 : la guerre du Sud
 
 Toussaint Louverture entre ensuite en conflit avec [[André Rigaud]], un autre chef militaire important, qui dirige les forces des libres de couleur dans le Sud.
 
@@ -205,7 +207,7 @@ Elle prend fin en 1800 avec la victoire des forces de Toussaint Louverture.
 
 Le pouvoir de ce dernier s'étend alors à presque toute la colonie.
 
-### 1801 – La Constitution de [[Saint-Domingue]]
+#### 1801 – La Constitution de [[Saint-Domingue]]
 
 En 1801, Toussaint Louverture fait adopter une constitution pour Saint-Domingue.
 
@@ -222,9 +224,9 @@ Cette situation inquiète Napoléon Bonaparte, qui souhaite rétablir le contrô
 
 ---
 
-## 4. L'expédition française de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] (1802)
+### 4. L'expédition française de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] (1802)
 
-### Janvier – février 1802 : arrivée de l'expédition Leclerc
+#### Janvier – février 1802 : arrivée de l'expédition Leclerc
 
 Napoléon Bonaparte décide d'envoyer une importante armée à Saint-Domingue.
 
@@ -236,13 +238,13 @@ L'expédition comprend plusieurs dizaines de milliers de soldats, envoyés progr
 
 Les révolutionnaires comprennent rapidement que cette intervention menace leur autonomie et potentiellement l'abolition de l'esclavage.
 
-### 23 février 1802 – Bataille de la Ravine-à-Couleuvres
+#### 23 février 1802 – Bataille de la Ravine-à-Couleuvres
 
 Les forces françaises finissent par prendre l'avantage et les troupes de Toussaint doivent reculer.
 
 Cette bataille marque une étape importante de l'expédition française.
 
-### Février – mars 1802 – Bataille de Plaisance
+#### Février – mars 1802 – Bataille de Plaisance
 
 De nouveaux affrontements se déroulent dans la région de [[Plaisance]], dans le nord d'Haïti.
 
@@ -250,7 +252,7 @@ Les forces françaises poursuivent leur progression face aux troupes révolution
 
 La supériorité numérique et matérielle de l'expédition met les insurgés sous pression.
 
-### 4 au 24 mars 1802 – Siège de la Crête-à-Pierrot
+#### 4 au 24 mars 1802 – Siège de la Crête-à-Pierrot
 
 La [[Bataille de la Crête-à-Pierrot]] constitue l'un des épisodes militaires les plus importants de la guerre.
 
@@ -266,7 +268,7 @@ Le siège se termine par l'évacuation du fort par les révolutionnaires.
 
 Cette bataille devient un symbole majeur de la résistance haïtienne face à l'expédition napoléonienne.
 
-### Mai – juin 1802 : arrestation de [[Toussaint Louverture]]
+#### Mai – juin 1802 : arrestation de [[Toussaint Louverture]]
 
 Après plusieurs revers militaires et négociations, Toussaint Louverture accepte de se retirer de la vie militaire.
 
@@ -280,7 +282,7 @@ Sa disparition ne met pourtant pas fin à la révolution.
 
 Au contraire, elle renforce la détermination des chefs révolutionnaires à poursuivre le combat.
 
-### Novembre 1802 – Mort de [[Charles Leclerc]]
+#### Novembre 1802 – Mort de [[Charles Leclerc]]
 
 Le général [[Charles Leclerc]] meurt de la fièvre jaune le 2 novembre 1802.
 
@@ -292,7 +294,7 @@ Les méthodes employées par les forces françaises renforcent la résistance et
 
 ---
 
-## 5. La guerre d'indépendance (1802 – 1803)
+### 5. La guerre d'indépendance (1802 – 1803)
 
 Après l'arrestation de Toussaint Louverture, les chefs révolutionnaires comprennent que la France représente une menace directe pour la liberté obtenue depuis 1794.
 
@@ -300,7 +302,7 @@ Les rumeurs et les décisions françaises concernant le rétablissement de l'esc
 
 Les anciens généraux de Toussaint se regroupent progressivement autour de [[Jean-Jacques Dessalines]].
 
-### Les principaux chefs révolutionnaires
+#### Les principaux chefs révolutionnaires
 
 **[[Jean-Jacques Dessalines]] (1758 – 1806)**
 
@@ -332,7 +334,7 @@ Les anciens généraux de Toussaint se regroupent progressivement autour de [[Je
 - Devient célèbre pour son courage lors de la bataille de Vertières.
 - Son rôle est particulièrement associé à l'assaut contre les positions françaises.
 
-### Octobre 1803 – Siège de Port-au-Prince
+#### Octobre 1803 – Siège de Port-au-Prince
 
 Les forces révolutionnaires intensifient leur offensive contre les positions françaises.
 
@@ -342,7 +344,7 @@ Les forces françaises perdent le contrôle de plusieurs territoires et de nombr
 
 La pression militaire des révolutionnaires s'accentue.
 
-### 18 novembre 1803 – Bataille de Vertières
+#### 18 novembre 1803 – Bataille de Vertières
 
 Elle se déroule près du [[Cap-Haïtien]], dans le nord de l'actuelle Haïti.
 
@@ -367,7 +369,7 @@ Cette victoire précipite l'effondrement du dispositif militaire français dans 
 
 Vertières constitue le dernier grand affrontement décisif avant la proclamation de l'indépendance.
 
-### Décembre 1803 – Capitulation française
+#### Décembre 1803 – Capitulation française
 
 Après la défaite de Vertières, les forces françaises ne sont plus en mesure de conserver leur domination sur Saint-Domingue.
 
@@ -381,7 +383,7 @@ La victoire militaire des révolutionnaires permet désormais la création d'un 
 
 ---
 
-# 6. 1er janvier 1804 – Déclaration d'indépendance d'Haïti
+## 6. 1er janvier 1804 – Déclaration d'indépendance d'Haïti
 
 La déclaration est lue publiquement et marque la naissance d'[[Haïti]].
 
@@ -391,7 +393,7 @@ Cette proclamation met officiellement fin à la domination coloniale française.
 
 Elle constitue l'aboutissement de treize années de révolution et de guerre.
 
-### Les conséquences immédiates
+#### Les conséquences immédiates
 
 - L'esclavage est définitivement rejeté dans le nouvel État.
 - La France perd sa colonie de [[Saint-Domingue]].
@@ -399,7 +401,7 @@ Elle constitue l'aboutissement de treize années de révolution et de guerre.
 - [[Jean-Jacques Dessalines]] devient gouverneur général du nouvel État.
 - La victoire haïtienne provoque une onde de choc dans les sociétés esclavagistes du monde atlantique.
 
-### Une indépendance historique
+#### Une indépendance historique
 
 Haïti devient :
 
@@ -412,7 +414,7 @@ Cette victoire constitue un événement majeur dans l'histoire de l'abolition de
 
 ---
 
-# Les principales batailles à retenir
+## Les principales batailles à retenir
 
 | Date             | Bataille ou événement                  | Résultat                                    |
 | ---------------- | -------------------------------------- | ------------------------------------------- |
@@ -429,9 +431,9 @@ Cette victoire constitue un événement majeur dans l'histoire de l'abolition de
 
 ---
 
-# Les conséquences historiques
+## Les conséquences historiques
 
-## La naissance d'Haïti
+### La naissance d'Haïti
 
 La révolution aboutit à la création d'un nouvel État indépendant.
 
@@ -443,7 +445,7 @@ En 1825, sous le règne de [[Charles X]], la France impose à Haïti une ordonna
 
 Cette dette, accompagnée de ses emprunts et intérêts, pèse lourdement sur l'économie haïtienne pendant des générations.
 
-## L'impact sur le monde
+### L'impact sur le monde
 
 La révolution haïtienne représente un précédent historique majeur.
 
@@ -457,7 +459,7 @@ Elle influence les débats sur :
 - L'indépendance des peuples.
 - Les rapports de force entre puissances européennes et sociétés colonisées.
 
-## Les conséquences pour la France
+### Les conséquences pour la France
 
 La France perd l'une de ses colonies les plus rentables.
 
@@ -469,7 +471,7 @@ Il ne faut toutefois pas considérer que la révolution haïtienne est l'unique 
 
 ---
 
-# Après l'indépendance : les premiers dirigeants d'Haïti
+## Après l'indépendance : les premiers dirigeants d'Haïti
 
 La proclamation de 1804 ne marque pas la fin de l'histoire révolutionnaire.
 

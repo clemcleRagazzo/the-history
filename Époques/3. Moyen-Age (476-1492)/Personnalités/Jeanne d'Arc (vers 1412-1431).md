@@ -1,4 +1,12 @@
-# **Informations générales**
+# Jeanne d'Arc (vers 1412-1431)
+
+![[assets/Joan_of_Arc_miniature_graded.jpg|300]]
+*Jeanne d'Arc, miniature de la seconde moitié du XVe siècle*
+
+![[assets/Vigiles_du_roi_Charles_VII_05.jpg|500]]
+*Le siège de Paris de 1429, Les Vigiles de Charles VII, vers 1484*
+
+## Informations générales
 
 - **Nom complet :** Jeanne d'Arc
 - **Nom de naissance :** Jehanne
@@ -20,9 +28,9 @@
 
 Jeanne d'Arc naît pendant la [[Guerre de Cent Ans (1337-1453)]], un long conflit opposant principalement les royaumes de [[France]] et d'[[Angleterre]] pour la succession au trône de France et la domination de territoires français. Le royaume est alors profondément divisé : les Anglais occupent une partie importante du territoire, tandis que les Bourguignons, alliés des Anglais, s'opposent aux partisans du dauphin [[Charles VII (1403-1461)]]. La légitimité de ce dernier est contestée, notamment depuis le [[Traité de Troyes (1420)]]. Dans ce contexte de crise militaire et politique, Jeanne d'Arc va devenir l'une des figures centrales du redressement français.
 
-# Biographie
+## Biographie
 
-## 1. Jeunesse et premières visions (vers 1412-1428)
+### 1. Jeunesse et premières visions (vers 1412-1428)
 
 Jeanne d'Arc naît vers **1412** à [[Domrémy]], un village situé en Lorraine, dans une région frontalière du [[royaume de France]]. Elle appartient à une famille de paysans relativement aisée. Son père, Jacques d'Arc, possède des terres et exerce des responsabilités locales, tandis que sa mère, Isabelle Romée, l'élève dans la tradition catholique.
 
@@ -38,7 +46,7 @@ En **1428**, elle se rend à plusieurs reprises auprès de [[Robert de Baudricou
 
 La situation militaire se détériore parallèlement. Les Anglais assiègent [[Orléans]], une ville stratégique située sur la [[Loire]]. Sa chute pourrait faciliter leur progression vers le sud du royaume.
 
-## 2. La rencontre avec [[Charles VII (1403-1461)]] et le départ vers Orléans (1429)
+### 2. La rencontre avec [[Charles VII (1403-1461)]] et le départ vers Orléans (1429)
 
 En **février 1429**, Jeanne d'Arc parvient finalement à convaincre [[Robert de Baudricourt]] de lui fournir une escorte.
 
@@ -64,7 +72,7 @@ Cette victoire constitue un tournant majeur dans la guerre. Elle redonne confian
 
 Cité Royale de Loches+2
 
-## 3. Les victoires militaires et le sacre de [[Charles VII (1403-1461)]] (1429)
+### 3. Les victoires militaires et le sacre de [[Charles VII (1403-1461)]] (1429)
 
 Après la libération d'[[Orléans]], Jeanne souhaite poursuivre l'offensive afin de repousser les Anglais et de permettre le sacre du dauphin.
 
@@ -87,7 +95,7 @@ Le sacre renforce considérablement la légitimité de [[Charles VII (1403-1461)
 
 Jeanne devient alors une personnalité incontournable de la cour royale. Elle continue cependant de souhaiter la poursuite de la guerre afin de libérer les territoires encore occupés.
 
-## 4. L'échec devant Paris et les difficultés politiques (1429-1430)
+### 4. L'échec devant Paris et les difficultés politiques (1429-1430)
 
 Après le sacre de [[Charles VII (1403-1461)]], Jeanne souhaite reprendre [[Paris]], alors contrôlée par les Anglo-Bourguignons.
 
@@ -109,7 +117,7 @@ Cette capture constitue un événement majeur pour le camp anglais. Jeanne repr�
 
 Elle est d'abord détenue dans plusieurs forteresses avant d'être remise aux Anglais contre une importante somme d'argent.
 
-## 5. Le procès et la condamnation à mort (1430-1431)
+### 5. Le procès et la condamnation à mort (1430-1431)
 
 Après sa capture, Jeanne d'Arc est transférée à [[Rouen]], ville qui constitue alors l'un des principaux centres du pouvoir anglais en France.
 
@@ -135,7 +143,7 @@ Le **30 mai 1431**, Jeanne d'Arc est brûlée vive sur la place du Vieux-Marché
 
 Elle meurt à environ dix-neuf ans. Ses cendres sont ensuite dispersées dans la [[Seine]] afin d'empêcher la conservation de reliques.
 
-## 6. Le procès en réhabilitation (1450-1456)
+### 6. Le procès en réhabilitation (1450-1456)
 
 La mort de Jeanne d'Arc ne met pas fin à son influence sur l'histoire du royaume de France.
 
@@ -155,7 +163,7 @@ Jeanne est officiellement réhabilitée. Le procès initial est reconnu comme ir
 
 Cette décision intervient environ vingt-cinq ans après son exécution.
 
-## 7. Béatification, canonisation et héritage historique (1869-1922)
+### 7. Béatification, canonisation et héritage historique (1869-1922)
 
 Plusieurs siècles après sa mort, Jeanne d'Arc devient progressivement une figure majeure de l'histoire et de l'identité nationale françaises.
 

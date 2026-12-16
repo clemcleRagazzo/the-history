@@ -1,4 +1,6 @@
-# Informations générales
+# Francisco Pizarro (1478-26 juin 1541)
+
+## Informations générales
 
 - **Nom complet :** Francisco Pizarro González
 - **Nom usuel :** Francisco Pizarro
@@ -29,9 +31,9 @@ Son parcours est également marqué par de violentes rivalités avec d'autres co
 
 Il est assassiné en **1541** par des partisans de la famille de [[Diego de Almagro]].
 
-## Biographie
+### Biographie
 
-## 1. Jeunesse et origines en Espagne (vers 1478-1502)
+### 1. Jeunesse et origines en Espagne (vers 1478-1502)
 
 Francisco Pizarro naît vers **1478** à [[Trujillo]], en Estrémadure, dans le [[royaume de Castille]]. Il est le fils naturel de [[Gonzalo Pizarro Rodríguez de Aguilar]], un militaire issu de la petite noblesse, et de [[Francisca González Mateos]], une femme d'origine modeste.
 
@@ -45,7 +47,7 @@ Attiré par les perspectives de fortune offertes par les expéditions espagnoles
 
 Pizarro décide ainsi de rejoindre les expéditions espagnoles vers les Amériques.
 
-## 2. Départ pour les Amériques et premières expéditions (1502-1513)
+### 2. Départ pour les Amériques et premières expéditions (1502-1513)
 
 En **1502**, Francisco Pizarro quitte l'[[Espagne]] et rejoint l'expédition de [[Nicolás de Ovando]], gouverneur d'[[Hispaniola]], dans les Caraïbes.
 
@@ -65,7 +67,7 @@ Cette découverte ouvre de nouvelles perspectives d'exploration vers les territo
 
 Pizarro reste ensuite installé dans la région de Panama, où il acquiert progressivement de l'expérience et des responsabilités dans les entreprises coloniales espagnoles.
 
-## 3. Installation à Panama et projet de conquête du Pérou (1513-1524)
+### 3. Installation à Panama et projet de conquête du Pérou (1513-1524)
 
 Après les premières explorations, Francisco Pizarro s'établit durablement à [[Panama]]. Il y obtient des terres et participe à l'administration de la colonie.
 
@@ -86,7 +88,7 @@ Le projet consiste à explorer les territoires méridionaux, à identifier les r
 
 Les trois hommes obtiennent le soutien financier de [[Gaspar de Espinosa]] et l'autorisation du gouverneur [[Pedrarias Dávila]].
 
-## 4. Les premières expéditions vers le Pérou (1524-1528)
+### 4. Les premières expéditions vers le Pérou (1524-1528)
 
 En **novembre 1524**, Francisco Pizarro quitte [[Panama]] à la tête de sa première expédition.
 
@@ -108,7 +110,7 @@ Pizarro décide de poursuivre les reconnaissances malgré les difficultés. Il a
 
 En **1528**, il retourne en Espagne afin de solliciter directement l'autorisation royale de conquérir ces régions.
 
-## 5. Reconnaissance royale et préparation de la conquête (1528-1531)
+### 5. Reconnaissance royale et préparation de la conquête (1528-1531)
 
 En **1528**, Francisco Pizarro arrive en Espagne pour présenter son projet au roi [[Charles Ier d'Espagne]], également connu sous le nom de Charles Quint.
 
@@ -132,7 +134,7 @@ Il recrute des soldats et fait appel à plusieurs membres de sa famille, notamme
 
 Le **20 janvier 1531**, il quitte Panama pour entreprendre sa troisième expédition vers les territoires incas.
 
-## 6. Arrivée dans l'[[Empire inca]] et capture d'[[Atahualpa]] (1531-1533)
+### 6. Arrivée dans l'[[Empire inca]] et capture d'[[Atahualpa]] (1531-1533)
 
 En **1531**, Francisco Pizarro débarque sur les côtes du nord de l'Amérique du Sud avec une petite troupe d'environ 180 hommes et une trentaine de chevaux.
 
@@ -180,7 +182,7 @@ En **1533**, [[Atahualpa]] est jugé par les Espagnols et condamné à mort. Il 
 
 Sa mort prive l'[[Empire inca]] de son souverain et facilite la progression espagnole vers sa capitale.
 
-## 7. Prise de Cuzco et chute du pouvoir impérial (1533-1535)
+### 7. Prise de Cuzco et chute du pouvoir impérial (1533-1535)
 
 Après la mort d'[[Atahualpa]], Francisco Pizarro poursuit sa progression vers le sud.
 
@@ -210,7 +212,7 @@ Le **18 janvier 1535**, il fonde la ville de [[Lima]], qu'il nomme initialement 
 
 Cette nouvelle ville devient progressivement le principal centre politique de la domination espagnole au Pérou.
 
-## 8. Rivalité avec Diego de Almagro et guerres civiles espagnoles (1535-1538)
+### 8. Rivalité avec Diego de Almagro et guerres civiles espagnoles (1535-1538)
 
 La conquête du Pérou entraîne une accumulation considérable de richesses et de territoires entre les mains des conquistadors.
 
@@ -238,7 +240,7 @@ Sa mort ne met cependant pas définitivement fin aux rivalités entre les deux f
 
 Le fils de Diego de Almagro, [[Diego de Almagro le Jeune]], entend venger son père et conteste toujours le pouvoir de Pizarro.
 
-## 9. Administration de la Nouvelle-Castille et dernières années (1538-1541)
+### 9. Administration de la Nouvelle-Castille et dernières années (1538-1541)
 
 Après la mort de [[Diego de Almagro]], Francisco Pizarro consolide son autorité sur les territoires conquis.
 
@@ -266,7 +268,7 @@ Francisco Pizarro meurt à l'âge d'environ 63 ans.
 
 Son assassinat provoque une nouvelle période de troubles politiques et militaires dans les territoires espagnols d'Amérique du Sud.
 
-## 10. Héritage historique et conséquences de la conquête
+### 10. Héritage historique et conséquences de la conquête
 
 La conquête menée par Francisco Pizarro constitue un tournant majeur dans l'histoire de l'Amérique du Sud.
 

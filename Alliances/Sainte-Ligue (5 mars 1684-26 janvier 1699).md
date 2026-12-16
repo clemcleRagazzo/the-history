@@ -1,4 +1,6 @@
-# Informations générales
+# Sainte-Ligue (5 mars 1684-26 janvier 1699)
+
+## Informations générales
 
 - Nom complet : Sainte Ligue de 1684
 - Nom latin : Sacra Liga
@@ -29,9 +31,9 @@ Son objectif est de profiter de l'échec ottoman devant Vienne en **1683** pour 
 
 La coalition joue un rôle déterminant dans la [[Grande Guerre turque (1683-1699)]], qui se termine par une importante défaite territoriale de l'Empire ottoman.
 
-# Contexte historique
+## Contexte historique
 
-## 1. L'expansion de l'Empire ottoman en Europe
+### 1. L'expansion de l'Empire ottoman en Europe
 
 Depuis plusieurs siècles, l'[[Empire ottoman]] constitue une puissance majeure en Méditerranée orientale et en Europe du Sud-Est.
 
@@ -51,7 +53,7 @@ Au XVIIe siècle, les tensions persistent malgré plusieurs périodes de paix.
 
 L'Empire ottoman cherche à renforcer son influence en Hongrie et à repousser les possessions des Habsbourg.
 
-## 2. Le siège de Vienne (1683)
+### 2. Le siège de Vienne (1683)
 
 En **1683**, l'Empire ottoman lance une importante campagne militaire contre Vienne, capitale des possessions autrichiennes des Habsbourg.
 
@@ -69,7 +71,7 @@ Cette victoire met fin au siège de Vienne et constitue un tournant majeur dans 
 
 La défaite ottomane ouvre la possibilité d'une contre-offensive chrétienne en Europe centrale.
 
-# 3. La création de la Sainte Ligue
+## 3. La création de la Sainte Ligue
 
 Après la victoire de Vienne, le pape [[Innocent XI]] souhaite profiter de la situation pour organiser une offensive commune contre l'Empire ottoman.
 
@@ -87,9 +89,9 @@ Les membres s'engagent à mener une guerre commune contre les Ottomans et à ne 
 
 La Sainte Ligue devient ainsi l'instrument diplomatique et militaire de la contre-offensive européenne contre l'Empire ottoman.
 
-# Les membres de la Sainte Ligue
+## Les membres de la Sainte Ligue
 
-## Le Saint-Empire romain germanique
+### Le Saint-Empire romain germanique
 
 Le [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] constitue l'un des principaux membres de la coalition.
 
@@ -101,7 +103,7 @@ L'armée impériale joue un rôle essentiel dans les campagnes de reconquête en
 
 Parmi ses principaux commandants figure [[Charles V de Lorraine]], qui participe notamment à la [[libération de Buda]].
 
-## La République des Deux Nations
+### La République des Deux Nations
 
 La [[République des Deux Nations]] rassemble le royaume de Pologne et le grand-duché de Lituanie.
 
@@ -111,7 +113,7 @@ La Pologne participe à la coalition afin de limiter l'expansion ottomane et de 
 
 Elle engage des troupes dans les campagnes militaires contre les Ottomans, notamment en Moldavie.
 
-## La République de Venise
+### La République de Venise
 
 La [[République de Venise]] rejoint la coalition afin de reprendre les territoires perdus face aux Ottomans.
 
@@ -121,7 +123,7 @@ Son objectif est notamment de reconquérir la [[Morée]], correspondant principa
 
 Sa flotte joue un rôle essentiel dans les opérations navales de la coalition.
 
-## Le Tsarat de Russie
+### Le Tsarat de Russie
 
 Le [[Tsarat de Russie]] rejoint officiellement la Sainte Ligue en **1686**, sous la régence de [[Sophie Alexeïevna de Russie]].
 
@@ -131,7 +133,7 @@ Son entrée dans la coalition est également liée à un accord diplomatique ave
 
 Elle participe ensuite aux campagnes contre les Ottomans en Europe orientale.
 
-# La [[Grande Guerre turque (1683-1699)]]
+## La [[Grande Guerre turque (1683-1699)]]
 
 La Sainte Ligue constitue le principal cadre de coopération entre les puissances chrétiennes engagées dans la Grande Guerre turque.
 
@@ -146,7 +148,7 @@ Il se déroule sur plusieurs fronts :
 
 La coalition remporte progressivement plusieurs succès militaires importants.
 
-# La reconquête de Buda (1686)
+## La reconquête de Buda (1686)
 
 La ville de Buda constitue un objectif stratégique majeur pour les Habsbourg.
 
@@ -160,7 +162,7 @@ Après plusieurs mois de combats, Buda est reprise le **2 septembre 1686**.
 
 Cette victoire constitue un événement majeur de la reconquête de la Hongrie et marque un recul important de la présence ottomane en Europe centrale.
 
-# La [[bataille de Mohács (12 août 1687)]]
+## La [[bataille de Mohács (12 août 1687)]]
 
 En **1687**, les armées impériales poursuivent leur progression en Hongrie.
 
@@ -172,7 +174,7 @@ Elle permet notamment de consolider leur contrôle sur une grande partie de la H
 
 En **1687**, la Diète hongroise reconnaît également le principe de l'hérédité masculine de la couronne de Hongrie au sein de la maison de Habsbourg.
 
-# La conquête de la Morée par Venise
+## La conquête de la Morée par Venise
 
 Pendant que les Habsbourg progressent en Europe centrale, Venise mène ses propres campagnes contre l'Empire ottoman.
 
@@ -186,7 +188,7 @@ La campagne permet à Venise de conquérir une grande partie de la [[Morée]].
 
 Cette expansion renforce temporairement la présence vénitienne en Méditerranée orientale.
 
-# La [[bataille de Zenta (1697)]]
+## La [[bataille de Zenta (1697)]]
 
 À partir des années 1690, les armées impériales poursuivent leurs campagnes dans les Balkans.
 
@@ -198,7 +200,7 @@ Les Habsbourg disposent désormais d'un avantage important dans les négociation
 
 La bataille de Zenta constitue l'un des principaux succès militaires de la Sainte Ligue.
 
-# Le [[traité de Karlowitz (26 janvier 1699)]]
+## Le [[traité de Karlowitz (26 janvier 1699)]]
 
 Après plusieurs années de guerre, les différents belligérants cherchent à mettre fin au conflit.
 
@@ -219,7 +221,7 @@ La Russie conclut séparément une trêve avec les Ottomans en **1699**, avant d
 
 Le [[traité de Karlowitz (26 janvier 1699)]] marque la fin de la Grande Guerre turque et confirme le recul de la puissance ottomane en Europe centrale.
 
-# Résumé
+## Résumé
 
 La Sainte Ligue de 1684 est une coalition militaire et diplomatique organisée sous l'impulsion du pape [[Innocent XI]] pour lutter contre l'expansion de l'[[Empire ottoman]].
 
@@ -233,7 +235,7 @@ Le [[traité de Karlowitz (26 janvier 1699)]], signé le **26 janvier 1699**, me
 
 La Sainte Ligue contribue ainsi à modifier durablement l'équilibre des puissances en Europe centrale et dans les Balkans.
 
-# Conséquences
+## Conséquences
 
 - Recul de l'Empire ottoman : les Ottomans perdent une grande partie de leurs possessions en Europe centrale.
 - Renforcement des Habsbourg : la maison de Habsbourg étend considérablement son influence en Hongrie et en Transylvanie.

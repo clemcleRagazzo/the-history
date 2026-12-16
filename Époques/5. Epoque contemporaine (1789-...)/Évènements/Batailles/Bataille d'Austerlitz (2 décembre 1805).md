@@ -1,4 +1,9 @@
-# Informations générales
+# Bataille d'Austerlitz (2 décembre 1805)
+
+![[assets/La_bataille_d'Austerlitz._2_decembre_1805_(François_Gérard).jpg|700]]
+*La bataille d'Austerlitz, F. Gérard, 1810*
+
+## Informations générales
 - **Date :** 2 décembre 1805 (11 frimaire an XIV selon le calendrier républicain)
 - **Lieu :** Plateau de Pratzen, près d'Austerlitz, dans l'actuelle République tchèque (aujourd'hui Slavkov u Brna)
 - **Belligérants :** Empire français contre Empire d'Autriche et Empire russe
@@ -17,9 +22,9 @@
 
 ----
 
-# Contexte historique
+## Contexte historique
 
-## La naissance de l'Empire français (1804)
+### La naissance de l'Empire français (1804)
 
 Le **18 mai 1804**, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] devient officiellement empereur des Français sous le nom de Napoléon Bonaparte|Napoléon Ier. Après plusieurs années de pouvoir en tant que Premier consul, il transforme la République française en Empire.
 
@@ -33,7 +38,7 @@ La méfiance est d'autant plus importante que la [[Révolution française (1789-
 
 [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]], quant à lui, entend consolider les conquêtes françaises et organiser l'Europe autour de son Empire.
 
-## La [[troisième coalition]] (1805)
+### La [[troisième coalition]] (1805)
 
 Depuis **1792**, la France révolutionnaire puis impériale affronte régulièrement des coalitions de monarchies européennes.
 
@@ -53,9 +58,9 @@ Napoléon comprend qu'il ne peut pas laisser les armées austro-russes réunir t
 
 C'est le début de la [[Campagne d'Austerlitz]].
 
-## Le théâtre des opérations
+### Le théâtre des opérations
 
-### La région d'Austerlitz
+#### La région d'Austerlitz
 
 Le champ de bataille se trouve en Moravie, dans une région de collines douces, de petits villages, de champs cultivés et de vallées traversées par des cours d'eau.
 
@@ -72,7 +77,7 @@ Trois secteurs sont particulièrement importants :
 
 Le terrain présente également des étangs et des zones marécageuses au sud du champ de bataille. Ils deviendront tristement célèbres à la fin de la journée.
 
-### **Les commandants des deux armées**
+#### **Les commandants des deux armées**
 
 **[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]]**
 
@@ -90,7 +95,7 @@ Empereur d'Autriche et dernier empereur du [[Saint-Empire romain germanique (2 f
 
 Général russe expérimenté, environ 60 ans. Il est le commandant en chef des forces alliées sur le terrain. Il connaît les risques d'un affrontement prématuré, mais son autorité est limitée par la présence de l'empereur Alexandre et par les décisions de l'état-major autrichien.
 
-### **Les principaux généraux français**
+#### **Les principaux généraux français**
 
 - **[[Louis-Nicolas Davout]]** **:** maréchal commandant le IIIe corps. Il est chargé de soutenir l'aile droite française, particulièrement exposée.
 - **[[Jean-de-Dieu Soult]]** **:** maréchal commandant le IVe corps. Il reçoit la mission capitale de s'emparer du plateau de Pratzen.
@@ -99,7 +104,7 @@ Général russe expérimenté, environ 60 ans. Il est le commandant en chef des 
 - **[[Jean-Baptiste Bernadotte]]** **:** maréchal commandant le Ier corps. Il constitue une force de réserve importante au centre.
 - **[[Nicolas Oudinot]]** **:** général commandant les grenadiers réunis, une formation d'élite qui intervient dans les moments critiques.
 
-### **Les principaux généraux alliés**
+#### **Les principaux généraux alliés**
 
 - **[[Mikhaïl Koutouzov]]** **:** commandant en chef de l'armée alliée.
 - **[[Franz von Weyrother]]** **:** principal concepteur du plan d'attaque allié.
@@ -108,9 +113,9 @@ Général russe expérimenté, environ 60 ans. Il est le commandant en chef des 
 - **[[Michael von Kienmayer]]** **:** commande une partie de l'avant-garde alliée.
 - **[[Johann von Liechtenstein]]** **:** dirige notamment des forces de cavalerie.
 
-## Déroulement de la bataille
+### Déroulement de la bataille
 
-## 1. Le piège de Napoléon : faire croire à une faiblesse française (28 novembre – 1er décembre 1805)
+### 1. Le piège de Napoléon : faire croire à une faiblesse française (28 novembre – 1er décembre 1805)
 
 À l'approche de la bataille, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] comprend qu'il ne doit surtout pas laisser les Austro-Russes choisir librement le moment et les conditions de l'affrontement.
 
@@ -134,7 +139,7 @@ Napoléon pourra alors concentrer ses forces sur ce point précis et couper l'ar
 
 Il ne s'agit pas simplement de résister à une attaque, mais de faire en sorte que l'ennemi exécute lui-même les mouvements dont il a besoin pour gagner.
 
-## 2. Le conseil de guerre allié et le plan Weyrother (1er décembre 1805)
+### 2. Le conseil de guerre allié et le plan Weyrother (1er décembre 1805)
 
 Le **1er décembre 1805**, les commandants alliés préparent leur plan d'attaque.
 
@@ -158,7 +163,7 @@ Les colonnes austro-russes doivent se mettre en mouvement pendant la nuit.
 
 **Un détail révélateur :** [[Franz von Weyrother]] aurait présenté son plan aux officiers alliés avec une telle assurance que les commandants présents avaient peu de possibilités de le discuter. Le document était extrêmement détaillé, mais sa réussite dépendait d'une coordination difficile entre plusieurs colonnes, sur un terrain qu'elles connaissaient imparfaitement.
 
-## 4. Le matin du 2 décembre : le brouillard sur le champ de bataille
+### 4. Le matin du 2 décembre : le brouillard sur le champ de bataille
 
 Après la [[Nuit des torches (1er décembre 1805)]], à l'aube, les deux armées se préparent à combattre.
 
@@ -180,7 +185,7 @@ Les Français sont en infériorité numérique.
 
 Ils doivent tenir suffisamment longtemps pour permettre à Davout de rejoindre le champ de bataille.
 
-## 5. L'arrivée de [[Louis-Nicolas Davout]] : une marche forcée exceptionnelle
+### 5. L'arrivée de [[Louis-Nicolas Davout]] : une marche forcée exceptionnelle
 
 Le IIIe corps de [[Louis-Nicolas Davout]] est l'un des éléments les plus importants du dispositif français.
 
@@ -200,7 +205,7 @@ Les renforts français permettent de stabiliser la ligne autour de Telnitz et de
 
 Cette résistance donne à [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] le temps nécessaire pour déclencher son véritable mouvement offensif.
 
-## 6. L'abandon du plateau de Pratzen : l'ouverture tant attendue (vers 8 h 30)
+### 6. L'abandon du plateau de Pratzen : l'ouverture tant attendue (vers 8 h 30)
 
 Le moment décisif approche.
 
@@ -232,7 +237,7 @@ C'est le tournant stratégique de la bataille.
 
 Les Alliés se retrouvent désormais avec une aile gauche engagée au sud et une aile droite au nord, tandis que les Français occupent leur centre.
 
-## 7. La bataille du plateau : les Alliés tentent de reprendre Pratzen
+### 7. La bataille du plateau : les Alliés tentent de reprendre Pratzen
 
 La réaction alliée ne se fait pas attendre.
 
@@ -258,7 +263,7 @@ Mais leur tentative de reconquête échoue.
 
 Les Français conservent le plateau et peuvent désormais menacer les deux ailes adverses.
 
-## 8. Au nord : [[Jean Lannes]] et [[Joachim Murat]] affrontent [[Piotr Ivanovitch Bagration]]
+### 8. Au nord : [[Jean Lannes]] et [[Joachim Murat]] affrontent [[Piotr Ivanovitch Bagration]]
 
 Pendant que [[Jean-de-Dieu Soult]] combat sur les hauteurs de Pratzen, une autre bataille se déroule au nord.
 
@@ -288,7 +293,7 @@ Cette retraite est importante : contrairement à une fuite désorganisée, une p
 
 Cependant, les Alliés perdent progressivement leur capacité à coordonner les différentes parties de leur armée.
 
-## 9. La cavalerie impériale face à la Garde russe
+### 9. La cavalerie impériale face à la Garde russe
 
 L'un des épisodes les plus spectaculaires de la bataille concerne la cavalerie d'élite russe et française.
 
@@ -318,7 +323,7 @@ La tradition rapporte que l'empereur, en découvrant son état, aurait été par
 
 Cet épisode illustre le rôle de la Garde impériale : elle n'est pas seulement une unité destinée à protéger la personne de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]], mais également une réserve stratégique capable d'intervenir lorsque la bataille atteint un moment critique.
 
-## 10. L'effondrement de l'aile gauche alliée (vers midi – début d'après-midi)
+### 10. L'effondrement de l'aile gauche alliée (vers midi – début d'après-midi)
 
 Pendant que les combats se poursuivent au nord et au centre, la situation devient catastrophique pour les forces alliées engagées au sud.
 
@@ -344,7 +349,7 @@ Certaines unités tentent de se replier vers le sud, tandis que d'autres cherche
 
 La retraite se transforme progressivement en déroute.
 
-## 11. Les étangs gelés : la scène la plus dramatique d'Austerlitz
+### 11. Les étangs gelés : la scène la plus dramatique d'Austerlitz
 
 C'est l'épisode qui a contribué à rendre [[Austerlitz]] aussi célèbre dans l'imaginaire collectif.
 
@@ -374,7 +379,7 @@ Cet épisode est devenu l'une des images les plus célèbres de la bataille.
 
 La catastrophe des étangs symbolise néanmoins la désintégration de l'armée alliée.
 
-## 12. La victoire française : les armées alliées se retirent (après-midi)
+### 12. La victoire française : les armées alliées se retirent (après-midi)
 
 Dans l'après-midi, les Alliés n'ont plus les moyens de reprendre l'initiative.
 
@@ -392,7 +397,7 @@ La manœuvre a transformé une situation initialement dangereuse en une victoire
 
 La bataille est terminée, mais ses conséquences politiques vont être considérables.
 
-## 13. [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] sur le champ de bataille : le discours aux soldats
+### 13. [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] sur le champ de bataille : le discours aux soldats
 
 Après la victoire, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] adresse une proclamation à ses soldats.
 
@@ -410,9 +415,9 @@ Il leur rappelle également qu'ils viennent de vaincre deux empereurs et leurs a
 
 Les soldats ne viennent pas seulement de gagner une bataille : ils ont vaincu une coalition de grandes puissances européennes, dans un affrontement où Napoléon a personnellement dirigé les opérations.
 
-## Conséquences
+### Conséquences
 
-### La destruction de la troisième coalition
+#### La destruction de la troisième coalition
 
 La victoire d'[[Austerlitz]] provoque l'effondrement de la troisième coalition.
 
@@ -434,7 +439,7 @@ L'[[Autriche]] doit également payer une importante indemnité de guerre.
 
 La [[Russie]], quant à elle, retire ses forces et poursuit la guerre contre la France à une date ultérieure.
 
-## La fin du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] (1806)
+### La fin du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] (1806)
 
 L'une des conséquences les plus importantes d'Austerlitz concerne le [[Saint-Empire romain germanique (2 février 962-6 août 1806)]].
 
@@ -454,7 +459,7 @@ Cette décision marque la disparition d'une institution politique vieille de plu
 
 [[François Ier d'Autriche (1768-1835)|François II du Saint-Empire]] conserve toutefois son titre d'empereur d'[[Autriche]], qu'il avait adopté en **1804**.
 
-### **Le renforcement des États allemands alliés de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]]**
+#### **Le renforcement des États allemands alliés de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]]**
 
 La victoire française permet également de renforcer plusieurs États allemands.
 
@@ -468,7 +473,7 @@ Ces transformations permettent à [[Napoléon Bonaparte (15 août 1769-5 mai 182
 
 L'Allemagne cesse progressivement d'être un espace politique dominé par l'[[Autriche]] et devient un territoire où l'influence française est prépondérante.
 
-### L'apogée militaire de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]]
+#### L'apogée militaire de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]]
 
 [[Austerlitz]] constitue l'un des plus grands succès militaires de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]].
 
@@ -482,7 +487,7 @@ La victoire renforce également l'autorité de Napoléon au sein de son propre E
 
 Son pouvoir repose désormais sur une légitimité militaire qui semble presque incontestable.
 
-### **La paix ne signifie pas la fin des guerres**
+#### **La paix ne signifie pas la fin des guerres**
 
 Malgré cette victoire, l'Europe ne connaît pas une paix durable.
 
@@ -496,9 +501,9 @@ La guerre se poursuit ensuite en Pologne et en Russie.
 
 [[Austerlitz]] ne met donc pas fin aux guerres napoléoniennes : elle marque plutôt le début d'une période de domination française particulièrement importante en Europe continentale.
 
-## Une bataille devenue mythique
+### Une bataille devenue mythique
 
-### Le « soleil d'Austerlitz »
+#### Le « soleil d'Austerlitz »
 
 L'expression « soleil d'Austerlitz » est devenue l'une des formules les plus célèbres associées à Napoléon.
 
@@ -510,7 +515,7 @@ Le phénomène météorologique est réel dans les récits de la bataille, mais 
 
 Le soleil devient ensuite une image symbolique : celui de la victoire, de la gloire militaire et de l'apogée de l'Empire français.
 
-### **Une victoire obtenue grâce à la stratégie plutôt qu'à la supériorité numérique**
+#### **Une victoire obtenue grâce à la stratégie plutôt qu'à la supériorité numérique**
 
 [[Austerlitz]] est particulièrement intéressante du point de vue militaire.
 
@@ -526,7 +531,7 @@ Pourtant, Napoléon parvient à exploiter plusieurs faiblesses du commandement a
 
 L'une des grandes réussites de Napoléon est d'avoir réussi à transformer le plan adverse en instrument de sa propre victoire.
 
-### **La place d'Austerlitz dans l'histoire militaire**
+#### **La place d'Austerlitz dans l'histoire militaire**
 
 Austerlitz est régulièrement étudiée dans les écoles militaires comme un exemple remarquable de concentration des forces, de manœuvre et d'exploitation des erreurs adverses.
 
@@ -536,7 +541,7 @@ Elle constitue également un exemple de l'importance du commandement : Napoléon
 
 Il ne s'est pas contenté de réagir aux mouvements ennemis. Il a largement contribué à les provoquer.
 
-### **Une victoire qui ne doit pas faire oublier les hommes**
+#### **Une victoire qui ne doit pas faire oublier les hommes**
 
 Derrière les représentations glorieuses de la bataille se trouvent des dizaines de milliers de soldats.
 

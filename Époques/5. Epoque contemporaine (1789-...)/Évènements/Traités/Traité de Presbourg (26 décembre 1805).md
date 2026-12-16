@@ -1,10 +1,12 @@
+# Traité de Presbourg (26 décembre 1805)
+
 Le traité de Presbourg, signé le **26 décembre 1805**, est un accord de paix conclu entre l'[[Empire français]] de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] et l'[[Empire d'Autriche]] de [[François Ier d'Autriche (1768-1835)|François II du Saint-Empire]], à la suite de la victoire française lors de la guerre de la [[Troisième Coalition]].
 
 Il marque un tournant dans les rapports de force en Europe centrale : l'[[Autriche]] perd plusieurs territoires, voit son influence dans le [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] considérablement réduite et doit reconnaître les changements territoriaux provoqués par les conquêtes napoléoniennes.
 
 Le traité contribue également à la disparition prochaine du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] et à la réorganisation politique de l'Allemagne autour de Napoléon.
 
-## **Présentation**
+### **Présentation**
 
 - **Date de signature :** 26 décembre 1805 (5 nivôse an XIV du calendrier républicain).
 - **Lieu :** Presbourg, aujourd'hui Bratislava, en Slovaquie.
@@ -21,7 +23,7 @@ Le traité contribue également à la disparition prochaine du [[Saint-Empire ro
 - **Enjeu principal :** mettre fin à la guerre entre la [[France]] et l'[[Autriche]], réorganiser les territoires d'Europe centrale et confirmer la domination française en Italie et dans une partie de l'Allemagne.
 - **Conséquence majeure :** affaiblissement considérable de l'Autriche et renforcement de l'influence napoléonienne sur les États allemands.
 
-## **Résumé — En bref**
+### **Résumé — En bref**
 
 Au début du XIXe siècle, [[Napoléon Ier]] cherche à consolider son pouvoir en Europe et à empêcher les grandes monarchies européennes de constituer une coalition capable de renverser son régime.
 
@@ -44,9 +46,9 @@ Le traité permet à Napoléon de renforcer son système d'alliances en Allemagn
 
 Il prépare ainsi la disparition du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]], qui intervient quelques mois plus tard, en **août 1806**.
 
-# Contexte historique
+## Contexte historique
 
-## 1. Les rivalités européennes après la Révolution française
+### 1. Les rivalités européennes après la Révolution française
 
 Depuis la [[Révolution française (1789-1793)]], les monarchies européennes voient dans la France révolutionnaire, puis napoléonienne, une menace pour leur équilibre politique.
 
@@ -60,7 +62,7 @@ L'Autriche, gouvernée par la dynastie des Habsbourg, constitue l'un de ses prin
 
 Les tensions entre les deux puissances sont notamment liées aux conquêtes françaises en Italie et à la réorganisation des territoires allemands.
 
-## **2. La formation de la Troisième Coalition (1805)**
+### **2. La formation de la Troisième Coalition (1805)**
 
 En 1805, plusieurs puissances européennes s'allient contre Napoléon.
 
@@ -77,7 +79,7 @@ Le [[Royaume-Uni]] cherche à empêcher la domination française sur le continen
 
 La campagne militaire de 1805 commence alors.
 
-# 3. La campagne d'Allemagne et la capitulation d'Ulm
+## 3. La campagne d'Allemagne et la capitulation d'Ulm
 
 En septembre et octobre 1805, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] dirige la Grande Armée vers l'Allemagne afin d'affronter les forces autrichiennes.
 
@@ -89,7 +91,7 @@ Cette victoire permet à Napoléon de progresser vers Vienne, capitale de l'Autr
 
 L'empereur François II et une partie de ses forces se replient alors vers la Moravie, où ils peuvent rejoindre l'armée russe.
 
-# 4. La [[Bataille d'Austerlitz (2 décembre 1805)]] 
+## 4. La [[Bataille d'Austerlitz (2 décembre 1805)]] 
 
 Le **2 décembre 1805**, les armées françaises affrontent les forces austro-russes près d'[[Austerlitz]], dans l'actuelle République tchèque.
 
@@ -108,9 +110,9 @@ La [[Russie]], quant à elle, retire progressivement ses forces du théâtre des
 
 La défaite d'[[Austerlitz]] constitue donc le point de départ direct des négociations qui aboutissent au traité de Presbourg.
 
-# **Déroulement du traité**
+## **Déroulement du traité**
 
-## **1. Les négociations diplomatiques**
+### **1. Les négociations diplomatiques**
 
 À la suite de la défaite autrichienne, les négociations s'ouvrent entre les représentants de Napoléon et ceux de [[François Ier d'Autriche (1768-1835)|François II du Saint-Empire]].
 
@@ -124,7 +126,7 @@ L'[[Autriche]] cherche quant à elle à limiter les pertes territoriales et à p
 
 Les négociations aboutissent à un accord particulièrement défavorable à François II.
 
-# 2. La reconnaissance des conquêtes françaises en Italie
+## 2. La reconnaissance des conquêtes françaises en Italie
 
 Le traité reconnaît officiellement plusieurs transformations territoriales réalisées sous l'autorité de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]].
 
@@ -144,7 +146,7 @@ L'article 5 prévoit également que [[François Ier d'Autriche (1768-1835)|Fran�
 
 Il est toutefois prévu que les couronnes de France et d'Italie soient séparées à l'avenir et ne puissent plus être réunies sur une même tête, conformément à l'engagement pris par Napoléon lors de son couronnement italien.
 
-# 3. Le partage des territoires autrichiens en Allemagne
+## 3. Le partage des territoires autrichiens en Allemagne
 
 L'une des principales dispositions du traité concerne les territoires autrichiens situés dans le sud de l'[[Allemagne]].
 
@@ -178,7 +180,7 @@ Ces transferts modifient profondément la géographie politique du sud de l'Alle
 
 Ils renforcent trois États qui deviennent des partenaires essentiels de Napoléon dans la région.
 
-# 4. La reconnaissance des nouveaux royaumes
+## 4. La reconnaissance des nouveaux royaumes
 
 Le traité reconnaît officiellement les titres royaux des souverains de Bavière et de Wurtemberg.
 
@@ -194,7 +196,7 @@ L'article 14 précise notamment qu'ils doivent jouir de la plénitude de la souv
 
 Cette disposition réduit directement l'autorité traditionnelle des Habsbourg sur les territoires allemands.
 
-# 5. Le règlement concernant Salzbourg et l'archiduc Ferdinand
+## 5. Le règlement concernant Salzbourg et l'archiduc Ferdinand
 
 Le traité prévoit également des compensations territoriales au sein de la famille des Habsbourg.
 
@@ -206,7 +208,7 @@ Son titre électoral est transféré à cette nouvelle possession.
 
 Ce dispositif permet de préserver les intérêts patrimoniaux de l'archiduc tout en maintenant les principales concessions territoriales imposées à l'Autriche.
 
-# 6. Les compensations financières
+## 6. Les compensations financières
 
 L'[[Autriche]] doit également verser une somme de **40 millions de francs en valeur métallique**.
 
@@ -222,7 +224,7 @@ Le paiement est organisé en plusieurs échéances :
 
 Cette disposition constitue une charge financière supplémentaire pour l'[[Autriche]], déjà affaiblie par la guerre.
 
-# 7. La fin de l'occupation militaire française
+## 7. La fin de l'occupation militaire française
 
 Le traité organise également le retrait progressif des troupes françaises des territoires autrichiens occupés.
 
@@ -238,9 +240,9 @@ Enfin, les prisonniers de guerre doivent être libérés dans un délai de quara
 
 Le traité est signé le **26 décembre 1805** par [[Charles-Maurice de Talleyrand-Périgord]], le prince [[Jean de Liechtenstein]] et le comte [[Ignace de Gyulai]].
 
-# **Conséquences
+## **Conséquences
 
-## À court terme (1805-1806)
+### À court terme (1805-1806)
 
 - **Affaiblissement de l'[[Autriche]] :** elle perd une partie importante de ses possessions en Italie et dans le sud de l'[[Allemagne]].
 - **Renforcement de la Bavière :** elle obtient notamment le Tyrol et le Vorarlberg et devient un royaume reconnu.
@@ -249,9 +251,9 @@ Le traité est signé le **26 décembre 1805** par [[Charles-Maurice de Talleyra
 - **Consolidation du royaume d'Italie :** [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] confirme son contrôle sur les anciens territoires vénitiens.
 - **Affirmation de la puissance française :** [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] devient l'arbitre principal des transformations territoriales en Europe centrale.
 
-## À moyen terme (1806-1809)
+### À moyen terme (1806-1809)
 
-### La disparition du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]]
+#### La disparition du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]]
 
 Le traité de Presbourg accélère la désagrégation du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]].
 
@@ -271,7 +273,7 @@ Il conserve toutefois son titre d'empereur d'Autriche, qu'il avait adopté en 18
 
 Le traité de Presbourg n'a donc pas directement supprimé le [[Saint-Empire romain germanique (2 février 962-6 août 1806)]], mais il a contribué à créer les conditions politiques de sa disparition.
 
-### La [[révolte du Tyrol]] en 1809
+#### La [[révolte du Tyrol]] en 1809
 
 Le rattachement du Tyrol à la Bavière provoque des tensions avec une partie de sa population.
 
@@ -285,7 +287,7 @@ Les insurgés combattent les autorités bavaroises et les forces françaises.
 
 Cette révolte montre que les transferts territoriaux décidés par les grandes puissances ne sont pas nécessairement acceptés par les populations concernées.
 
-## **À long terme (1814-1816)**
+### **À long terme (1814-1816)**
 
 La domination napoléonienne en Europe centrale ne survit pas à la chute de Napoléon.
 
@@ -300,7 +302,7 @@ Plusieurs territoires transférés par le traité de Presbourg changent à nouve
 
 En revanche, la Bavière et le Wurtemberg conservent leur statut de royaumes. Leurs transformations politiques et territoriales survivent donc en grande partie à la disparition de l'Empire napoléonien.
 
-# Importance historique
+## Importance historique
 
 Le traité de Presbourg constitue une étape majeure dans la construction de l'Europe napoléonienne.
 

@@ -1,3 +1,4 @@
+# Traité de Campo-Formio (17 octobre 1797)
 
 Le traité de Campo-Formio, signé le **17 octobre 1797**, est un accord de paix conclu entre la République française et la monarchie des Habsbourg, représentée par [[François Ier d'Autriche (1768-1835)|François II du Saint-Empire]], empereur du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]].
 
@@ -7,7 +8,7 @@ Le traité consacre les conquêtes françaises, réorganise profondément les te
 
 Il constitue surtout l'un des premiers grands succès diplomatiques de Bonaparte et marque son émergence comme personnage incontournable de la politique européenne.
 
-# Présentation
+## Présentation
 
 - **Date de signature :** 17 octobre 1797 (26 vendémiaire an VI).
 - **Lieu :** Campo-Formio, près d'Udine, dans le Frioul, en Italie actuelle.
@@ -26,7 +27,7 @@ Il constitue surtout l'un des premiers grands succès diplomatiques de Bonaparte
 
 **Une précision importante :** le traité est signé par Bonaparte, mais celui-ci agit au nom de la République française et du Directoire. Il n'est pas encore chef de l'État. Il ne deviendra Premier consul qu'en 1799.
 
-## **Résumé — En bref**
+### **Résumé — En bref**
 
 Depuis **1792**, la France révolutionnaire est engagée dans une série de guerres contre plusieurs monarchies européennes qui cherchent à contenir la Révolution et son expansion.
 
@@ -51,9 +52,9 @@ Le traité met fin à la guerre entre la [[France]] et l'[[Autriche]], mais ne r
 
 La [[Grande-Bretagne]] reste également en guerre contre la France.
 
-# **Contexte historique**
+## **Contexte historique**
 
-## 1. La [[Révolution française (1789-1793)]] et la guerre contre les monarchies européennes (1789-1795)
+### 1. La [[Révolution française (1789-1793)]] et la guerre contre les monarchies européennes (1789-1795)
 
 La [[Révolution française (1789-1793)]] de 1789 bouleverse profondément l'ordre politique européen.
 
@@ -80,7 +81,7 @@ La victoire de Valmy, le **20 septembre 1792**, constitue notamment un événeme
 
 L'Autriche reste cependant engagée dans le conflit.
 
-## 2. La campagne d'Italie de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] (1796-1797)
+### 2. La campagne d'Italie de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] (1796-1797)
 
 En **mars 1796**, le Directoire confie à [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] le commandement de l'armée d'Italie.
 
@@ -101,7 +102,7 @@ La Lombardie autrichienne passe sous contrôle français et plusieurs territoire
 
 Cette campagne transforme [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] en héros national et lui donne une influence politique considérable.
 
-## 3. La création des républiques sœurs
+### 3. La création des républiques sœurs
 
 Les conquêtes françaises ne se limitent pas à l'occupation militaire des territoires.
 
@@ -120,7 +121,7 @@ Ces républiques disposent d'institutions propres, mais leur indépendance reste
 
 Le traité de Campo-Formio reconnaît officiellement la [[République cisalpine]] comme puissance indépendante.
 
-## 4. La chute de la [[République de Venise]]
+### 4. La chute de la [[République de Venise]]
 
 La République de Venise constitue l'un des acteurs essentiels de la fin de la campagne d'Italie.
 
@@ -142,7 +143,7 @@ Les possessions vénitiennes deviennent alors un enjeu central des négociations
 
 Le paradoxe du traité de Campo-Formio est particulièrement important : alors que la France a contribué à renverser la [[République de Venise]], elle accepte finalement de transférer la ville et une grande partie de ses anciens territoires à l'[[Autriche]].
 
-## 5. Les préliminaires de Leoben (18 avril 1797)
+### 5. Les préliminaires de Leoben (18 avril 1797)
 
 Au **printemps 1797**, les forces françaises progressent vers les possessions héréditaires des Habsbourg.
 
@@ -162,9 +163,9 @@ Ces préliminaires constituent le fondement direct du traité de Campo-Formio, s
 
 Il faut distinguer les deux accords : Leoben fixe les bases de la négociation, tandis que Campo-Formio établit les dispositions définitives de la paix entre la France et l'Autriche.
 
-# Déroulement du traité
+## Déroulement du traité
 
-## 1. Les négociations diplomatiques
+### 1. Les négociations diplomatiques
 
 Les négociations définitives se déroulent à l'**automne 1797**.
 
@@ -184,7 +185,7 @@ Les discussions portent notamment sur le sort de Venise et de ses anciens territ
 
 Les négociations aboutissent à un compromis territorial : la [[France]] obtient les Pays-Bas autrichiens et consolide son influence en Italie, tandis que l'Autriche reçoit Venise et plusieurs possessions de l'ancienne République vénitienne.
 
-## 2. La cession des Pays-Bas autrichiens à la [[France]]
+### 2. La cession des Pays-Bas autrichiens à la [[France]]
 
 L'article III constitue l'une des dispositions les plus importantes du traité.
 
@@ -212,7 +213,7 @@ Elle s'assure également une position plus favorable face aux puissances du nord
 
 L'article IV précise que la France prend à sa charge les dettes hypothéquées sur ces territoires avant la guerre, sous réserve des formalités prévues.
 
-## **3. La reconnaissance de la République cisalpine**
+### **3. La reconnaissance de la République cisalpine**
 
 Le traité reconnaît officiellement la République cisalpine comme un État indépendant.
 
@@ -239,7 +240,7 @@ Cependant, son indépendance reste largement théorique : la France conserve une
 
 Il s'agit d'un élément essentiel de la stratégie de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] : plutôt que d'annexer systématiquement tous les territoires conquis, la France peut les organiser en États alliés qui prolongent son influence.
 
-## 4. Le partage des anciennes possessions vénitiennes
+### 4. Le partage des anciennes possessions vénitiennes
 
 Le sort de l'ancienne République de Venise constitue l'une des dispositions les plus controversées du traité.
 
@@ -271,7 +272,7 @@ Elle devient ainsi l'héritière d'une partie importante de l'ancien espace mari
 
 Il faut souligner que cette répartition ne correspond pas à une simple restitution de territoires : elle résulte d'un accord entre deux puissances qui disposent des territoires concernés à la suite de la guerre.
 
-## 5. La question du duché de Modène et du Brisgau
+### 5. La question du duché de Modène et du Brisgau
 
 Le traité prévoit également une compensation pour la famille ducale de Modène.
 
@@ -285,7 +286,7 @@ Le territoire doit être transmis au duc et à ses héritiers selon les conditio
 
 Cette disposition illustre une pratique fréquente de la diplomatie européenne de l'époque : les pertes territoriales d'une dynastie sont compensées par l'attribution d'autres possessions.
 
-## 6. La frontière du Rhin et les articles secrets
+### 6. La frontière du Rhin et les articles secrets
 
 Le traité comprend également des articles secrets, particulièrement importants pour comprendre les ambitions françaises.
 
@@ -307,7 +308,7 @@ Il faut distinguer ces engagements secrets des dispositions publiques du traité
 
 Leur réalisation dépend notamment des futures négociations avec le Saint-Empire.
 
-## 7. Le [[congrès de Rastatt]]
+### 7. Le [[congrès de Rastatt]]
 
 Le traité prévoit enfin l'ouverture d'un congrès diplomatique à [[Rastatt]].
 
@@ -327,9 +328,9 @@ En **avril 1799**, des représentants français sont attaqués lors de leur dép
 
 Cet événement marque la fin brutale du congrès.
 
-# Conséquences
+## Conséquences
 
-## À court terme (1797-1799)
+### À court terme (1797-1799)
 
 - **Fin de la guerre contre l'Autriche :** la Première Coalition est pratiquement dissoute. La France n'a plus l'Autriche comme adversaire militaire immédiat.
 - **Annexion des Pays-Bas autrichiens :** la France consolide son contrôle sur les territoires correspondant principalement à la Belgique actuelle.
@@ -338,9 +339,9 @@ Cet événement marque la fin brutale du congrès.
 - **Renforcement autrichien dans l'Adriatique :** Vienne obtient Venise, l'Istrie et la Dalmatie.
 - **Affirmation de Bonaparte :** le général apparaît désormais comme un acteur diplomatique capable de négocier directement avec les grandes puissances européennes.
 
-## À moyen terme (1799-1801)
+### À moyen terme (1799-1801)
 
-### La reprise de la guerre
+#### La reprise de la guerre
 
 La paix de Campo-Formio ne dure pas.
 
@@ -358,7 +359,7 @@ La République cisalpine est notamment renversée temporairement par les forces 
 
 Le traité de Campo-Formio perd alors une grande partie de sa portée politique et territoriale.
 
-### **Le [[Traité de Lunéville (9 février 1801)]] (1801)**
+#### **Le [[Traité de Lunéville (9 février 1801)]] (1801)**
 
 La guerre se termine finalement par le [[Traité de Lunéville (9 février 1801)]], signé le **9 février 1801** entre la France et l'Autriche.
 
@@ -373,9 +374,9 @@ Le traité de Lunéville reprend ainsi plusieurs dispositions et ambitions déj�
 
 Il constitue une nouvelle confirmation de la domination française en Europe continentale.
 
-## **À long terme (1804-1815)**
+### **À long terme (1804-1815)**
 
-### **La transformation de la République cisalpine en royaume d'Italie**
+#### **La transformation de la République cisalpine en royaume d'Italie**
 
 En **1802**, la République cisalpine devient la [[République italienne]], dont [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] prend la présidence.
 
@@ -383,7 +384,7 @@ En **1805**, après son couronnement impérial, [[Napoléon Bonaparte (15 août 
 
 La réorganisation politique entreprise après [[Campo-Formio]] aboutit donc progressivement à la création d'un royaume placé sous l'autorité de la France.
 
-### **La transformation des territoires autrichiens**
+#### **La transformation des territoires autrichiens**
 
 Les possessions obtenues par l'[[Autriche]] à [[Campo-Formio]] ne restent pas définitivement entre ses mains.
 
@@ -391,7 +392,7 @@ En 1805, le [[Traité de Presbourg (26 décembre 1805)]] lui impose de céder no
 
 Les territoires italiens changent ainsi plusieurs fois de souveraineté au cours des guerres napoléoniennes.
 
-## Le congrès de Vienne (1814-1815)
+### Le congrès de Vienne (1814-1815)
 
 Après la chute de Napoléon, les grandes puissances européennes organisent le congrès de Vienne afin de rétablir un nouvel équilibre continental.
 
@@ -410,7 +411,7 @@ Les îles Ioniennes ne reviennent pas non plus à la France : elles passent sous
 
 Le règlement territorial issu de Campo-Formio est donc profondément remanié après la défaite napoléonienne.
 
-# Importance historique
+## Importance historique
 
 Le [[Traité de Campo-Formio (17 octobre 1797)]] constitue un événement majeur de la période révolutionnaire et napoléonienne.
 

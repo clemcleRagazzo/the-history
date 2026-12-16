@@ -2,7 +2,9 @@
 aliases:
   - Otton Ier du Saint-Empire
 ---
-## **Informations générales**
+# Otton de Saxe (912-973)
+
+### **Informations générales**
 
 - Nom complet : Otton de Saxe
 - Nom impérial : Otton Ier du Saint-Empire
@@ -41,9 +43,9 @@ Au cours de son règne, Otton Ier transforme profondément l'organisation politi
 
 Son couronnement impérial, en **962**, marque une étape fondamentale dans la formation du Saint-Empire romain germanique, qui devient pendant plusieurs siècles l'une des principales structures politiques de l'Europe médiévale.
 
-# Biographie
+## Biographie
 
-## 1. Jeunesse et héritage dynastique (912-936)
+### 1. Jeunesse et héritage dynastique (912-936)
 
 Otton Ier du Saint-Empire romano germanique naît le **23 novembre 912** à Wallhausen, dans le royaume de [[Francie orientale]]. Il est le fils d'Henri Ier l'Oiseleur (876-936), duc de Saxe et futur roi de [[Francie orientale]], et de [[Mathilde de Ringelheim (vers 895-968)]].
 
@@ -68,7 +70,7 @@ Cette union renforce les relations entre la dynastie saxonne et les royaumes ang
 
 Le **2 juillet 936**, [[Henri Ier l'Oiseleur]] meurt à Memleben. Otton Ier du Saint-Empire hérite alors de la couronne de Francie orientale.
 
-## 2. L'accession au pouvoir et les révoltes des grands ducs (936-941)
+### 2. L'accession au pouvoir et les révoltes des grands ducs (936-941)
 
 Le **7 août 936**, Otton Ier est élu et couronné roi de Francie orientale dans la ville d'Aix-la-Chapelle.
 
@@ -106,7 +108,7 @@ Contrairement aux autres conspirateurs, [[Henri Ier de Bavière (919-955)]] est 
 
 Ces événements permettent à Otton Ier du Saint-Empire d'affirmer progressivement la prééminence du pouvoir royal sur les grands duchés germaniques.
 
-## 3. La consolidation du pouvoir royal et le système de l'Église impériale (941-951)
+### 3. La consolidation du pouvoir royal et le système de l'Église impériale (941-951)
 
 Après avoir réprimé les principales révoltes aristocratiques, Otton Ier cherche à stabiliser durablement son royaume.
 
@@ -140,7 +142,7 @@ Il entreprend de renforcer les capacités militaires du royaume et de protéger 
 
 Cette consolidation progressive prépare les grandes campagnes militaires de la décennie suivante.
 
-## 4. La première intervention en Italie et les tensions dynastiques (951-954)
+### 4. La première intervention en Italie et les tensions dynastiques (951-954)
 
 Au début des années **950**, la situation politique du royaume d'Italie devient particulièrement instable.
 
@@ -180,7 +182,7 @@ La situation devient particulièrement dangereuse lorsque les Hongrois lancent u
 
 La révolte est progressivement écrasée, permettant à Otton Ier de rétablir son autorité.
 
-## 5. La [[Bataille du Lechfeld (10 août 955)]] et la victoire contre les Hongrois (955)
+### 5. La [[Bataille du Lechfeld (10 août 955)]] et la victoire contre les Hongrois (955)
 
 Depuis plusieurs décennies, les Hongrois représentent une menace militaire importante pour les royaumes d'Europe centrale et occidentale.
 
@@ -214,7 +216,7 @@ Ils favorisent également la progression de l'influence politique et religieuse 
 
 Il bénéficie désormais d'un prestige militaire considérable et d'une position politique renforcée au sein de son royaume.
 
-## **6. La conquête de l'Italie et le couronnement impérial (961-963)**
+### **6. La conquête de l'Italie et le couronnement impérial (961-963)**
 
 Après avoir consolidé son pouvoir en Germanie, Otton Ier souhaite renforcer son influence sur la péninsule italienne.
 
@@ -230,7 +232,7 @@ Otton Ier du Saint-Empire décide de lancer une seconde expédition militaire en
 
 Il franchit les Alpes et progresse vers Rome.
 
-## X. La fondation du Saint-Empire (962)
+### X. La fondation du Saint-Empire (962)
 
 Le **2 février 962**, à Rome, Otton Ier du Saint-Empire est couronné empereur par le [[pape Jean XII]]dans la basilique Saint-Pierre. Cet événement marque traditionnellement la fondation du **Saint-Empire romain germanique**, même si cette appellation ne s'imposera que progressivement au cours des siècles suivants.
 
@@ -264,7 +266,7 @@ Celui-ci est finalement capturé en **963** et emmené en captivité en [[German
 
 Otton Ier devient alors le principal souverain politique de l'Italie du Nord.
 
-## 7. L'organisation de l'Empire et les relations avec Byzance (963-968)
+### 7. L'organisation de l'Empire et les relations avec Byzance (963-968)
 
 Après son couronnement impérial, Otton Ier du Saint-Empire cherche à consolider les territoires placés sous son autorité.
 
@@ -304,7 +306,7 @@ Ce mariage représente une avancée diplomatique importante. Il permet de rappro
 
 Otton Ier parvient ainsi à faire reconnaître progressivement son statut impérial par les autorités byzantines, même si les relations entre les deux puissances restent parfois conflictuelles.
 
-## 8. La dernière campagne italienne et la succession impériale (966-973)
+### 8. La dernière campagne italienne et la succession impériale (966-973)
 
 En **966**, Otton Ier du Saint-Empire entreprend une nouvelle expédition en [[Italie]].
 
@@ -338,7 +340,7 @@ Son corps est transporté à Magdebourg, où il est inhumé dans la cathédrale 
 
 Son fils Otton II du Saint-Empire lui succède sans difficulté majeure.
 
-## Héritage historique
+### Héritage historique
 
 Otton Ier du Saint-Empire occupe une place fondamentale dans l'histoire politique de l'Europe médiévale.
 

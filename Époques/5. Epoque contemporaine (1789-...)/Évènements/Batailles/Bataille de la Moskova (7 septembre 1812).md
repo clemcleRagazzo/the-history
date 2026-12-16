@@ -3,7 +3,12 @@ aliases:
   - Bataille de Borodino
   - Bataille de la Moskova
 ---
-# **Informations générales**
+# Bataille de la Moskova (7 septembre 1812)
+
+![[assets/Napoleon_in_Battle_of_Moskowa_by_Vernet.jpg|600]]
+*Napoléon à la bataille de la Moskova, d'après Vernet*
+
+## **Informations générales**
 
 - **Date :** 7 septembre 1812 (26 août selon le calendrier julien russe)
 - **Lieu :** Près du village de Borodino, à environ 120 km à l'ouest de Moscou, dans l'actuelle Russie.
@@ -21,9 +26,9 @@ aliases:
 - **Autre nom :** Bataille de Borodino.
 - **Importance historique :** Plus grande bataille de la campagne de Russie de 1812 et l'un des affrontements les plus meurtriers des guerres napoléoniennes.
 
-# Contexte historique
+## Contexte historique
 
-## La domination française en Europe (1807-1812)
+### La domination française en Europe (1807-1812)
 
 Après ses victoires contre l'Autriche, la Prusse et la Russie, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] domine une grande partie de l'Europe continentale.
 
@@ -43,7 +48,7 @@ De son côté, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] 
 
 Les relations entre les deux empires se dégradent progressivement.
 
-## La rupture entre la France et la Russie
+### La rupture entre la France et la Russie
 
 À partir de 1810, [[Alexandre Ier]] prend progressivement ses distances avec la politique française.
 
@@ -59,7 +64,7 @@ D'autres tensions aggravent la situation :
 
 La guerre devient de plus en plus probable.
 
-## La [[Campagne de Russie (24 juin au 14-30 décembre 1812)]]
+### La [[Campagne de Russie (24 juin au 14-30 décembre 1812)]]
 
 Le **24 juin 1812**, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] franchit le [[Niémen]] avec la [[Grande Armée]].
 
@@ -79,7 +84,7 @@ La progression française devient difficile : les distances sont immenses, les r
 
 Les soldats souffrent de la fatigue, des maladies, de la faim et des difficultés logistiques.
 
-## La retraite russe et la [[Bataille de Smolensk (16-18 août 1812)]]
+### La retraite russe et la [[Bataille de Smolensk (16-18 août 1812)]]
 
 Deux grandes armées russes se trouvent initialement sur le chemin de Napoléon :
 
@@ -98,7 +103,7 @@ Napoléon espérait encore provoquer une bataille décisive, mais l'armée russe
 
 La route de Moscou est désormais ouverte.
 
-## Le changement de commandement russe
+### Le changement de commandement russe
 
 Les retraites successives provoquent un mécontentement croissant au sein de l'armée et de la population russes.
 
@@ -118,9 +123,9 @@ Il décide donc de livrer bataille à proximité du village de [[Borodino]].
 
 La confrontation devient inévitable.
 
-## Le théâtre des opérations
+### Le théâtre des opérations
 
-### La région de Borodino
+#### La région de Borodino
 
 Le champ de bataille se situe autour du village de [[Borodino]], dans une région vallonnée traversée par plusieurs cours d'eau et couverte de bois, de champs et de petits villages.
 
@@ -136,7 +141,7 @@ D'autres positions, notamment autour du village de [[Sémionovskoïe]], permette
 
 La disposition du terrain favorise une bataille frontale particulièrement meurtrière. Les fortifications russes obligent les Français à multiplier les attaques pour progresser.
 
-### **Les commandants des deux armées**
+#### **Les commandants des deux armées**
 
 **[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]]**
 
@@ -164,7 +169,7 @@ Général russe, 47 ans. Il commande la deuxième armée russe de l'Ouest.
 
 Il est chargé de défendre l'aile gauche russe, notamment les flèches qui portent son nom. Il sera mortellement blessé pendant la bataille.
 
-### Les principaux généraux français
+#### Les principaux généraux français
 
 - **[[Louis-Nicolas Davout]] :** maréchal commandant le Ier corps. Il participe aux principales attaques françaises contre l'aile gauche russe.
 - **[[Michel Ney]] :** maréchal commandant le IIIe corps. Il joue un rôle majeur dans les combats autour des positions de Bagration.
@@ -173,7 +178,7 @@ Il est chargé de défendre l'aile gauche russe, notamment les flèches qui port
 - **[[Józef Poniatowski]] :** prince et général polonais, commandant le Ve corps. Il combat sur l'aile droite française.
 - **[[Jean-Andoche Junot]] :** général français, commandant le VIIIe corps. Son intervention pendant la bataille est notamment critiquée en raison de son manque d'efficacité dans certaines opérations.
 
-### **Les principaux généraux russes**
+#### **Les principaux généraux russes**
 
 - **[[Mikhaïl Koutouzov]] :** commandant en chef de l'armée russe.
 - **[[Mikhaïl Barclay de Tolly]] :** commande la première armée russe de l'Ouest.
@@ -182,9 +187,9 @@ Il est chargé de défendre l'aile gauche russe, notamment les flèches qui port
 - **[[Dmitri Dokhtourov]] :** général qui prend le commandement des forces de Bagration après sa blessure.
 - **[[Alexandre Tutchkov]] :** général russe commandant des troupes sur l'aile gauche.
 
-## Déroulement de la bataille
+### Déroulement de la bataille
 
-## 1. La veille de la bataille : les préparatifs russes (5-6 septembre 1812)
+### 1. La veille de la bataille : les préparatifs russes (5-6 septembre 1812)
 
 À l'approche de Borodino, [[Mikhaïl Koutouzov]] comprend qu'il ne peut plus continuer à reculer sans risquer de perdre la confiance de ses soldats et de la population russe.
 
@@ -212,7 +217,7 @@ Napoléon inspecte ses troupes et organise ses forces.
 
 Il sait que la bataille sera difficile : les Russes disposent de positions fortifiées et semblent déterminés à défendre le terrain.
 
-## 2. Le matin du 7 septembre : l'ouverture du feu
+### 2. Le matin du 7 septembre : l'ouverture du feu
 
 À l'aube du **7 septembre 1812**, les deux armées sont en position.
 
@@ -232,7 +237,7 @@ Les Français cherchent à affaiblir les fortifications avant d'engager leurs gr
 
 La bataille commence dans une violence extrême.
 
-## 3. La prise du village de [[Borodino]]
+### 3. La prise du village de [[Borodino]]
 
 Le village de [[Borodino]] constitue l'un des premiers objectifs français.
 
@@ -250,7 +255,7 @@ Les principales fortifications se trouvent encore plus au sud et au centre du ch
 
 [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] doit désormais concentrer ses efforts contre les flèches de Bagration.
 
-## 4. Les attaques contre les [[Flèches de Bagration]]
+### 4. Les attaques contre les [[Flèches de Bagration]]
 
 Les flèches de Bagration représentent l'une des positions les plus difficiles à conquérir.
 
@@ -274,7 +279,7 @@ Les flèches changent plusieurs fois de mains.
 
 La situation est particulièrement difficile pour les Français, qui subissent des pertes importantes sans parvenir à obtenir rapidement une percée.
 
-## 5. La blessure de [[Piotr Bagration]]
+### 5. La blessure de [[Piotr Bagration]]
 
 Au cours des combats autour des flèches, le général [[Piotr Bagration]] participe personnellement à la défense de son aile gauche.
 
@@ -296,7 +301,7 @@ Bagration mourra le **24 septembre 1812**, des suites de ses blessures.
 
 Sa disparition constitue une perte importante pour l'armée russe.
 
-## 6. La prise des flèches par les Français
+### 6. La prise des flèches par les Français
 
 Après plusieurs heures de combats, les Français parviennent finalement à s'emparer des flèches de Bagration.
 
@@ -314,7 +319,7 @@ Les soldats russes se replient vers des positions situées en arrière des forti
 
 La bataille se poursuit désormais autour du centre du dispositif russe.
 
-## 7. La grande redoute de Raïevski : le cœur de la bataille
+### 7. La grande redoute de Raïevski : le cœur de la bataille
 
 Pendant que les Français combattent autour des [[Flèches de Bagration]], une autre bataille se déroule au centre.
 
@@ -338,7 +343,7 @@ Les combats se prolongent pendant plusieurs heures.
 
 La grande redoute devient progressivement le principal point de fixation des deux armées.
 
-## 8. La cavalerie française et l'attaque contre la redoute
+### 8. La cavalerie française et l'attaque contre la redoute
 
 Face à la résistance russe, les Français cherchent de nouvelles possibilités pour affaiblir la défense.
 
@@ -356,7 +361,7 @@ Napoléon doit continuer à engager son infanterie et son artillerie.
 
 La redoute demeure le principal obstacle à la progression française.
 
-## 9. La prise de la grande redoute de [[Nikolaï Raïevski]]
+### 9. La prise de la grande redoute de [[Nikolaï Raïevski]]
 
 Vers le début de l'après-midi, les Français lancent une nouvelle offensive contre la grande redoute.
 
@@ -380,7 +385,7 @@ Cependant, [[Mikhaïl Koutouzov]] conserve encore une grande partie de son armé
 
 La bataille n'est donc pas terminée.
 
-## 10. Les combats sur l'aile gauche française : les Polonais de [[Józef Poniatowski]]
+### 10. Les combats sur l'aile gauche française : les Polonais de [[Józef Poniatowski]]
 
 Pendant les attaques contre le centre et l'aile gauche russes, le Ve corps de [[Józef Poniatowski]] combat sur l'aile droite française.
 
@@ -398,7 +403,7 @@ Poniatowski parvient à obtenir certains succès locaux, mais il ne réussit pas
 
 Son intervention contribue néanmoins à maintenir la pression sur les forces de Koutouzov.
 
-## 11. Napoléon refuse d'engager la Garde impériale
+### 11. Napoléon refuse d'engager la Garde impériale
 
 Au cours de l'après-midi, la situation militaire devient particulièrement incertaine.
 
@@ -422,7 +427,7 @@ Cette décision fait encore aujourd'hui l'objet de débats parmi les historiens.
 
 Certains estiment qu'un engagement supplémentaire aurait pu provoquer l'effondrement russe. D'autres considèrent que les conditions du champ de bataille ne permettaient pas de garantir un tel résultat.
 
-## 12. La fin des combats : les Russes se retirent
+### 12. La fin des combats : les Russes se retirent
 
 À la fin de la journée, les combats diminuent progressivement en intensité.
 
@@ -444,7 +449,7 @@ Il a obtenu une victoire tactique, mais il n'a pas réussi à détruire l'armée
 
 La bataille de la Moskova est terminée.
 
-## 13. Le bilan humain : une victoire extrêmement coûteuse
+### 13. Le bilan humain : une victoire extrêmement coûteuse
 
 La bataille de la Moskova est l'un des affrontements les plus meurtriers des guerres napoléoniennes.
 
@@ -464,9 +469,9 @@ Les hommes expérimentés, les officiers et les chevaux perdus ne peuvent pas ê
 
 La victoire française est donc obtenue à un prix immense.
 
-# Conséquences
+## Conséquences
 
-## La route de Moscou est ouverte
+### La route de Moscou est ouverte
 
 La retraite russe permet à Napoléon de poursuivre son avancée vers Moscou.
 
@@ -484,7 +489,7 @@ La population a fui et les autorités russes ont quitté les lieux.
 
 L'occupation de Moscou ne produit donc pas le résultat politique attendu.
 
-## L'incendie de Moscou (1812)
+### L'incendie de Moscou (1812)
 
 Peu après l'arrivée des Français, des incendies se déclarent dans plusieurs quartiers de Moscou.
 
@@ -502,7 +507,7 @@ La prise de Moscou devient ainsi un succès militaire sans véritable bénéfice
 
 L'incendie de Moscou ne résulte pas d'une révolte populaire contre l'occupation française. Il s'inscrit dans le contexte du retrait des autorités russes et d'une stratégie visant à empêcher Napoléon de profiter pleinement de sa conquête. En détruisant une partie de leur propre capitale, les Russes privent les Français de ressources et de moyens d'installation. Napoléon possède désormais Moscou, mais cette conquête ne lui apporte pas les avantages politiques et militaires espérés.
 
-## L'attente d'une paix qui ne vient pas
+### L'attente d'une paix qui ne vient pas
 
 Napoléon décide de rester à Moscou dans l'espoir qu'[[Alexandre Ier de Russie (23 décembre 1777-1er décembre 1825)]] accepte finalement de négocier.
 
@@ -520,7 +525,7 @@ Napoléon finit par comprendre qu'il ne peut pas rester indéfiniment dans une v
 
 Le **19 octobre 1812**, la [[Grande Armée]] commence son retrait de [[Moscou]].
 
-## La retraite de Russie (octobre-décembre 1812)
+### La retraite de Russie (octobre-décembre 1812)
 
 La retraite devient rapidement une catastrophe pour l'armée française.
 
@@ -548,7 +553,7 @@ En décembre 1812, les restes de l'armée française quittent le territoire russ
 
 La campagne est un désastre.
 
-## L'affaiblissement de l'Empire français
+### L'affaiblissement de l'Empire français
 
 La catastrophe de Russie bouleverse profondément l'équilibre politique européen.
 
@@ -568,9 +573,9 @@ La guerre reprend à une échelle européenne.
 
 La défaite de la campagne de Russie marque ainsi le début du déclin militaire de son Empire.
 
-## Une bataille devenue mythique
+### Une bataille devenue mythique
 
-### Une victoire française sans décision stratégique
+#### Une victoire française sans décision stratégique
 
 La bataille de la Moskova constitue un paradoxe dans l'histoire militaire de Napoléon.
 
@@ -582,7 +587,7 @@ L'armée russe conserve suffisamment de forces pour poursuivre la guerre et Mosc
 
 [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] a gagné une bataille, mais il n'a pas gagné la guerre.
 
-### Une bataille d'usure particulièrement meurtrière
+#### Une bataille d'usure particulièrement meurtrière
 
 Contrairement à [[Austerlitz]], où Napoléon avait réussi à exploiter les erreurs de ses adversaires pour provoquer leur désorganisation, la Moskova est principalement une bataille d'usure.
 
@@ -594,7 +599,7 @@ L'artillerie joue un rôle déterminant : les bombardements répétés détruise
 
 La bataille démontre qu'une armée peut perdre le contrôle du terrain sans être nécessairement détruite.
 
-### Le début du déclin de Napoléon
+#### Le début du déclin de Napoléon
 
 La Moskova est souvent considérée comme l'un des derniers grands succès militaires de Napoléon avant l'effondrement de son système impérial.
 
@@ -604,7 +609,7 @@ La retraite qui suit détruit une grande partie de la Grande Armée et encourage
 
 La campagne de Russie transforme ainsi profondément le rapport de force en Europe.
 
-### Une victoire qui ne doit pas faire oublier les hommes
+#### Une victoire qui ne doit pas faire oublier les hommes
 
 Derrière les représentations militaires de la bataille se trouvent des dizaines de milliers de soldats français, russes et étrangers.
 

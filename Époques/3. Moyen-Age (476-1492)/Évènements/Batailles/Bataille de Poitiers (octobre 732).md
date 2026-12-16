@@ -2,8 +2,12 @@
 aliases:
   - Bataille de Tours
 ---
+# Bataille de Poitiers (octobre 732)
 
-# Informations générales
+![[assets/Steuben_-_Bataille_de_Poitiers.png|550]]
+*La bataille de Poitiers vue par C. de Steuben, XIXe siècle*
+
+## Informations générales
 
 - **Date :** Octobre 732 (date exacte discutée)
 - **Lieu :** Entre Poitiers et Tours, dans l'actuelle France (emplacement exact inconnu)
@@ -14,9 +18,9 @@ aliases:
 - **Issue :** Victoire franque
 - **Conséquence immédiate :** Retraite de l'armée omeyyade et mort de son commandant
 
-## Contexte historique
+### Contexte historique
 
-### L'expansion musulmane en Gaule (711–721)
+#### L'expansion musulmane en Gaule (711–721)
 
 Au début du VIIIe siècle, le monde musulman connaît une importante expansion territoriale sous l'impulsion du califat omeyyade, dont le centre politique se trouve à Damas.
 
@@ -28,7 +32,7 @@ En **721**, le gouverneur omeyyade [[Al-Samh ibn Malik al-Khawlani]] lance une e
 
 Cette victoire constitue un coup d'arrêt important à l'expansion omeyyade en Aquitaine. Elle ne met cependant pas fin aux incursions en Gaule.
 
-### L'expédition d'[[Abd al-Rahman al-Ghafiqi (-octobre 732)]] (732)
+#### L'expédition d'[[Abd al-Rahman al-Ghafiqi (-octobre 732)]] (732)
 
 Une dizaine d'années plus tard, [[Abd al-Rahman al-Ghafiqi (-octobre 732)]], gouverneur d'[[Al-Andalus]], organise une nouvelle expédition militaire au-delà des Pyrénées.
 
@@ -40,9 +44,9 @@ Affaibli par sa défaite, [[Eudes d'Aquitaine (vers 660-vers 735)]] comprend qu'
 
 Malgré leurs rivalités politiques antérieures, les deux dirigeants s'allient face à la menace commune.
 
-## Déroulement de la bataille
+### Déroulement de la bataille
 
-### La marche vers Tours
+#### La marche vers Tours
 
 Après sa victoire contre [[Eudes d'Aquitaine (vers 660-vers 735)]], [[Abd al-Rahman al-Ghafiqi (-octobre 732)]] poursuit sa progression vers le nord. Son armée traverse l'[[Aquitaine]] et se dirige vers [[Tours]], vraisemblablement attirée par les richesses de la région et notamment celles de la [[basilique Saint-Martin]].
 
@@ -52,7 +56,7 @@ Son objectif est d'empêcher l'armée adverse de poursuivre sa progression vers 
 
 Il choisit de se porter à sa rencontre dans une région située entre [[Poitiers]] et [[Tours]]. Le lieu exact de l'affrontement demeure inconnu.
 
-### La préparation et le positionnement des armées
+#### La préparation et le positionnement des armées
 
 Les deux armées finissent par se retrouver face à face. Les sources évoquent une période d'observation et d'escarmouches qui aurait duré environ sept jours.
 
@@ -66,7 +70,7 @@ Cette disposition aurait permis aux Francs de résister aux attaques de l'armée
 
 Les détails précis de la tactique employée restent toutefois inconnus. Les sources ne permettent notamment pas de déterminer avec certitude les effectifs des deux armées ni la composition exacte de leurs formations.
 
-### L'affrontement
+#### L'affrontement
 
 Après plusieurs jours de face-à-face, les deux armées engagent finalement le combat.
 
@@ -80,7 +84,7 @@ C'est alors qu'un événement vient bouleverser la situation : [[Abd al-Rahman a
 
 La disparition du commandant omeyyade constitue un coup dur pour son armée. Les circonstances précises de sa mort ne sont pas connues, mais sa disparition contribue probablement à fragiliser le commandement et la cohésion des troupes.
 
-### Le retrait de l'armée omeyyade
+#### Le retrait de l'armée omeyyade
 
 Au matin suivant, les Francs constatent que le camp adverse semble toujours intact. Les tentes et les équipements sont encore en place, mais les combattants ont disparu.
 
@@ -94,7 +98,7 @@ Les raisons exactes de ce retrait restent incertaines. La mort d'[[Abd al-Rahman
 
 La bataille se termine ainsi par une victoire franque, sans que les sources permettent de connaître précisément l'ampleur des pertes subies par chaque camp.
 
-## Conséquences
+### Conséquences
 
 **Le renforcement de [[Charles Martel (vers 688-22 octobre 741)]] :** Cette victoire constitue un événement majeur dans l'affirmation de son autorité. Il apparaît comme un dirigeant capable de défendre les territoires francs contre une armée extérieure et de rallier à lui des forces auparavant rivales.
 
@@ -104,7 +108,7 @@ La bataille se termine ainsi par une victoire franque, sans que les sources perm
 
 **La consolidation du pouvoir carolingien :** La victoire participe au prestige de [[Charles Martel (vers 688-22 octobre 741)]] et de sa famille. Elle contribue indirectement à préparer l'ascension de son fils [[Pépin III le Bref (vers 714-24 septembre 768)]], puis celle de son petit-fils [[Charlemagne]].
 
-## Une bataille devenue mythique
+### Une bataille devenue mythique
 
 La bataille de Poitiers occupe une place considérable dans la mémoire historique européenne. Elle a longtemps été présentée comme le moment où Charles Martel aurait stoppé définitivement l'expansion musulmane en Europe occidentale.
 

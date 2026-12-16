@@ -1,4 +1,9 @@
-# Informations générales
+# Charlemagne
+
+![[assets/Albrecht_Dürer_-_Emperor_Charlemagne.jpg|300]]
+*Charlemagne, portrait imaginaire par A. Dürer, XVIe siècle*
+
+## Informations générales
 
 - **Nom complet :** Charles Ier le Grand, dit Charlemagne (en latin _Carolus Magnus_)
 - **Naissance :** probablement en **747 ou 748**, dans le royaume franc ; le lieu exact est inconnu
@@ -15,7 +20,7 @@
 - **Capitale politique principale :** [[Aix-la-Chapelle]]
 - **Religion :** christianisme, catholicisme latin
 
-## Contexte historique : l'héritage des Carolingiens
+### Contexte historique : l'héritage des Carolingiens
 
 Charlemagne naît dans une famille qui a progressivement pris le contrôle du royaume des Francs. Depuis plusieurs générations, les ancêtres de Charlemagne occupent la fonction de maire du palais, une charge qui leur permet de diriger concrètement les affaires politiques et militaires du royaume, alors même que les rois mérovingiens conservent officiellement le trône.
 
@@ -31,9 +36,9 @@ Dans ce contexte, Charlemagne poursuit plusieurs objectifs qui se renforcent mut
 
 Son règne aboutit à la constitution d'un immense ensemble politique en Europe occidentale et centrale. Son couronnement impérial en **800** donne une nouvelle dimension à cette construction : Charlemagne ne se présente plus seulement comme le roi d'un peuple, mais comme le souverain d'un empire chrétien.
 
-# Biographie
+## Biographie
 
-## 1. Jeunesse et formation au sein de la dynastie carolingienne (vers 747–768)
+### 1. Jeunesse et formation au sein de la dynastie carolingienne (vers 747–768)
 
 Charles naît probablement en **747 ou 748**, sous le règne de son père [[Pépin III le Bref (vers 714-24 septembre 768)]]. Il grandit dans un environnement politique et militaire particulièrement favorable à l'affirmation de la puissance carolingienne. Sa famille exerce déjà une autorité considérable sur les Francs et entretient des relations étroites avec l'Église.
 
@@ -43,7 +48,7 @@ Contrairement à certains souverains de l'époque, Charlemagne ne semble jamais 
 
 Son père lui transmet progressivement une expérience du pouvoir. Charlemagne participe notamment aux affaires militaires et politiques du royaume avant même son accession au trône. Il est donc préparé à succéder à Pépin III, mais la mort de celui-ci va provoquer un partage du royaume entre ses deux fils.
 
-## 2. Le partage du royaume avec [[Carloman Ier (751-771)]] (768–771)
+### 2. Le partage du royaume avec [[Carloman Ier (751-771)]] (768–771)
 
 À la mort de [[Pépin III le Bref (vers 714-24 septembre 768)]], le **24 septembre 768**, le royaume franc est partagé entre ses deux fils, conformément à la tradition successorale franque.
 
@@ -69,7 +74,7 @@ Charlemagne ne leur laisse toutefois pas la possibilité de reprendre le pouvoir
 
 Cette réunification constitue une étape fondamentale de son règne : elle lui permet de disposer de ressources militaires et politiques beaucoup plus importantes et de poursuivre une politique d'expansion à l'échelle de l'ensemble du royaume.
 
-## 3. La conquête du royaume lombard et l'intervention en Italie (773–774)
+### 3. La conquête du royaume lombard et l'intervention en Italie (773–774)
 
 La situation de la papauté constitue l'un des premiers grands enjeux du règne de Charlemagne.
 
@@ -101,7 +106,7 @@ Cette conquête a plusieurs conséquences majeures :
 
 La conquête lombarde marque ainsi le début de la constitution d'un ensemble politique dépassant largement les frontières traditionnelles du royaume franc.
 
-## 4. La longue guerre contre les Saxons (772–804)
+### 4. La longue guerre contre les Saxons (772–804)
 
 Après la conquête de la Lombardie, Charlemagne concentre une grande partie de ses efforts sur les territoires saxons, situés au nord-est du royaume franc, dans une région correspondant principalement au nord de l'actuelle [[Allemagne]].
 
@@ -129,7 +134,7 @@ En **804**, après plus de trente années de conflit, la conquête de la Saxe es
 
 Cette longue guerre transforme profondément l'Europe centrale. Les frontières franques progressent vers le nord et l'est, tandis que le christianisme latin s'implante dans des régions qui lui étaient auparavant étrangères. Toutefois, cette expansion s'accompagne de violences considérables et d'une christianisation largement imposée par la force.
 
-## 5. L'expédition en Espagne et l'échec de Roncevaux (778)
+### 5. L'expédition en Espagne et l'échec de Roncevaux (778)
 
 Charlemagne s'intéresse également à la péninsule Ibérique, où plusieurs pouvoirs musulmans contrôlent une grande partie du territoire. Le nord de la péninsule demeure toutefois fragmenté entre des principautés chrétiennes, des pouvoirs musulmans locaux et des territoires pyrénéens relativement autonomes.
 
@@ -159,7 +164,7 @@ La marche est constituée de plusieurs territoires gouvernés par des comtes, ch
 
 L'expédition de **778** constitue donc un échec dans ses objectifs initiaux, mais les campagnes ultérieures permettent d'établir durablement une présence franque au sud des Pyrénées.
 
-## 6. La soumission de la Bavière et l'expansion vers l'Europe centrale (788–796)
+### 6. La soumission de la Bavière et l'expansion vers l'Europe centrale (788–796)
 
 Après avoir consolidé son autorité en Italie et poursuivi la conquête de la Saxe, Charlemagne cherche à renforcer son contrôle sur les territoires germaniques.
 
@@ -187,7 +192,7 @@ Cette expansion entraîne également le développement de relations avec plusieu
 
 La conquête de la Bavière et l'affaiblissement des Avars renforcent considérablement la puissance carolingienne. Charlemagne contrôle désormais un vaste espace allant de l'Atlantique jusqu'aux régions situées à l'est du Danube.
 
-## 7. La consolidation des frontières et l'apparition des premières menaces extérieures (fin du VIIIe siècle–début du IXe siècle)
+### 7. La consolidation des frontières et l'apparition des premières menaces extérieures (fin du VIIIe siècle–début du IXe siècle)
 
 L'agrandissement du royaume franc oblige Charlemagne à organiser la défense de frontières de plus en plus étendues.
 
@@ -209,7 +214,7 @@ En **800**, il commence à organiser une défense navale dans plusieurs ports, n
 
 La puissance carolingienne reste considérable, mais l'étendue de l'Empire rend sa défense de plus en plus complexe. Les menaces ne viennent plus uniquement des grandes puissances voisines : elles proviennent également de groupes capables de mener des attaques rapides sur des territoires très éloignés les uns des autres.
 
-## 8. La construction d'un pouvoir impérial et le couronnement de l'an 800 (795–800)
+### 8. La construction d'un pouvoir impérial et le couronnement de l'an 800 (795–800)
 
 À mesure que ses conquêtes s'accumulent, Charlemagne acquiert une autorité qui dépasse largement celle des anciens rois francs.
 
@@ -245,7 +250,7 @@ Charlemagne ne cherche pas nécessairement à conquérir l'ensemble de l'ancien 
 
 Le couronnement de **800** marque ainsi l'aboutissement politique de plusieurs décennies d'expansion et de rapprochement avec l'Église romaine. Il donne une légitimité nouvelle à l'ensemble carolingien et contribue à faire émerger une conception occidentale de l'Empire chrétien.
 
-## 9. L'organisation administrative et politique de l'Empire (fin du VIIIe siècle–début du IXe siècle)
+### 9. L'organisation administrative et politique de l'Empire (fin du VIIIe siècle–début du IXe siècle)
 
 La création d'un empire aussi vaste pose à Charlemagne un problème essentiel : comment gouverner des territoires éloignés, peuplés de populations différentes et dotés de traditions politiques parfois incompatibles ?
 
@@ -253,7 +258,7 @@ Le souverain ne dispose ni d'une administration centralisée comparable à celle
 
 Charlemagne cherche donc à renforcer les institutions héritées des Mérovingiens et développées par son père, tout en les adaptant à l'étendue de ses nouvelles possessions.
 
-### Les comtes et l'administration territoriale
+#### Les comtes et l'administration territoriale
 
 L'Empire est divisé en plusieurs circonscriptions territoriales, généralement appelées [[comtés]]. Chacune est placée sous l'autorité d'un comte, choisi parmi les membres de l'aristocratie.
 
@@ -265,7 +270,7 @@ Cette organisation permet à Charlemagne de gouverner des régions éloignées s
 
 Charlemagne cherche donc à éviter que ces responsables ne deviennent trop puissants.
 
-### Les missi dominici
+#### Les missi dominici
 
 Pour contrôler les autorités locales, Charlemagne développe le système des [[missi dominici]], littéralement les « envoyés du seigneur ».
 
@@ -277,7 +282,7 @@ Leur rôle est particulièrement important parce qu'ils représentent directemen
 
 À partir du début du IXe siècle, Charlemagne cherche à rendre leur fonctionnement plus régulier et à mieux définir leurs responsabilités.
 
-### Les capitulaires
+#### Les capitulaires
 
 Charlemagne utilise également des textes législatifs appelés [[capitulaires]]. Leur nom vient du latin _capitula_, qui signifie « chapitres », car ces textes sont organisés sous forme d'articles.
 
@@ -301,7 +306,7 @@ Le _Capitulare de villis_, dont la datation exacte reste discutée, rassemble qu
 
 Ces textes permettent de diffuser les décisions du souverain dans l'ensemble de ses territoires. Ils ne remplacent cependant pas les droits locaux : Charlemagne conserve souvent les lois propres aux peuples soumis, notamment celles des Lombards, des Bavarois et des Saxons.
 
-### La fidélité personnelle et les liens de vassalité
+#### La fidélité personnelle et les liens de vassalité
 
 Le gouvernement carolingien repose également sur les relations personnelles entre le souverain et les grands aristocrates.
 
@@ -311,7 +316,7 @@ Ces relations contribuent à former un réseau de dépendances personnelles qui 
 
 Cependant, cette organisation dépend fortement de la fidélité des individus. Elle ne garantit pas que les mêmes relations seront respectées par les générations suivantes.
 
-### Les assemblées générales
+#### Les assemblées générales
 
 Charlemagne réunit régulièrement les grands du royaume lors d'assemblées politiques, souvent organisées au printemps.
 
@@ -321,7 +326,7 @@ Les assemblées jouent donc un rôle essentiel dans le fonctionnement du gouvern
 
 L'ensemble de ces institutions contribue à renforcer la cohésion de l'Empire carolingien. Toutefois, leur fonctionnement dépend largement de la présence et de la capacité d'intervention personnelle de l'empereur.
 
-## 10. Aix-la-Chapelle et la Renaissance carolingienne (vers 790–814)
+### 10. Aix-la-Chapelle et la Renaissance carolingienne (vers 790–814)
 
 Charlemagne ne cherche pas uniquement à agrandir son territoire. Il souhaite également renforcer la culture religieuse et intellectuelle de son Empire.
 
@@ -331,7 +336,7 @@ Cette situation préoccupe Charlemagne, qui considère que la qualité de l'inst
 
 Il cherche donc à améliorer la formation des clercs, à développer les écoles et à corriger les erreurs présentes dans les textes utilisés par les établissements religieux.
 
-### La cour d'Aix-la-Chapelle
+#### La cour d'Aix-la-Chapelle
 
 À partir des dernières décennies du VIIIe siècle, Charlemagne accorde une importance croissante à [[Aix-la-Chapelle]], située dans l'actuelle Allemagne.
 
@@ -343,7 +348,7 @@ La chapelle palatine, construite à la fin du VIIIe siècle et consacrée en **8
 
 La ville n'est cependant pas une capitale au sens moderne du terme. Le souverain continue de se déplacer dans ses territoires, notamment pour surveiller l'administration, rencontrer les grands et organiser les campagnes militaires.
 
-### Alcuin et les intellectuels de la cour
+#### Alcuin et les intellectuels de la cour
 
 Charlemagne s'entoure de plusieurs savants et religieux venus de différentes régions de l'Europe chrétienne.
 
@@ -360,7 +365,7 @@ D'autres personnalités participent à cette activité intellectuelle :
 
 Cette diversité montre que la cour carolingienne ne se limite pas à une aristocratie franque. Elle attire des hommes de savoir venus de plusieurs régions européennes.
 
-### Les écoles et la réforme de l'écriture
+#### Les écoles et la réforme de l'écriture
 
 Charlemagne encourage le développement des écoles auprès des évêchés et des monastères. Il souhaite que les religieux apprennent à lire correctement les textes bibliques, à écrire le latin et à comprendre les principes fondamentaux de la doctrine chrétienne.
 
@@ -372,7 +377,7 @@ De nombreux ouvrages religieux et antiques sont copiés ou corrigés. Cette acti
 
 La réforme concerne également les textes liturgiques et les pratiques religieuses. Charlemagne cherche à harmoniser les usages chrétiens de ses différents territoires autour des traditions de l'Église romaine.
 
-### La Renaissance carolingienne
+#### La Renaissance carolingienne
 
 L'ensemble de ces transformations est aujourd'hui désigné sous le nom de [[Renaissance carolingienne]].
 
@@ -384,7 +389,7 @@ Les effets de ce mouvement dépassent toutefois le règne de Charlemagne. Les é
 
 La Renaissance carolingienne constitue ainsi l'un des héritages culturels les plus durables du règne de Charlemagne.
 
-## 11. La politique religieuse et l'unification chrétienne de l'Empire
+### 11. La politique religieuse et l'unification chrétienne de l'Empire
 
 La religion occupe une place centrale dans la conception que Charlemagne se fait de son pouvoir.
 
@@ -410,7 +415,7 @@ Charlemagne cherche ainsi à faire de son Empire un espace chrétien relativemen
 
 Cette politique renforce le rôle de l'Église dans le fonctionnement de l'État, mais elle contribue également à faire du pouvoir religieux un instrument de gouvernement.
 
-## 12. Les relations avec l'[[Empire byzantin]] et les autres puissances (800–812)
+### 12. Les relations avec l'[[Empire byzantin]] et les autres puissances (800–812)
 
 Le couronnement impérial de Charlemagne provoque une situation diplomatique délicate avec l'[[Empire byzantin]].
 
@@ -438,7 +443,7 @@ Enfin, ses relations avec le calife abbasside [[Haroun al-Rachid]] constituent u
 
 Cette diplomatie montre que Charlemagne ne gouverne pas seulement un ensemble territorial européen. Il cherche également à faire reconnaître son pouvoir parmi les principales puissances politiques et religieuses de son époque.
 
-## 13. La succession impériale et les dernières années du règne (806–813)
+### 13. La succession impériale et les dernières années du règne (806–813)
 
 À mesure qu'il vieillit, Charlemagne doit préparer la transmission de son immense empire.
 
@@ -468,7 +473,7 @@ Cette décision constitue une étape importante : Charlemagne cherche à éviter
 
 Il confie donc progressivement à Louis la responsabilité de lui succéder à la tête de l'ensemble carolingien.
 
-## 14. La famille et la politique matrimoniale
+### 14. La famille et la politique matrimoniale
 
 La vie familiale de Charlemagne est étroitement liée à l'exercice du pouvoir. Ses mariages lui permettent de nouer des alliances avec différentes familles aristocratiques et de renforcer son influence sur les territoires qu'il contrôle.
 
@@ -503,7 +508,7 @@ Sa politique familiale reste toutefois marquée par les décès prématurés de 
 
 National Geographic+3
 
-## 15. La mort de Charlemagne (814)
+### 15. La mort de Charlemagne (814)
 
 Au cours des dernières années de son règne, Charlemagne continue de gouverner son Empire depuis [[Aix-la-Chapelle]]. Son activité militaire diminue progressivement, même si les opérations défensives et les interventions aux frontières se poursuivent.
 
@@ -517,7 +522,7 @@ Son fils [[Louis Ier le Pieux]] lui succède sans contestation immédiate majeur
 
 La disparition de Charlemagne marque la fin d'un règne exceptionnellement long. En près d'un demi-siècle, il a transformé un royaume franc déjà puissant en un empire qui domine une grande partie de l'Europe occidentale et centrale.
 
-## 16. L'héritage de Charlemagne et la division de l'Empire (814–843)
+### 16. L'héritage de Charlemagne et la division de l'Empire (814–843)
 
 Charlemagne laisse à son fils un empire dont l'unité repose largement sur sa personne, sur son autorité militaire et sur les liens de fidélité qu'il a établis avec les grands du royaume.
 

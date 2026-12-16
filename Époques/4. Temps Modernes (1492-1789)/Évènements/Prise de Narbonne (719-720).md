@@ -1,4 +1,6 @@
-# Informations générales
+# Prise de Narbonne (719-720)
+
+## Informations générales
 
 - **Date :** Vers l'été 719 (certaines sources retiennent 720)
 - **Lieu :** [[Narbonne]], en [[Septimanie]] (actuelle France)
@@ -8,9 +10,9 @@
 - **Issue :** Victoire omeyyade
 - **Conséquence immédiate :** Prise de Narbonne et établissement d'une présence militaire musulmane durable en Septimanie
 
-# Contexte historique
+## Contexte historique
 
-## L'effondrement du royaume wisigothique
+### L'effondrement du royaume wisigothique
 
 Au début du VIIIe siècle, la péninsule Ibérique est dominée par le royaume wisigothique, dont la capitale est Tolède.
 
@@ -20,7 +22,7 @@ La conquête se poursuit rapidement dans la péninsule Ibérique. Cependant, cer
 
 La [[Septimanie]], région située au nord des Pyrénées et correspondant approximativement au Languedoc actuel, constitue le dernier grand territoire wisigothique au nord de la péninsule Ibérique.
 
-## La progression musulmane vers les Pyrénées
+### La progression musulmane vers les Pyrénées
 
 Après la conquête de l'essentiel de la péninsule Ibérique, les gouverneurs musulmans cherchent à étendre leur domination au-delà des Pyrénées.
 
@@ -30,7 +32,7 @@ Narbonne représente un objectif particulièrement important. Ancienne capitale 
 
 Sa conquête permettrait aux forces musulmanes de disposer d'une base militaire pour poursuivre leur progression en Gaule.
 
-## [[Al-Samh ibn Malik al-Khawlani]]
+### [[Al-Samh ibn Malik al-Khawlani]]
 
 En **719**, [[Al-Samh ibn Malik al-Khawlani]] devient gouverneur d'[[Al-Andalus]], territoire musulman correspondant à la majeure partie de la péninsule Ibérique.
 
@@ -40,9 +42,9 @@ Son objectif est de soumettre [[Narbonne]] et de renforcer la présence omeyyade
 
 La conquête de la ville constitue l'une des principales opérations militaires de son gouvernement.
 
-# Déroulement du siège
+## Déroulement du siège
 
-## L'arrivée des forces omeyyades
+### L'arrivée des forces omeyyades
 
 Vers le milieu de l'année **719**, [[Al-Samh ibn Malik al-Khawlani]] conduit ses troupes vers [[Narbonne]].
 
@@ -50,7 +52,7 @@ Les forces musulmanes assiègent la ville, qui demeure défendue par les Wisigot
 
 La ville finit néanmoins par tomber aux mains des assaillants.
 
-## La chute de Narbonne
+### La chute de Narbonne
 
 La prise de Narbonne entraîne de lourdes conséquences pour sa population.
 
@@ -60,7 +62,7 @@ Ce récit médiéval doit être considéré avec prudence : les sources ne perme
 
 Après la conquête, les forces musulmanes installent une garnison dans la ville afin d'en assurer le contrôle militaire.
 
-## La progression vers le reste de la Septimanie
+### La progression vers le reste de la Septimanie
 
 Après la prise de Narbonne, les forces omeyyades poursuivent leur expansion dans la région.
 
@@ -70,7 +72,7 @@ Au cours des années suivantes, plusieurs autres villes passent sous domination 
 
 La domination musulmane s'étend ainsi progressivement sur une grande partie de la Septimanie.
 
-## La campagne contre Toulouse (721)
+### La campagne contre Toulouse (721)
 
 Après avoir consolidé ses positions dans la région, [[Al-Samh ibn Malik al-Khawlani]] entreprend une nouvelle campagne militaire en direction de Toulouse.
 
@@ -80,7 +82,7 @@ Celui-ci rassemble une armée et vient porter secours à [[Toulouse]]. Les force
 
 Son lieutenant, [[Abd al-Rahman al-Ghafiqi (-octobre 732)]], organise le repli des troupes survivantes vers [[Narbonne]] et la péninsule Ibérique.
 
-# Conséquences
+## Conséquences
 
 **L'établissement d'une présence musulmane en [[Septimanie]] :** La prise de [[Narbonne]] permet aux Omeyyades de disposer d'une base militaire durable au nord des Pyrénées. La région devient une province musulmane intégrée à [[Al-Andalus]].
 
@@ -92,7 +94,7 @@ Son lieutenant, [[Abd al-Rahman al-Ghafiqi (-octobre 732)]], organise le repli d
 
 **La future confrontation avec les Francs :** La présence musulmane en Septimanie devient un enjeu stratégique pour les souverains francs. [[Charles Martel (vers 688-22 octobre 741)]] entreprendra plusieurs campagnes contre ces territoires, notamment en **737**, sans parvenir à reprendre Narbonne.
 
-# Une conquête aux sources limitées
+## Une conquête aux sources limitées
 
 La prise de Narbonne est principalement connue grâce à des chroniques chrétiennes et à des témoignages arabes postérieurs.
 

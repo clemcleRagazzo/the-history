@@ -1,4 +1,6 @@
-# Informations générales
+# Rollon (vers 860-vers 933)
+
+## Informations générales
 
 - **Nom complet :** Rollon (en vieux norrois : Hrólfr ; en latin : Rollo)
 - **Surnoms :** Rollon le Marcheur (traditionnellement attribué)
@@ -16,7 +18,7 @@
   - Guillaume Longue-Épée (vers 893-942), son fils et successeur.
   - Gerloc (ou Adèle de Normandie), qui épouse Guillaume III d'Aquitaine selon la tradition.
 
-## Contexte historique :
+### Contexte historique :
 
 Rollon vit à une époque où l'[[Empire carolingien]] est profondément affaibli. Depuis la mort de [[Charlemagne (vers 747-814)]] en **814**, ses successeurs peinent à maintenir l'unité de l'empire. Les rivalités entre héritiers, les guerres civiles et les divisions territoriales fragilisent progressivement le pouvoir royal.
 
@@ -26,9 +28,9 @@ Le **[[Siège de Paris (885-886)]]**, par exemple, est particulièrement révél
 
 C'est dans ce contexte que Rollon s'impose dans la vallée de la Seine. Son installation en Neustrie va donner naissance à un nouveau territoire politique : la Normandie.
 
-## Biographie
+### Biographie
 
-## 1. Origines et premières expéditions vikings (vers 860-911)
+### 1. Origines et premières expéditions vikings (vers 860-911)
 
 Les origines de Rollon restent difficiles à établir. Les sources médiévales ne s'accordent pas sur son lieu de naissance. Certaines traditions le présentent comme un noble norvégien contraint à l'exil, tandis que d'autres lui attribuent des origines danoises.
 
@@ -44,7 +46,7 @@ Selon les récits normands, il aurait notamment pris pour compagne [[Poppa de Ba
 
 À cette époque, Rollon n'est pas encore un dirigeant reconnu par le pouvoir franc. Il demeure un chef militaire indépendant, dont les activités constituent une menace permanente pour les territoires du [[royaume des Francs]].
 
-## 2. Le traité de Saint-Clair-sur-Epte et la naissance de la [[Normandie]] (911-912)
+### 2. Le traité de Saint-Clair-sur-Epte et la naissance de la [[Normandie]] (911-912)
 
 Au début du Xe siècle, le royaume franc reste particulièrement vulnérable aux incursions vikings. Le roi [[Charles III le Simple (879-929)]] peine à protéger efficacement ses territoires.
 
@@ -58,7 +60,7 @@ Cette défaite constitue un tournant. Rollon conserve une force militaire import
 
 Les deux camps ont donc intérêt à négocier.
 
-### Le [[traité de Saint-Clair-sur-Epte (911)]]
+#### Le [[traité de Saint-Clair-sur-Epte (911)]]
 
 Dans les derniers mois de **911**, des négociations aboutissent à un accord traditionnellement appelé [[Traité de Saint-Clair-sur-Epte (911)]], conclu entre [[Rollon (vers 860-vers 933)]] et [[Charles III le Simple (879-929)]].
 
@@ -83,7 +85,7 @@ En échange de son engagement à défendre le royaume contre les autres incursio
 
 Il doit également reconnaître l'autorité du roi franc et accepter de se convertir au christianisme.
 
-### Pourquoi Rollon devient-il le premier dirigeant de la Normandie ?
+#### Pourquoi Rollon devient-il le premier dirigeant de la Normandie ?
 
 Il faut comprendre que Rollon n'est pas simplement récompensé pour avoir cessé ses attaques.
 
@@ -95,7 +97,7 @@ Rollon devient ainsi responsable de la protection d'une région particulièremen
 
 Cette concession constitue l'acte fondateur de ce qui deviendra la [[Normandie]]. Le nom de cette région provient d'ailleurs des hommes du Nord, les _Northmen_, dont sont issus les Normands.
 
-### Le baptême de Rollon (912)
+#### Le baptême de Rollon (912)
 
 En **912**, Rollon reçoit le baptême à [[Rouen]], selon la tradition historique.
 
@@ -113,7 +115,7 @@ Il est traditionnellement considéré comme le premier duc de Normandie, même s
 
 Il devient ainsi le premier dirigeant d'une nouvelle principauté territoriale, à l'origine de la future Normandie.
 
-## 3. Consolidation du pouvoir et organisation de la Normandie (912-927)
+### 3. Consolidation du pouvoir et organisation de la Normandie (912-927)
 
 Après son baptême, Rollon entreprend de consolider son autorité sur les territoires qui lui ont été confiés.
 
@@ -125,7 +127,7 @@ Il encourage progressivement l'installation des Scandinaves dans la région. Ses
 
 Rollon conserve néanmoins une identité politique et militaire fortement marquée par ses origines nordiques.
 
-### La transformation de la société normande
+#### La transformation de la société normande
 
 La coexistence entre les Scandinaves et les populations franques entraîne progressivement une transformation culturelle.
 
@@ -140,7 +142,7 @@ En parallèle, les traditions scandinaves continuent d'influencer la société n
 
 Cette fusion contribue à faire émerger une identité normande distincte.
 
-### L'extension du territoire
+#### L'extension du territoire
 
 En **924**, Rollon bénéficie d'une nouvelle concession territoriale accordée par le roi [[Raoul de France (vers 890-936)]], successeur de [[Charles III le Simple (879-929)]].
 
@@ -150,7 +152,7 @@ Le territoire placé sous l'autorité normande s'étend donc progressivement au-
 
 Il faut toutefois distinguer les concessions royales de la prise de contrôle effective des territoires : l'expansion de l'autorité normande s'effectue progressivement et ne correspond pas nécessairement aux frontières des concessions initiales.
 
-## 4. La succession et la fin du règne de Rollon (927-933)
+### 4. La succession et la fin du règne de Rollon (927-933)
 
 Vers **927**, Rollon transmet progressivement le pouvoir à son fils [[Guillaume Longue-Épée (vers 893-942)]].
 
@@ -168,7 +170,7 @@ En **933**, le roi [[Raoul de France (vers 890-936)]] accorde d'ailleurs à [[Gu
 
 Cette extension contribue à rapprocher le territoire normand de ses frontières historiques.
 
-## 5. Héritage historique
+### 5. Héritage historique
 
 Rollon est considéré comme le fondateur de la [[Normandie]] et le premier représentant de la dynastie des premiers ducs normands.
 

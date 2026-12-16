@@ -1,4 +1,6 @@
-# **Informations générales**
+# Bataille de Ligny (16 juin 1815)
+
+## **Informations générales**
 
 - **Date :** 16 juin 1815.
 - **Lieu :** Ligny, près de Fleurus, dans la province de Namur, en Belgique actuelle.
@@ -15,9 +17,9 @@
 - **Conséquence immédiate :** L'armée prussienne est contrainte de battre en retraite, mais elle conserve sa capacité de combat et reste en mesure de rejoindre l'armée anglo-alliée.
 - **Importance historique :** Dernière grande victoire militaire de Napoléon Ier. La bataille précède de deux jours la défaite française de Waterloo et constitue un épisode majeur de la campagne de Belgique de 1815.
 
-# Contexte historique
+## Contexte historique
 
-## La chute de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] et la première Restauration (1814)
+### La chute de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] et la première Restauration (1814)
 
 Depuis 1804, [[Napoléon Ier]] dirige l'[[Empire français]] et mène une politique d'expansion militaire qui place une grande partie de l'Europe sous domination française ou sous son influence.
 
@@ -41,7 +43,7 @@ Il est alors envoyé en exil sur l'[[île d'Elbe]], en Méditerranée, tandis qu
 
 Cette période est appelée la **[[Première Restauration]]**.
 
-## Le [[Congrès de Vienne (1814-1815)]]
+### Le [[Congrès de Vienne (1814-1815)]]
 
 Pendant que [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] est en exil, les grandes puissances européennes se réunissent au congrès de Vienne afin de réorganiser politiquement et territorialement l'Europe.
 
@@ -57,7 +59,7 @@ La Prusse obtient notamment des territoires sur la rive gauche du Rhin, tandis q
 
 Les décisions du [[Congrès de Vienne (1814-1815)]] ne sont pas encore totalement achevées lorsque [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] revient au pouvoir.
 
-## Les [[Cent-Jours (1815)]]
+### Les [[Cent-Jours (1815)]]
 
 Le **1er mars 1815**, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] débarque à Golfe-Juan, dans le sud de la France, avec une petite troupe de soldats.
 
@@ -79,7 +81,7 @@ Les dirigeants réunis au [[Congrès de Vienne (1814-1815)]] le considèrent com
 
 Le **13 mars 1815**, avant même son arrivée à Paris, les grandes puissances déclarent Napoléon hors-la-loi et annoncent leur volonté de s'opposer à lui.
 
-## La [[septième coalition (1815)]]
+### La [[septième coalition (1815)]]
 
 Les puissances européennes forment une nouvelle alliance militaire contre Napoléon : la septième coalition.
 
@@ -99,7 +101,7 @@ Si les différentes armées alliées parviennent à se rejoindre, la France risq
 
 Il décide donc de prendre l'initiative et de frapper les armées britanniques et prussiennes avant qu'elles puissent coordonner leurs opérations.
 
-## La stratégie de Napoléon : vaincre séparément les armées alliées
+### La stratégie de Napoléon : vaincre séparément les armées alliées
 
 Au **printemps 1815**, deux grandes armées alliées se trouvent à proximité de la frontière française, dans l'actuelle Belgique.
 
@@ -121,7 +123,7 @@ Cette stratégie repose sur la rapidité, la concentration des forces et la capa
 
 [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] confie une partie importante de ses troupes au maréchal [[Michel Ney]], tandis que le maréchal [[Emmanuel de Grouchy]] reçoit également un commandement majeur.
 
-## La campagne de Belgique (juin 1815)
+### La campagne de Belgique (juin 1815)
 
 Le **15 juin 1815**, l'armée française franchit la frontière belge.
 
@@ -144,9 +146,9 @@ Mais la réussite de ce plan dépend de la coordination entre les différents co
 
 C'est précisément cette coordination qui va poser problème.
 
-## Le théâtre des opérations
+### Le théâtre des opérations
 
-## La région de Ligny
+### La région de Ligny
 
 Le champ de bataille se situe au sud de Bruxelles, dans une région de plaines et de petits villages agricoles.
 
@@ -167,7 +169,7 @@ Les Prussiens exploitent les villages pour organiser une défense en profondeur.
 
 La bataille sera donc particulièrement violente dans les zones habitées.
 
-## La disposition des armées
+### La disposition des armées
 
 Les Prussiens occupent une position défensive étendue.
 
@@ -189,7 +191,7 @@ Le corps du général [[Jean-Baptiste Drouet d'Erlon]] reçoit des ordres contra
 
 Cette absence prive Napoléon d'une force importante qui aurait pu renforcer son attaque contre les Prussiens.
 
-### Les commandants des deux armées
+#### Les commandants des deux armées
 
 **[[Napoléon Ier]]**
 
@@ -233,7 +235,7 @@ Il participe aux opérations contre les Prussiens et reçoit ensuite la responsa
 
 Son rôle sera particulièrement controversé lors de la campagne qui conduit à Waterloo.
 
-### Les principaux généraux français
+#### Les principaux généraux français
 
 - **[[Emmanuel de Grouchy]] :** commande une partie des forces françaises engagées contre les Prussiens. Il recevra ensuite la mission de poursuivre leur armée.
 - **[[Dominique-Joseph René Vandamme]] :** commande le IIIe corps français, engagé notamment dans les combats de Saint-Amand.
@@ -244,7 +246,7 @@ Son rôle sera particulièrement controversé lors de la campagne qui conduit à
 - **[[Charles Lefebvre-Desnouettes]] :** général de cavalerie de la Garde impériale.
 - **[[François Étienne Kellermann]] :** général de cavalerie, fils du célèbre général [[François-Christophe Kellermann]].
 
-### Les principaux généraux prussiens
+#### Les principaux généraux prussiens
 
 - **[[Gebhard Leberecht von Blücher]] :** commandant en chef de l'armée prussienne.
 - **[[August von Gneisenau]] :** chef d'état-major, il prend le commandement après la mise hors de combat de Blücher.
@@ -253,9 +255,9 @@ Son rôle sera particulièrement controversé lors de la campagne qui conduit à
 - **[[Johann von Thielmann]] :** commande le IIIe corps prussien, chargé de tenir le secteur oriental.
 - **[[Friedrich Wilhelm von Bülow]] :** commande le IVe corps prussien, qui n'arrive pas à temps pour participer à la bataille.
 
-# Déroulement de la bataille
+## Déroulement de la bataille
 
-## 1. Le 16 juin 1815 : les deux armées se préparent
+### 1. Le 16 juin 1815 : les deux armées se préparent
 
 Au matin du **16 juin 1815**, les armées françaises et prussiennes se préparent à un affrontement majeur.
 
@@ -275,7 +277,7 @@ Les Prussiens possèdent même une supériorité numérique globale, mais [[Napo
 
 La bataille commence dans l'après-midi, après plusieurs retards dans le déploiement des unités françaises.
 
-## 2. Les premiers combats : l'attaque de Saint-Amand
+### 2. Les premiers combats : l'attaque de Saint-Amand
 
 Vers le début de l'après-midi, les Français lancent leurs premières attaques contre les positions prussiennes.
 
@@ -303,7 +305,7 @@ Le village change plusieurs fois de mains.
 
 Cette résistance oblige Napoléon à consacrer une partie importante de ses forces à ce secteur.
 
-## 3. La bataille de Ligny : les Français attaquent le centre prussien
+### 3. La bataille de Ligny : les Français attaquent le centre prussien
 
 Pendant que les combats se poursuivent à Saint-Amand, le IVe corps du général [[Étienne Maurice Gérard]] attaque directement le village de Ligny.
 
@@ -329,7 +331,7 @@ Il engage donc progressivement ses réserves pour soutenir les défenseurs.
 
 Les combats se prolongent pendant plusieurs heures sans qu'aucun camp ne parvienne à obtenir une victoire décisive.
 
-## 4. La résistance prussienne : Blücher refuse de céder
+### 4. La résistance prussienne : Blücher refuse de céder
 
 Au fil de l'après-midi, les Prussiens parviennent à maintenir une grande partie de leurs positions.
 
@@ -355,7 +357,7 @@ Mais le duc de [[Arthur Wellesley|Wellington]] est lui-même engagé dans les co
 
 Les Prussiens doivent donc poursuivre la bataille sans bénéficier de l'aide britannique qu'ils espéraient.
 
-## 5. Les combats autour de Saint-Amand : les Français progressent
+### 5. Les combats autour de Saint-Amand : les Français progressent
 
 Dans le secteur occidental, les Français parviennent progressivement à renforcer leur emprise sur Saint-Amand.
 
@@ -375,7 +377,7 @@ Malgré cette résistance, les Français parviennent à maintenir une pression c
 
 Blücher doit désormais envisager la possibilité que son centre soit menacé d'une rupture.
 
-## 6. Le problème du corps de [[Jean-Baptiste Drouet d'Erlon]]
+### 6. Le problème du corps de [[Jean-Baptiste Drouet d'Erlon]]
 
 Pendant les combats, un événement particulièrement important se produit à l'écart du champ de bataille.
 
@@ -401,7 +403,7 @@ Une intervention de cette importance aurait peut-être permis de transformer la 
 
 Mais cette occasion est manquée.
 
-## 7. La situation en fin d'après-midi : les deux armées s'épuisent
+### 7. La situation en fin d'après-midi : les deux armées s'épuisent
 
 Vers la fin de l'après-midi, les combats ont déjà provoqué de lourdes pertes.
 
@@ -423,7 +425,7 @@ Il apprend que les Anglo-Alliés ne sont pas en mesure de venir soutenir Blüche
 
 Cette information renforce sa décision de porter un coup décisif contre le centre prussien.
 
-## 8. La contre-attaque prussienne : [[Gebhard Leberecht von Blücher]] engage ses réserves
+### 8. La contre-attaque prussienne : [[Gebhard Leberecht von Blücher]] engage ses réserves
 
 [[Gebhard Leberecht von Blücher]] comprend que les Français cherchent à concentrer leurs forces contre son centre.
 
@@ -445,7 +447,7 @@ Son armée commence à subir une usure importante, alors que les réserves fran�
 
 Napoléon décide alors de passer à l'offensive générale.
 
-## 9. L'intervention de la Garde impériale : le coup décisif
+### 9. L'intervention de la Garde impériale : le coup décisif
 
 Vers la fin de la journée, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] ordonne l'engagement de la Garde impériale.
 
@@ -473,7 +475,7 @@ La bataille bascule progressivement en faveur des Français.
 
 Cette attaque constitue le moment décisif de Ligny.
 
-## 10. La chute de Ligny : le centre prussien est enfoncé
+### 10. La chute de Ligny : le centre prussien est enfoncé
 
 Les forces françaises pénètrent plus profondément dans le village de Ligny.
 
@@ -495,7 +497,7 @@ La rupture de leur centre menace de séparer les différentes parties de l'armé
 
 La victoire française semble désormais acquise.
 
-## 11. La dernière charge de [[Gebhard Leberecht von Blücher]] : le maréchal est renversé
+### 11. La dernière charge de [[Gebhard Leberecht von Blücher]] : le maréchal est renversé
 
 Alors que son armée commence à reculer, [[Gebhard Leberecht von Blücher]] tente une dernière intervention personnelle.
 
@@ -523,7 +525,7 @@ La nouvelle de sa disparition temporaire provoque une inquiétude importante dan
 
 Cet épisode devient l'un des moments les plus célèbres de la bataille de Ligny.
 
-## 12. La retraite prussienne : [[August von Gneisenau]] sauve l'armée
+### 12. La retraite prussienne : [[August von Gneisenau]] sauve l'armée
 
 Après la rupture du centre, les Prussiens doivent abandonner leurs positions.
 
@@ -549,7 +551,7 @@ La retraite s'effectue dans des conditions difficiles, mais les Prussiens échap
 
 [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] remporte ainsi la bataille sans parvenir à anéantir son adversaire.
 
-## 13. Le soir du 16 juin : la victoire française
+### 13. Le soir du 16 juin : la victoire française
 
 À la fin de la journée, les Français occupent le champ de bataille.
 
@@ -571,9 +573,9 @@ Ligny constitue sa dernière victoire militaire.
 
 Mais la campagne de Belgique est loin d'être terminée.
 
-# Conséquences
+## Conséquences
 
-## La poursuite de l'armée prussienne (17 juin 1815)
+### La poursuite de l'armée prussienne (17 juin 1815)
 
 Le lendemain de la bataille, Napoléon doit déterminer la direction prise par les Prussiens.
 
@@ -595,9 +597,9 @@ Cette décision aura des conséquences déterminantes le lendemain.
 
 The Napoleon Series+1
 
-# Une bataille décisive, mais une victoire incomplète
+## Une bataille décisive, mais une victoire incomplète
 
-## La dernière victoire de Napoléon
+### La dernière victoire de Napoléon
 
 Ligny possède une place particulière dans l'histoire militaire de Napoléon.
 
@@ -611,7 +613,7 @@ Mais la victoire n'est pas suffisamment décisive pour empêcher leur coopérati
 
 L'armée prussienne conserve une capacité de combat et parvient à rejoindre Wellington.
 
-## Une erreur stratégique : ne pas détruire l'armée prussienne
+### Une erreur stratégique : ne pas détruire l'armée prussienne
 
 La victoire de Ligny ne doit pas être confondue avec la destruction de l'armée de [[Gebhard Leberecht von Blücher]].
 
@@ -628,7 +630,7 @@ La décision de [[August von Gneisenau]] de se retirer vers le nord est particul
 
 Elle permet aux Prussiens de revenir sur le champ de bataille de Waterloo.
 
-## Le rôle controversé de [[Emmanuel de Grouchy]]
+### Le rôle controversé de [[Emmanuel de Grouchy]]
 
 La responsabilité du maréchal Grouchy dans la campagne de Belgique a longtemps fait débat.
 
@@ -636,7 +638,7 @@ Après Ligny, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] l
 
 Mais [[Emmanuel de Grouchy]] ne parvient pas à empêcher leur retour vers Wellington.
 
-Le **18 juin 1815**, alors que [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] combat à [[Bataille de Waterloo (18 juin 1805)]], Grouchy affronte une partie des forces prussiennes dans le secteur de Wavre.
+Le **18 juin 1815**, alors que [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] combat à [[Bataille de Waterloo (18 juin 1815)]], Grouchy affronte une partie des forces prussiennes dans le secteur de Wavre.
 
 Il remporte un succès tactique dans ce secteur, mais ne rejoint pas Napoléon à temps pour participer à la bataille principale.
 
@@ -648,7 +650,7 @@ D'autres soulignent les difficultés de communication, les délais de transmissi
 
 Il serait donc réducteur de faire porter l'ensemble de la responsabilité de Waterloo à Grouchy.
 
-## Les pertes humaines
+### Les pertes humaines
 
 La bataille de Ligny est particulièrement meurtrière.
 
@@ -665,9 +667,9 @@ On retient généralement :
 
 Les pertes matérielles sont également importantes, notamment en artillerie.
 
-# La place de Ligny dans l'histoire napoléonienne
+## La place de Ligny dans l'histoire napoléonienne
 
-## Une victoire dans les derniers jours de l'Empire
+### Une victoire dans les derniers jours de l'Empire
 
 Ligny représente l'un des derniers succès de Napoléon Ier.
 
@@ -681,7 +683,7 @@ Même après Ligny, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon I
 
 La défaite de Waterloo met définitivement fin à son pouvoir.
 
-## La relation entre Ligny et Waterloo
+### La relation entre Ligny et Waterloo
 
 Les deux batailles sont indissociables.
 
@@ -693,7 +695,7 @@ Deux jours plus tard, ils participent directement à la défaite française de W
 
 On peut donc considérer Ligny comme une victoire tactique française qui ne produit pas les conséquences stratégiques espérées.
 
-## Une bataille moins célèbre que Waterloo
+### Une bataille moins célèbre que Waterloo
 
 Ligny est souvent éclipsée par Waterloo dans les récits historiques.
 

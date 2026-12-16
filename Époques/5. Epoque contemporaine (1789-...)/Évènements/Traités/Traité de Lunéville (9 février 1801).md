@@ -1,3 +1,4 @@
+# Traité de Lunéville (9 février 1801)
 
 Le traité de Lunéville, signé le **9 février 1801**, est un accord de paix conclu entre la République française et l'empereur [[François Ier d'Autriche (1768-1835)|François II du Saint-Empire]], qui représente également le [[Saint-Empire romain germanique (2 février 962-6 août 1806)]].
 
@@ -7,7 +8,7 @@ Le traité confirme et complète les dispositions du traité de Campo-Formio de 
 
 Il constitue une étape majeure dans l'expansion territoriale de la France révolutionnaire et dans le recul de l'influence autrichienne en Europe centrale.
 
-## **Présentation**
+### **Présentation**
 
 - **Date de signature :** 9 février 1801 (20 pluviôse an IX).
 - **Lieu :** Lunéville, département de la Meurthe, République française.
@@ -26,7 +27,7 @@ Il constitue une étape majeure dans l'expansion territoriale de la France révo
 
 **Précision historique :** [[François Ier d'Autriche (1768-1835)|François II du Saint-Empire]] signe le traité à la fois en son nom personnel et au nom du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]]. Il ne faut donc pas considérer Lunéville comme un simple traité bilatéral entre la France et l'Autriche : il engage également le corps germanique, sous réserve de sa ratification.
 
-## **Résumé — En bref**
+### **Résumé — En bref**
 
 Après le [[Traité de Campo-Formio (17 octobre 1797)]] de 1797, la [[France]] et l'[[Autriche]] avaient conclu une paix qui semblait stabiliser leurs relations.
 
@@ -56,9 +57,9 @@ La paix de Lunéville confirme la position dominante de la France sur le contine
 
 napoleon.org+2
 
-# Contexte historique
+## Contexte historique
 
-## 1. Le traité de Campo-Formio et une paix fragile (1797-1798)
+### 1. Le traité de Campo-Formio et une paix fragile (1797-1798)
 
 En **octobre 1797**, le [[Traité de Campo-Formio (17 octobre 1797)]] met fin à la guerre entre la France et l'Autriche.
 
@@ -74,7 +75,7 @@ En [[Italie]], les républiques sœurs sont dépendantes de la présence militai
 
 La paix de Campo-Formio apparaît donc davantage comme une suspension des hostilités entre deux puissances que comme un règlement définitif de l'ensemble des conflits européens.
 
-## 2. La formation de la Deuxième Coalition (1798-1799)
+### 2. La formation de la Deuxième Coalition (1798-1799)
 
 En 1798, plusieurs puissances européennes s'allient contre la République française.
 
@@ -98,7 +99,7 @@ La [[Russie]] cherche à intervenir dans les affaires européennes et à conteni
 
 Les premières opérations militaires sont particulièrement défavorables aux Français.
 
-## 3. Les défaites françaises en Italie (1799)
+### 3. Les défaites françaises en Italie (1799)
 
 En 1799, les armées austro-russes remportent plusieurs victoires en Italie.
 
@@ -117,7 +118,7 @@ Les armées françaises doivent combattre en Allemagne, en Suisse et aux Pays-Ba
 
 Cette succession de défaites fragilise considérablement le Directoire.
 
-## 4. Le coup d'État du 18 Brumaire (9 novembre 1799)
+### 4. Le coup d'État du 18 Brumaire (9 novembre 1799)
 
 Alors que la [[France]] traverse une période de difficultés militaires et politiques, Napoléon Bonaparte|Napoléon Ier revient d'[[Égypte]].
 
@@ -133,7 +134,7 @@ Napoléon souhaite reprendre l'initiative face aux puissances européennes et r�
 
 Cette prise de pouvoir est essentielle pour comprendre le traité de Lunéville : contrairement à Campo-Formio, négocié par Bonaparte en tant que général, le traité de Lunéville est conclu sous son autorité de chef de l'État.
 
-## 5. La [[Campagne d'Italie (1796-1797)]] et la [[Bataille de Marengo (1800)]]
+### 5. La [[Campagne d'Italie (1796-1797)]] et la [[Bataille de Marengo (1800)]]
 
 En **1800**, Napoléon organise une nouvelle campagne militaire en Italie.
 
@@ -151,7 +152,7 @@ Les Autrichiens doivent abandonner plusieurs positions stratégiques et évacuer
 
 Marengo constitue un événement politique majeur pour Napoléon : cette victoire renforce sa légitimité et consolide son autorité sur le régime consulaire.
 
-## 6. La [[bataille de Hohenlinden]] (3 décembre 1800)
+### 6. La [[bataille de Hohenlinden]] (3 décembre 1800)
 
 Pendant que Napoléon combat en Italie, le général [[Jean-Victor Moreau]] dirige les opérations françaises en Allemagne.
 
@@ -171,9 +172,9 @@ Cet accord prépare les négociations qui aboutissent au traité de Lunéville.
 
 [[Marengo]] et [[Hohenlinden]] constituent donc les deux grandes victoires françaises qui rendent possible la conclusion de la paix.
 
-# Déroulement du traité
+## Déroulement du traité
 
-## 1. Les négociations diplomatiques
+### 1. Les négociations diplomatiques
 
 Les négociations s'ouvrent après l'[[armistice de Steyr]], signé le **25 décembre 1800**.
 
@@ -195,7 +196,7 @@ L'Autriche, affaiblie militairement, accepte l'essentiel des revendications fran
 
 Les négociations aboutissent à la signature du traité le **9 février 1801**.
 
-## 2. La reconnaissance de la rive gauche du Rhin
+### 2. La reconnaissance de la rive gauche du Rhin
 
 L'article VI constitue l'une des dispositions les plus importantes du traité.
 
@@ -225,7 +226,7 @@ Cette reconnaissance constitue une transformation majeure des frontières franç
 
 Elle fait du Rhin une frontière politique officielle, et non plus simplement une limite militaire revendiquée par la France.
 
-## 3. Les compensations territoriales des princes allemands
+### 3. Les compensations territoriales des princes allemands
 
 La cession de la rive gauche du Rhin entraîne la disparition de nombreuses possessions appartenant à des princes du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]].
 
@@ -241,11 +242,11 @@ La répartition précise n'est pas entièrement déterminée par le traité de L
 
 Cette disposition prépare directement la grande réorganisation territoriale du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] en **1803**.
 
-## 4. La réorganisation des territoires italiens
+### 4. La réorganisation des territoires italiens
 
 Le traité confirme plusieurs transformations territoriales réalisées sous l'influence française.
 
-#### **La [[République cisalpine]]**
+##### **La [[République cisalpine]]**
 
 L'Autriche renonce définitivement à ses anciennes prétentions sur les territoires qu'elle possédait avant la guerre et qui ont été intégrés à la République cisalpine.
 
@@ -253,13 +254,13 @@ Cette renonciation confirme les dispositions du traité de Campo-Formio.
 
 La République cisalpine peut ainsi conserver officiellement ses territoires en pleine souveraineté.
 
-#### **La République ligurienne**
+##### **La République ligurienne**
 
 L'Autriche confirme également les dispositions relatives à l'intégration des anciens fiefs impériaux dans la République ligurienne.
 
 Cette disposition concerne notamment les anciens territoires relevant de la République de Gênes.
 
-#### **La navigation de l'Adige**
+##### **La navigation de l'Adige**
 
 Le traité confirme la liberté de navigation sur l'Adige, fleuve qui sert notamment de limite entre les possessions autrichiennes et la République cisalpine.
 
@@ -267,7 +268,7 @@ Aucun péage ne doit être imposé et aucun navire de guerre ne peut y être mai
 
 Cette disposition vise à faciliter les échanges commerciaux et à éviter que le fleuve ne devienne un instrument de pression militaire.
 
-## 5. La question de la Toscane et les compensations dynastiques
+### 5. La question de la Toscane et les compensations dynastiques
 
 Le traité prévoit également une importante réorganisation des possessions des familles régnantes italiennes.
 
@@ -283,7 +284,7 @@ Un article séparé et secret précise que l'archevêché de Salzbourg et la pr�
 
 Cette disposition montre que les négociations ne concernent pas uniquement les frontières entre les grandes puissances : elles organisent également le déplacement de dynasties entières d'un territoire à un autre.
 
-## 6. La reconnaissance des républiques sœurs
+### 6. La reconnaissance des républiques sœurs
 
 L'article XI étend certaines dispositions du traité aux quatre républiques suivantes :
 
@@ -302,7 +303,7 @@ Cependant, cette reconnaissance juridique ne signifie pas que ces républiques d
 
 Le traité cherche donc à établir une reconnaissance internationale de ces nouvelles entités, tout en consolidant la position française en Europe.
 
-## 7. Le règlement des dettes et des biens privés
+### 7. Le règlement des dettes et des biens privés
 
 Le traité ne concerne pas uniquement les souverains et les territoires.
 
@@ -320,7 +321,7 @@ L'article X prévoit la levée des mesures similaires touchant les biens des Fra
 
 Ces dispositions cherchent à rétablir les relations économiques entre les deux puissances.
 
-## 8. La fin des hostilités et l'évacuation militaire
+### 8. La fin des hostilités et l'évacuation militaire
 
 Le traité prévoit enfin un calendrier précis pour mettre fin à l'occupation militaire.
 
@@ -335,9 +336,9 @@ Les ratifications sont échangées à [[Paris]] le **16 mars 1801**.
 
 Le traité devient ainsi pleinement applicable et met officiellement fin à la guerre entre les deux puissances.
 
-# Conséquences
+## Conséquences
 
-## À court terme (1801-1802)
+### À court terme (1801-1802)
 
 - **Fin de la guerre contre l'Autriche :** la France met un terme aux hostilités avec l'une de ses principales adversaires continentales.
 - **Reconnaissance du Rhin comme frontière :** la France obtient officiellement les territoires de la rive gauche du fleuve.
@@ -346,7 +347,7 @@ Le traité devient ainsi pleinement applicable et met officiellement fin à la g
 - **Réorganisation de la Toscane :** Ferdinand III perd son grand-duché et doit recevoir une compensation en Allemagne.
 - **Fin de l'occupation française du Saint-Empire :** les troupes françaises doivent évacuer les territoires impériaux conformément aux dispositions du traité.
 
-### La [[paix d'Amiens]] (1802)
+#### La [[paix d'Amiens]] (1802)
 
 Le [[Royaume-Uni]] reste le principal adversaire de la France après la signature de Lunéville.
 
@@ -358,9 +359,9 @@ Pour la première fois depuis plusieurs années, la France ne se trouve plus eng
 
 Cette période de paix reste cependant fragile : les rivalités coloniales, commerciales et diplomatiques persistent.
 
-## À moyen terme (1803-1805)
+### À moyen terme (1803-1805)
 
-### La réorganisation du Saint-Empire : le Recès de la Diète d'Empire de 1803
+#### La réorganisation du Saint-Empire : le Recès de la Diète d'Empire de 1803
 
 L'une des conséquences les plus importantes du traité de Lunéville est la réorganisation territoriale du Saint-Empire.
 
@@ -390,7 +391,7 @@ Elle réduit considérablement le nombre d'entités politiques qui le composent 
 
 Le traité de Lunéville constitue donc le point de départ diplomatique de cette réorganisation, même si celle-ci est réalisée par un acte distinct en **1803**.
 
-### L'annexion du Piémont (1802)
+#### L'annexion du Piémont (1802)
 
 En **1802**, la France annexe officiellement le Piémont, qui appartenait au royaume de Sardaigne.
 
@@ -400,9 +401,9 @@ Le sénatus-consulte du **11 septembre 1802** officialise son intégration à la
 
 La France renforce ainsi sa présence dans le nord de l'Italie et consolide ses communications avec les territoires italiens placés sous son influence.
 
-## À long terme (1805-1815)
+### À long terme (1805-1815)
 
-### Le [[Traité de Presbourg (26 décembre 1805)]] (1805)
+#### Le [[Traité de Presbourg (26 décembre 1805)]] (1805)
 
 La paix de Lunéville ne constitue pas une garantie de stabilité durable.
 
@@ -414,7 +415,7 @@ L'[[Autriche]] doit alors céder de nouveaux territoires et abandonner une parti
 
 Le [[Traité de Presbourg (26 décembre 1805)]] prolonge ainsi les transformations territoriales déjà engagées à [[Campo-Formio]] et à [[Lunéville]].
 
-### La disparition du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] (1806)
+#### La disparition du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] (1806)
 
 Le [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] disparaît officiellement le **6 août 1806**.
 
@@ -426,7 +427,7 @@ Le traité de Lunéville avait déjà profondément réduit le territoire et l'i
 
 La réorganisation de **1803**, puis la création de la [[Confédération du Rhin (12 juillet 1806-1813)]] en **1806**, achèvent de transformer son organisation politique.
 
-### Le [[Congrès de Vienne (1814-1815)]] (1814-1815)
+#### Le [[Congrès de Vienne (1814-1815)]] (1814-1815)
 
 Après la chute de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]], les grandes puissances européennes se réunissent au congrès de Vienne afin de réorganiser le continent.
 
@@ -442,7 +443,7 @@ Le [[Saint-Empire romain germanique (2 février 962-6 août 1806)]], quant à lu
 
 À sa place, la [[Confédération germanique (1815-1866)]] est créée en **1815**.
 
-# Importance historique
+## Importance historique
 
 Le traité de Lunéville constitue une étape fondamentale dans la transformation politique et territoriale de l'Europe au début du XIXe siècle.
 

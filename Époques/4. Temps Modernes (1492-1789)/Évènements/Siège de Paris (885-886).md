@@ -1,4 +1,6 @@
-# Informations générales
+# Siège de Paris (885-886)
+
+## Informations générales
 
 - **Date :** Novembre 885 – octobre 886
 - **Lieu :** Paris, royaume de Francie occidentale (actuelle France)
@@ -9,9 +11,9 @@
 - **Issue :** Résistance victorieuse de Paris, mais levée du siège à la suite d'un accord négocié par [[Charles III le Gros (13 juin 839-13 janvier 888)|Charles le Gros]].
 - **Conséquence immédiate :** Versement d'un tribut aux Vikings et autorisation de poursuivre leurs pillages en Bourgogne.
 
-# Contexte historique
+## Contexte historique
 
-## Les invasions vikings dans le royaume franc
+### Les invasions vikings dans le royaume franc
 
 Depuis le début du IXe siècle, les territoires de l'[[Empire carolingien]] subissent des incursions répétées de Vikings venus principalement de Scandinavie.
 
@@ -23,7 +25,7 @@ Plusieurs expéditions vikings ont déjà atteint la capitale franque, notamment
 
 Les souverains carolingiens rencontrent des difficultés croissantes pour protéger leurs territoires. Les divisions politiques, les rivalités aristocratiques et les changements successifs de souverains compliquent l'organisation d'une défense commune.
 
-## L'affaiblissement de l'Empire carolingien
+### L'affaiblissement de l'Empire carolingien
 
 En **843**, le [[Traité de Verdun (843)]] partage l'[[Empire carolingien]] entre les petits-fils de [[Charlemagne (vers 747-814)]]. Cette division donne naissance à plusieurs royaumes, dont la [[Francie occidentale]].
 
@@ -35,7 +37,7 @@ Cependant, cette réunification ne signifie pas que le pouvoir impérial est red
 
 Les incursions vikings continuent et les grands aristocrates régionaux jouent un rôle de plus en plus important dans la protection des populations.
 
-## La situation de [[Paris]]
+### La situation de [[Paris]]
 
 [[Paris]] occupe une position stratégique sur la Seine.
 
@@ -47,11 +49,11 @@ La défense de Paris est confiée à [[Eudes de Paris (vers 860-898)]], comte de
 
 Leur rôle devient déterminant lorsque les Vikings entreprennent une nouvelle expédition contre la capitale.
 
-# Déroulement du siège
+## Déroulement du siège
 
-## L'arrivée de la flotte viking (novembre 885)
+### L'arrivée de la flotte viking (novembre 885)
 
-![What happened in history on November 25 | History Snacks](https://images.openai.com/static-rsc-4/rsa-om0lWHpUb3ChEC6I4i3_3dJf90FG6gVGvZH5rmxQJgtULbreela7Oz85bTmgb1BiT2Wr0Wl_gusSKEtl8YxPXfmabaMatG2CQj9Pz3vJbD6ZuI17OXrUno-DTPpiBnwQllEsJya9Ya-U9NvG4Oak4dNJDy80hjgPE7U0GO4?purpose=inline)
+![[assets/What happened in history on November 25   History Snacks.jpg]]
 
 À l'été **885**, une importante flotte viking se rassemble dans la région de [[Rouen]], sous la direction de plusieurs chefs scandinaves, notamment [[Sigfred]] et [[Sinric]].
 
@@ -65,9 +67,9 @@ Les Vikings demandent aux défenseurs de laisser passer leur flotte afin de pour
 
 Les Vikings décident alors d'assiéger la ville.
 
-## La défense des ponts fortifiés
+### La défense des ponts fortifiés
 
-![Siege of Paris, 885-886 CE - World History Encyclopedia](https://images.openai.com/static-rsc-4/hitNNkViTI4teyY4Jhy9f86OobyRRVZImijWsMr6QuuD5pi7NQmuKkXYdmNuA5ulmJd9UqWForxvy9Hxtu2k89PVh5bjK22vlq8ZlXx3_ikw2J0Z4juk-Z-9LiyoiQsOiR8e7QpK-TzqHYrkwM_RuA1h2i8FV3k8cgVT1bhs2bo?purpose=inline)
+![[assets/Siege of Paris, 885-886 CE - World History Encyclopedia.jpg]]
 
 La défense de Paris repose principalement sur ses deux ponts fortifiés, qui empêchent les navires vikings de remonter librement la Seine.
 
@@ -83,7 +85,7 @@ Les défenseurs reconstruisent notamment des ouvrages en bois pour remplacer les
 
 La résistance de Paris empêche donc les Vikings de poursuivre leur progression par voie fluviale.
 
-## La résistance pendant l'hiver 885-886
+### La résistance pendant l'hiver 885-886
 
 Le siège de Paris se prolonge pendant l'hiver.
 
@@ -107,9 +109,9 @@ Le **28 août 886**, [[Henri de Franconie (vers 876-936)]] est tué lors d'un af
 
 La situation devient particulièrement difficile pour les défenseurs.
 
-## L'intervention de [[Charles III le Gros (13 juin 839-13 janvier 888)]] (octobre 886)
+### L'intervention de [[Charles III le Gros (13 juin 839-13 janvier 888)]] (octobre 886)
 
-![Carlos III el Gordo (839-88) paga a los invasores vikingos en 886 - Carlos III el Gordo (839-888) Emperador de Occidente (881-887) y Regente de Francia (884-887) acampado bajo las murallas de París sin atreverse a luchar contra los normandos, prefiriendo c](https://images.openai.com/static-rsc-4/62ubq0mA4O8TMQsBQ6q30eJVwoMMVdWigbz9cAgpUBMHHHQMMhVHKCwCcycwJevQOTAB1C_-ZcTCSzM0Ic4TYSXpDCZBmHUhSJ5590MgiWww5vOjHPTQ_aDjP1he1A7ckOC5ZoMfhLmP2WoMJz4QTBnj6mOqwefTIzbvKVZuf0k?purpose=inline)
+![[assets/Carlos III el Gordo (839-88) paga a los invasores vikingos en 886 - Carlos III e.jpg]]
 
 Face à la persistance du siège, [[Charles III le Gros (13 juin 839-13 janvier 888)]] finit par intervenir personnellement.
 
@@ -129,7 +131,7 @@ Ils ne parviennent toutefois pas à traverser Paris par les ponts fortifiés. Il
 
 Paris n'a donc pas été prise. La ville a résisté pendant près d'un an, mais son soulagement ne résulte pas d'une victoire militaire décisive de l'empereur.
 
-# Conséquences
+## Conséquences
 
 **La résistance de Paris :** La ville réussit à repousser les assauts vikings et conserve le contrôle de ses ponts fortifiés. Sa défense devient un symbole de résistance face aux invasions scandinaves.
 
@@ -141,7 +143,7 @@ Paris n'a donc pas été prise. La ville a résisté pendant près d'un an, mais
 
 **La chute de [[Charles III le Gros (13 juin 839-13 janvier 888)]] :** En **887**, les aristocrates se détournent progressivement de l'empereur. Il est déposé et meurt en **888**. La crise de succession qui suit favorise l'accession au pouvoir d'Eudes de Paris.
 
-## L'accession au trône d'[[Eudes de Paris]] (888)
+### L'accession au trône d'[[Eudes de Paris]] (888)
 
 Après la déposition de [[Charles III le Gros (13 juin 839-13 janvier 888)]], la [[Francie occidentale]] doit choisir un nouveau souverain.
 
@@ -153,7 +155,7 @@ En **888**, il est élu roi de Francie occidentale par les grands aristocrates e
 
 Son accession au pouvoir marque une étape importante dans l'affirmation de la famille robertienne, qui donnera naissance quelques générations plus tard à la dynastie capétienne.
 
-# Un événement révélateur de la faiblesse carolingienne
+## Un événement révélateur de la faiblesse carolingienne
 
 Le siège de Paris de **885-886** illustre les difficultés croissantes rencontrées par les souverains carolingiens pour défendre leur royaume face aux incursions vikings.
 

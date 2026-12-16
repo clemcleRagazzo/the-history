@@ -2,6 +2,8 @@
 aliases:
   - François II du Saint-Empire
 ---
+# François Ier d'Autriche (1768-1835)
+
 François Ier d'Autriche, connu sous le nom de François II du Saint-Empire, est le dernier empereur du Saint-Empire romain germanique et le premier empereur de l'Empire d'Autriche.
 
 Son règne est profondément marqué par la Révolution française, les guerres napoléoniennes et la transformation de l'ordre politique européen. Il affronte à plusieurs reprises les armées de Napoléon Ier, subit de lourdes défaites territoriales et doit finalement renoncer à la couronne impériale du Saint-Empire en **1806**.
@@ -12,7 +14,7 @@ Après la défaite définitive de Napoléon Ier, François Ier participe au rét
 
 Son règne constitue ainsi une période charnière entre l'Europe de l'Ancien Régime et l'Europe contemporaine.
 
-## **Informations générales**
+### **Informations générales**
 
 - Nom complet : François de Habsbourg-Lorraine
 - Nom impérial : François II du Saint-Empire, puis François Ier d'Autriche
@@ -52,9 +54,9 @@ Son règne constitue ainsi une période charnière entre l'Europe de l'Ancien R�
 
 Il faut bien distinguer ses deux noms impériaux : il est François II lorsqu'il règne sur le Saint-Empire et devient François Ier lorsqu'il prend le titre d'empereur d'Autriche en **1804**. Il porte simultanément les deux titres jusqu'à la disparition du Saint-Empire en **1806**.
 
-# Biographie
+## Biographie
 
-## 1. Jeunesse et héritage dynastique (1768-1792)
+### 1. Jeunesse et héritage dynastique (1768-1792)
 
 François de Habsbourg-Lorraine naît le **12 février 1768** à Florence, dans le grand-duché de Toscane. Il est le fils aîné de [[Léopold II du Saint-Empire]] et de [[Marie-Louise d'Espagne]].
 
@@ -78,7 +80,7 @@ Cependant, l'Europe entre dans une période de bouleversements majeurs. La Révo
 
 Les événements révolutionnaires inquiètent particulièrement les Habsbourg, qui redoutent la propagation des idées libérales et républicaines dans leurs territoires.
 
-## 2. L'accession au pouvoir et le début des guerres contre la France (1792-1797)
+### 2. L'accession au pouvoir et le début des guerres contre la France (1792-1797)
 
 Le **1er mars 1792**, Léopold II du Saint-Empire meurt. François lui succède à la tête de la monarchie des Habsbourg et devient empereur sous le nom de François II.
 
@@ -134,7 +136,7 @@ Cette paix constitue une défaite diplomatique importante pour François II.
 
 La puissance française s'affirme désormais au cœur de l'Europe et Napoléon Bonaparte devient l'un des principaux acteurs de la politique continentale.
 
-## 3. Les nouvelles défaites et l'effondrement du Saint-Empire (1798-1803)
+### 3. Les nouvelles défaites et l'effondrement du Saint-Empire (1798-1803)
 
 La paix de Campo-Formio ne met pas définitivement fin aux affrontements entre la France et l'Autriche.
 
@@ -176,7 +178,7 @@ François II du Saint-Empire conserve officiellement sa fonction impériale, mai
 
 La France exerce désormais une influence considérable sur l'organisation politique de l'Allemagne.
 
-## 4. La création de l'[[Empire d'Autriche]] et la [[troisième coalition]] (1804-1805)
+### 4. La création de l'[[Empire d'Autriche]] et la [[troisième coalition]] (1804-1805)
 
 En **1804**, Napoléon Bonaparte franchit une nouvelle étape dans son ascension politique.
 
@@ -228,7 +230,7 @@ Il perd notamment plusieurs territoires en Allemagne et en Italie, tandis que la
 
 Cette défaite marque un nouvel effondrement de l'influence autrichienne en Europe centrale.
 
-## 5. La dissolution du Saint-Empire romain germanique (1806)
+### 5. La dissolution du Saint-Empire romain germanique (1806)
 
 Les conséquences de la défaite d'Austerlitz se font rapidement sentir dans l'ensemble du Saint-Empire.
 
@@ -258,7 +260,7 @@ L'ancien ensemble de principautés, de duchés, de royaumes et de territoires ec
 
 La France napoléonienne devient alors la principale force politique d'Europe continentale.
 
-## 6. La nouvelle guerre contre Napoléon et le mariage de Marie-Louise (1809-1812)
+### 6. La nouvelle guerre contre Napoléon et le mariage de Marie-Louise (1809-1812)
 
 Malgré les défaites successives, François Ier n'abandonne pas ses ambitions de reconquête.
 
@@ -306,7 +308,7 @@ En **1812**, Napoléon entreprend sa campagne de Russie, qui se termine par une 
 
 L'affaiblissement de l'armée française offre une nouvelle occasion aux puissances européennes de se retourner contre lui.
 
-## 7. Le retour de l'Autriche parmi les grandes puissances et le [[Congrès de Vienne (1814-1815)]]
+### 7. Le retour de l'Autriche parmi les grandes puissances et le [[Congrès de Vienne (1814-1815)]]
 
 En **1813**, François Ier prend une décision décisive : il abandonne son alliance avec Napoléon et rejoint ses adversaires.
 
@@ -360,7 +362,7 @@ Elle doit notamment favoriser la coopération entre les souverains européens et
 
 Le système mis en place après le congrès de Vienne marque le début de la période appelée la Restauration.
 
-## 8. Le système de Metternich et les dernières années du règne (1815-1835)
+### 8. Le système de Metternich et les dernières années du règne (1815-1835)
 
 Après les guerres napoléoniennes, François Ier d'Autriche souhaite préserver durablement l'ordre politique européen.
 
@@ -404,7 +406,7 @@ Son fils Ferdinand Ier d'Autriche lui succède à la tête de l'[[Empire d'Autri
 
 L'[[empire d'Autriche]] demeure alors une puissance majeure en Europe centrale, même si les tensions politiques et nationales qui le traversent ne sont toujours pas résolues.
 
-## Héritage historique
+### Héritage historique
 
 François Ier d'Autriche occupe une place particulière dans l'histoire européenne. Son règne correspond à la disparition définitive du Saint-Empire romain germanique et à la naissance d'un nouvel ordre politique dominé par les grandes puissances nationales.
 

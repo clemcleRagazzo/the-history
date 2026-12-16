@@ -1,10 +1,12 @@
+# Guerre de Sept Ans (1756-1763)
+
 La **guerre de Sept Ans**, qui se déroule de **1756 à 1763**, est un conflit majeur opposant plusieurs grandes puissances européennes, principalement la [[Royaume de France|France]], la [[Royaume de Grande-Bretagne|Grande-Bretagne]], le [[Royaume de Prusse|royaume de Prusse]] et la [[Monarchie de Habsbourg|monarchie des Habsbourg]], dirigée par l'Autriche.
 
 Souvent considérée comme la première véritable guerre mondiale, elle se déroule simultanément en Europe, en Amérique du Nord, dans les Caraïbes, en Inde, en Afrique et en Asie. Elle oppose notamment la France et la Grande-Bretagne pour la domination coloniale et maritime, tandis que la Prusse et l'Autriche se disputent le contrôle de territoires en Europe centrale.
 
 La guerre s'achève par la victoire stratégique de la [[Grande-Bretagne]] et de la [[Prusse]]. La [[France]] perd une grande partie de son empire colonial en Amérique du Nord et en Inde, tandis que la Prusse parvient à conserver la Silésie malgré les tentatives autrichiennes pour la reprendre.
 
-# Informations générales
+## Informations générales
 
 - **Nom complet :** Guerre de Sept Ans
 - **Période :** **1756-1763**
@@ -16,7 +18,7 @@ La guerre s'achève par la victoire stratégique de la [[Grande-Bretagne]] et de
 - **Issue générale :** Victoire de la Grande-Bretagne et de la Prusse
 - **Principaux traités :** [[Traité de Paris (1763)]] et [[Traité de Hubertsbourg]]
 
-## Parties engagées
+### Parties engagées
 
 **Coalition franco-autrichienne et alliés :**
 
@@ -40,7 +42,7 @@ La guerre s'achève par la victoire stratégique de la [[Grande-Bretagne]] et de
 - Les principautés indiennes, qui prennent part aux affrontements en fonction de leurs intérêts politiques.
 - La [[Compagnie française des Indes orientales]] et la [[Compagnie britannique des Indes orientales]].
 
-### Principaux commandants
+#### Principaux commandants
 
 - **France :** [[Louis-Joseph de Montcalm]], [[Louis-Charles-César Le Tellier]], [[Victor-François de Broglie]], [[Thomas Arthur de Lally-Tollendal]].
 - **Grande-Bretagne :** [[William Pitt l'Ancien]], [[Jeffery Amherst]], [[James Wolfe]], [[Edward Boscawen]].
@@ -49,9 +51,9 @@ La guerre s'achève par la victoire stratégique de la [[Grande-Bretagne]] et de
 - **Russie :** [[Stepan Fiodorovitch Apraxine]], [[Piotr Saltykov]].
 - **Inde :** [[Robert Clive]], [[Mir Jafar]], [[Siraj-ud-Daulah]].
 
-# Contexte historique
+## Contexte historique
 
-## 1. Les rivalités coloniales franco-britanniques
+### 1. Les rivalités coloniales franco-britanniques
 
 Depuis le début du XVIIIe siècle, la France et la Grande-Bretagne se disputent la domination commerciale et coloniale.
 
@@ -63,7 +65,7 @@ Les tensions deviennent militaires dès **1754**, lorsque les troupes française
 
 En Inde, les deux puissances s'affrontent également pour obtenir des privilèges commerciaux et exercer une influence sur les principautés locales. La [[Compagnie française des Indes orientales]] et la [[Compagnie britannique des Indes orientales]] deviennent des acteurs essentiels de cette rivalité.
 
-## 2. La rivalité entre la Prusse et l'Autriche
+### 2. La rivalité entre la Prusse et l'Autriche
 
 En Europe centrale, l'Autriche souhaite récupérer la [[Silésie]], une région riche et industrialisée qu'elle a perdue au profit de la Prusse lors de la [[Première guerre de Silésie]] et de la [[Deuxième guerre de Silésie]].
 
@@ -73,7 +75,7 @@ L'Autriche cherche alors à constituer une coalition suffisamment puissante pour
 
 Ce rapprochement constitue un bouleversement diplomatique majeur : c'est le renversement des alliances de **1756**.
 
-## 3. Le renversement des alliances
+### 3. Le renversement des alliances
 
 Jusqu'alors, la France et la Prusse avaient entretenu des relations relativement favorables. Cependant, les intérêts territoriaux et diplomatiques évoluent.
 
@@ -88,13 +90,13 @@ Deux grands blocs se forment :
 
 La guerre devient inévitable.
 
-# Déroulement de la guerre
+## Déroulement de la guerre
 
-## 1. 1754-1756 : les premiers affrontements et le début de la guerre
+### 1. 1754-1756 : les premiers affrontements et le début de la guerre
 
 Bien que la guerre européenne commence officiellement en **1756**, les affrontements coloniaux ont débuté dès **1754**.
 
-### Amérique du Nord
+#### Amérique du Nord
 
 **28 mai 1754 – [[Bataille de Jumonville Glen]]**
 
@@ -112,7 +114,7 @@ Une armée britannique commandée par [[Edward Braddock]] est surprise et écras
 
 Les Britanniques repoussent une offensive française commandée par [[Jean-Armand Dieskau]]. Le commandant français est capturé. Cette bataille permet aux Britanniques de conserver leurs positions dans la région.
 
-### Europe
+#### Europe
 
 **20 mai 1756 – [[Bataille de Minorque]]**
 
@@ -130,11 +132,11 @@ Les troupes prussiennes encerclent l'armée saxonne retranchée à Pirna. Privé
 
 Les Prussiens affrontent une armée autrichienne commandée par [[Maximilian Ulysses Browne]]. La bataille se termine par un avantage tactique prussien, mais les Autrichiens réussissent à évacuer leurs positions et à maintenir leur capacité de résistance.
 
-## 2. 1757 : l'année des grandes offensives
+### 2. 1757 : l'année des grandes offensives
 
 L'année **1757** est marquée par une série de campagnes majeures. La Prusse se retrouve confrontée simultanément aux armées autrichiennes, françaises, russes et suédoises.
 
-### Europe centrale
+#### Europe centrale
 
 **21 avril 1757 – [[Bataille de Reichenberg]]**
 
@@ -172,7 +174,7 @@ Les Autrichiens remportent une victoire contre les Prussiens et reprennent tempo
 
 Frédéric II attaque une armée autrichienne largement supérieure en nombre, commandée par [[Charles-Alexandre de Lorraine]]. Grâce à une manœuvre de contournement et à une concentration de ses forces sur une partie du dispositif adverse, il remporte une victoire spectaculaire. Les Prussiens reprennent Breslau et consolident leur contrôle de la Silésie.
 
-### Amérique du Nord
+#### Amérique du Nord
 
 **14 août 1756 – [[Bataille de Fort Oswego]]**
 
@@ -182,7 +184,7 @@ Les Français commandés par [[Louis-Joseph de Montcalm]] prennent le fort brita
 
 Les Français de Montcalm assiègent et prennent le fort William Henry, dans la province de New York. La capitulation britannique est suivie de violences contre une partie des prisonniers et des soldats en retraite, notamment de la part de combattants autochtones alliés aux Français. L'événement marque durablement les mémoires coloniales.
 
-### Inde
+#### Inde
 
 **23 mars 1757 – [[Bataille de Chandernagor]]**
 
@@ -192,9 +194,9 @@ Les Britanniques attaquent et prennent le comptoir français de Chandernagor, au
 
 [[Robert Clive]] dirige les forces britanniques contre l'armée du nawab du Bengale [[Siraj-ud-Daulah]]. Une partie des forces du nawab, notamment celles de [[Mir Jafar]], ne participe pas réellement au combat en raison d'accords secrets avec les Britanniques. La victoire britannique ouvre la voie à une domination politique et économique de la Compagnie britannique des Indes orientales sur le Bengale.
 
-## 3. 1758 : la guerre s'étend et les puissances s'épuisent
+### 3. 1758 : la guerre s'étend et les puissances s'épuisent
 
-### Europe
+#### Europe
 
 **23 juin 1758 – [[Bataille de Krefeld]]**
 
@@ -212,7 +214,7 @@ Les Prussiens affrontent les Russes commandés par [[Piotr Saltykov]] et [[Willi
 
 Les Autrichiens de [[Léopold Joseph von Daun]] surprennent l'armée prussienne installée dans ses positions. Les Prussiens subissent une défaite importante et perdent notamment le maréchal [[James Keith]]. Cette victoire démontre que l'armée autrichienne est capable de battre Frédéric II.
 
-### Amérique du Nord
+#### Amérique du Nord
 
 **7 – 8 juillet 1758 – [[Bataille de Carillon]]**
 
@@ -230,7 +232,7 @@ Les Britanniques s'emparent de ce fort français situé sur le lac Ontario. La p
 
 Les Britanniques attaquent les positions françaises de Fort Duquesne. Les Français abandonnent le fort, qui est ensuite occupé par les Britanniques et renommé Fort Pitt.
 
-### **Inde et océans**
+#### **Inde et océans**
 
 **3 avril 1758 – [[Bataille de Cuddalore]]**
 
@@ -240,11 +242,11 @@ Les forces françaises repoussent une offensive britannique près de Cuddalore, 
 
 Les flottes française et britannique s'affrontent au large de la côte indienne. L'affrontement ne produit pas de victoire décisive, mais confirme la difficulté française à obtenir la maîtrise maritime.
 
-## 4. 1759 : l'année des grandes défaites françaises
+### 4. 1759 : l'année des grandes défaites françaises
 
 L'année **1759** constitue un tournant décisif. La [[Grande-Bretagne]] multiplie les victoires maritimes et coloniales tandis que la France perd progressivement ses positions stratégiques.
 
-### Europe
+#### Europe
 
 **13 avril 1759 – [[Bataille de Bergen (1759)]]**
 
@@ -274,7 +276,7 @@ Les forces prussiennes commandées par [[Friedrich August von Finck]] battent un
 
 Les Autrichiens encerclent et capturent une importante force prussienne commandée par Friedrich August von Finck. Cette capitulation constitue une nouvelle défaite sérieuse pour Frédéric II.
 
-### Amérique du Nord
+#### Amérique du Nord
 
 **6 – 26 juillet 1759 – [[Siège de Fort Niagara]]**
 
@@ -292,21 +294,21 @@ Les troupes britanniques de [[James Wolfe]] affrontent les Français de [[Louis-
 
 La ville de Québec se rend aux Britanniques. La France perd l'un de ses principaux centres politiques et militaires en Amérique du Nord.
 
-### Inde
+#### Inde
 
 **10 septembre 1759 – [[Bataille navale de Pondichéry]]**
 
 Les flottes française et britannique s'affrontent au large de l'Inde. Les Britanniques ne parviennent pas à obtenir une victoire décisive, mais la situation navale française demeure fragile et les renforts sont difficiles à acheminer.
 
-### Europe occidentale et guerre navale
+#### Europe occidentale et guerre navale
 
 **20 novembre 1759 – [[Bataille des Cardinaux]]**
 
 La flotte britannique commandée par [[Edward Hawke]] détruit une partie de la flotte française de [[Hubert de Brienne de Conflans]] dans la baie de Quiberon. Cette défaite compromet gravement les projets français d'invasion de la Grande-Bretagne.
 
-## 5. 1760 : la Prusse résiste et la France perd le Canada
+### 5. 1760 : la Prusse résiste et la France perd le Canada
 
-### **Europe centrale**
+#### **Europe centrale**
 
 **23 juin 1760 – [[Bataille de Landshut (1760)]]**
 
@@ -328,7 +330,7 @@ Les forces russes et autrichiennes occupent temporairement Berlin. Elles pillent
 
 Les Prussiens affrontent les Autrichiens commandés par Daun. Après une bataille particulièrement sanglante, Frédéric II remporte une victoire coûteuse qui lui permet de conserver ses positions en Saxe.
 
-### Amérique du Nord
+#### Amérique du Nord
 
 **28 avril 1760 – [[Bataille de Sainte-Foy]]**
 
@@ -338,7 +340,7 @@ Les Français commandés par [[François-Gaston de Lévis]] battent les Britanni
 
 Les Britanniques obtiennent la capitulation de Montréal et des dernières grandes positions françaises au Canada. Cette capitulation marque la fin de la domination politique française sur la Nouvelle-France continentale.
 
-### Inde
+#### Inde
 
 **22 janvier 1760 – [[Bataille de Wandiwash]]**
 
@@ -348,25 +350,25 @@ Les Britanniques commandés par [[Eyre Coote]] battent les Français de [[Thomas
 
 Après plusieurs mois de blocus, les Britanniques prennent Pondichéry. Le principal centre français en Inde tombe, compromettant durablement les ambitions françaises dans la région.
 
-## 6. 1761 : l'épuisement des belligérants
+### 6. 1761 : l'épuisement des belligérants
 
 La guerre se poursuit malgré l'épuisement financier et militaire des puissances européennes.
 
-### Europe
+#### Europe
 
 **15 – 16 juillet 1761 – [[Bataille de Vellinghausen]]**
 
 Les forces alliées de Ferdinand de Brunswick battent les Français commandés par [[Victor-François de Broglie]] et [[Charles de Rohan-Soubise]]. La victoire empêche les Français de progresser davantage dans le Hanovre.
 
-### Océans et colonies
+#### Océans et colonies
 
 **1761 – Campagnes navales et coloniales**
 
 La Grande-Bretagne poursuit son blocus des possessions françaises et s'efforce d'empêcher l'arrivée de renforts dans les colonies. Les positions françaises restantes en Inde et en Amérique sont de plus en plus isolées.
 
-## 7. 1762 : un retournement diplomatique et la fin des combats
+### 7. 1762 : un retournement diplomatique et la fin des combats
 
-### Le retrait de la Russie
+#### Le retrait de la Russie
 
 **5 janvier 1762 – Mort d'[[Élisabeth Ire de Russie]]**
 
@@ -382,7 +384,7 @@ Ce changement sauve pratiquement la Prusse d'une défaite qui semblait auparavan
 
 [[Catherine II de Russie]] renverse [[Pierre III de Russie]] et devient impératrice. Elle abandonne l'idée d'une alliance militaire avec la Prusse, mais ne reprend pas les hostilités contre [[Frédéric II de Prusse]].
 
-### Europe
+#### Europe
 
 **21 juillet 1762 – [[Bataille de Burkersdorf]]**
 
@@ -396,7 +398,7 @@ Les forces françaises sont battues par les troupes alliées commandées par le 
 
 Les Prussiens commandés par le prince [[Henri de Prusse]] battent les forces autrichiennes et impériales en Saxe. Cette victoire contribue à préserver la position prussienne avant les négociations de paix.
 
-### Amérique et Asie
+#### Amérique et Asie
 
 **13 août 1762 – [[Prise de La Havane]]**
 
@@ -410,9 +412,9 @@ Les Britanniques prennent Manille, capitale des Philippines espagnoles. Cette vi
 
 Les Britanniques battent les Français à Terre-Neuve. Cette victoire met fin aux dernières tentatives françaises de reprendre Saint-Jean de Terre-Neuve.
 
-# Conclusion et fin de la guerre
+## Conclusion et fin de la guerre
 
-## 1. Les traités de paix de 1763
+### 1. Les traités de paix de 1763
 
 La guerre prend fin grâce à deux traités principaux.
 
@@ -443,9 +445,9 @@ Ses principales dispositions sont :
 
 Ces deux traités mettent officiellement fin à la guerre.
 
-## 2. Les conséquences territoriales
+### 2. Les conséquences territoriales
 
-### Pour la France
+#### Pour la France
 
 La France subit une défaite coloniale majeure.
 
@@ -457,7 +459,7 @@ La France subit une défaite coloniale majeure.
 
 La France reste une grande puissance européenne, mais son empire colonial est considérablement affaibli.
 
-### Pour la Grande-Bretagne
+#### Pour la Grande-Bretagne
 
 La [[Grande-Bretagne]] devient la principale puissance coloniale et maritime mondiale.
 
@@ -469,7 +471,7 @@ La [[Grande-Bretagne]] devient la principale puissance coloniale et maritime mon
 
 Elle pose ainsi les fondations d'un empire colonial encore plus vaste.
 
-### Pour la Prusse
+#### Pour la Prusse
 
 La Prusse sort de la guerre considérablement renforcée sur le plan politique.
 
@@ -480,7 +482,7 @@ La Prusse sort de la guerre considérablement renforcée sur le plan politique.
 
 La Prusse devient désormais l'un des principaux États militaires d'Europe.
 
-### Pour l'Autriche
+#### Pour l'Autriche
 
 L'Autriche échoue dans son objectif principal : récupérer la Silésie.
 
@@ -488,21 +490,21 @@ L'Autriche échoue dans son objectif principal : récupérer la Silésie.
 - Maintien de son statut de grande puissance européenne.
 - Nécessité de poursuivre ses réformes militaires et administratives.
 
-### Pour la Russie
+#### Pour la Russie
 
 La Russie ne réalise pas de gains territoriaux importants, mais démontre sa puissance militaire en Europe centrale.
 
 Son retrait du conflit en **1762** permet à la Prusse de survivre à la coalition ennemie.
 
-### Pour l'Espagne
+#### Pour l'Espagne
 
 L'Espagne subit la perte de la Floride, mais obtient la Louisiane occidentale grâce à un accord avec la France.
 
 Elle conserve Cuba et les Philippines après leur restitution par les Britanniques.
 
-## 3. Les conséquences politiques et historiques
+### 3. Les conséquences politiques et historiques
 
-### L'affirmation de la puissance britannique
+#### L'affirmation de la puissance britannique
 
 La [[Grande-Bretagne]] devient la première puissance maritime et coloniale mondiale.
 
@@ -514,7 +516,7 @@ Ces mesures provoquent un mécontentement croissant parmi les colons, qui dénon
 
 Cette situation contribue directement aux tensions qui conduiront à la [[Guerre d'indépendance des États-Unis (1775-1783)]].
 
-### L'affaiblissement de la France et la revanche
+#### L'affaiblissement de la France et la revanche
 
 La défaite française constitue un traumatisme politique et stratégique.
 
@@ -526,7 +528,7 @@ Sous le règne de [[Louis XVI]], la France soutiendra militairement les insurgé
 
 Cette intervention contribuera à la victoire américaine, mais aggravera également les difficultés financières du royaume.
 
-### La Prusse devient une grande puissance
+#### La Prusse devient une grande puissance
 
 La résistance de [[Frédéric II de Prusse]] transforme durablement l'équilibre politique européen.
 
@@ -534,7 +536,7 @@ La Prusse s'impose comme une puissance militaire majeure, capable de rivaliser a
 
 Cette montée en puissance prépare les futurs affrontements entre la Prusse et l'Autriche pour la domination des territoires allemands.
 
-### La montée en puissance britannique en Inde
+#### La montée en puissance britannique en Inde
 
 La victoire de la [[Bataille de Plassey]] et les succès militaires britanniques permettent à la Compagnie britannique des Indes orientales de devenir une puissance politique majeure.
 
@@ -542,7 +544,7 @@ Le Bengale constitue désormais une base financière, commerciale et militaire e
 
 Cette évolution prépare progressivement la domination britannique sur une grande partie du sous-continent indien.
 
-# Bilan de la guerre
+## Bilan de la guerre
 
 |Élément|Bilan|
 |---|---|

@@ -1,4 +1,6 @@
-# Informations générales
+# Louis XV
+
+## Informations générales
 
 - Nom complet : Louis XV de Bourbon
 - Surnom : Le Bien-Aimé
@@ -10,7 +12,7 @@
 - Mère : [[Marie-Adélaïde de Savoie]]
 - Successeur : [[Louis XVI]]
 
-## Biographie
+### Biographie
 
 Louis XV devient roi de France en 1715, à seulement 5 ans, après la mort de son arrière-grand-père [[Louis XIV]]. Durant son enfance, le duc [[Philippe d'Orléans]] assure la régence du royaume jusqu'en 1723.
 
@@ -22,7 +24,7 @@ Malgré son surnom de « Bien-Aimé », sa popularité diminue au fil des année
 
 Il meurt en 1774, laissant le trône à son petit-fils [[Louis XVI]].
 
-## Ses principales réalisations
+### Ses principales réalisations
 
 - Développement de la France : Son début de règne est marqué par une période de stabilité économique et politique.
 - Réorganisation administrative : Il entreprend plusieurs réformes pour améliorer le fonctionnement de l'État.

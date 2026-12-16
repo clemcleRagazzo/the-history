@@ -1,4 +1,6 @@
-# Informations générales
+# Bataille de Marengo (1800)
+
+## Informations générales
 
 - **Date :** 14 juin 1800 (25 prairial an VIII selon le calendrier républicain)
 - **Lieu :** Marengo, près d'Alexandrie, dans le Piémont, en Italie (actuelle Italie).
@@ -15,9 +17,9 @@
 - **Conséquence immédiate :** Retrait des forces autrichiennes d'une partie de l'Italie et signature d'un armistice.
 - **Importance historique :** Cette victoire consolide considérablement le pouvoir de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] comme Premier consul et contribue à mettre fin à la deuxième coalition.
 
-# Contexte historique
+## Contexte historique
 
-## La deuxième coalition (1798-1800)
+### La deuxième coalition (1798-1800)
 
 Depuis **1792**, la France révolutionnaire affronte régulièrement plusieurs monarchies européennes qui souhaitent mettre fin à la Révolution française et rétablir un ordre politique favorable aux anciennes dynasties.
 
@@ -42,7 +44,7 @@ En Italie, les Autrichiens remportent plusieurs succès et reprennent progressiv
 
 La situation devient particulièrement préoccupante en **1799**, lorsque les armées françaises sont battues à plusieurs reprises.
 
-## Le coup d'État du 18 Brumaire (1799)
+### Le coup d'État du 18 Brumaire (1799)
 
 Pendant que les armées françaises affrontent les coalitions européennes, la situation politique intérieure se dégrade.
 
@@ -66,7 +68,7 @@ Il doit désormais faire face à deux défis majeurs : stabiliser la France et o
 
 C'est dans ce contexte qu'il décide de reprendre personnellement la direction des opérations militaires en Italie.
 
-## La deuxième campagne d'Italie (1800)
+### La deuxième campagne d'Italie (1800)
 
 Au printemps **1800**, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] décide de reprendre l'initiative en Italie.
 
@@ -94,7 +96,7 @@ Cette traversée des Alpes rappelle volontairement les grandes expéditions mili
 
 Il s'agit également d'une opération de propagande : [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] entend montrer qu'il est capable de conduire personnellement une armée à travers les montagnes pour sauver les intérêts français en Italie.
 
-## La situation militaire en Italie
+### La situation militaire en Italie
 
 La situation française en Italie reste pourtant compliquée.
 
@@ -124,9 +126,9 @@ Le général [[Louis Charles Antoine Desaix]] est notamment envoyé vers le sud 
 
 Cette décision aura une importance considérable le lendemain.
 
-## Le théâtre des opérations
+### Le théâtre des opérations
 
-## La région de Marengo
+### La région de Marengo
 
 Le champ de bataille se situe dans la plaine du Pô, au sud-est d'Alexandrie, dans une région relativement plate.
 
@@ -142,7 +144,7 @@ Contrairement à [[Austerlitz]], où les hauteurs de Pratzen jouent un rôle cen
 
 La bataille repose donc davantage sur la résistance des lignes d'infanterie, les mouvements des réserves et les charges de cavalerie.
 
-### Les commandants des deux armées
+#### Les commandants des deux armées
 
 **[[Napoléon Bonaparte (15 août 1769-5 mai 1821)]]**
 
@@ -168,7 +170,7 @@ Il commande une division importante, mais se trouve éloigné du champ de batail
 
 Son intervention sera déterminante dans le retournement de la bataille.
 
-### Les principaux généraux français
+#### Les principaux généraux français
 
 - **[[Jean Lannes]] :** général expérimenté, il commande une partie importante de l'infanterie française et participe à la résistance face aux Autrichiens.
 - **[[Louis Charles Antoine Desaix]] :** il commande les forces françaises envoyées vers le sud et revient avec la division Boudet au moment décisif.
@@ -177,7 +179,7 @@ Son intervention sera déterminante dans le retournement de la bataille.
 - **[[Joachim Murat]] :** général de cavalerie, il participe aux opérations de la campagne d'Italie.
 - **[[Auguste de Marmont]] :** général d'artillerie, il joue un rôle important lors de la contre-attaque française.
 
-### Les principaux généraux autrichiens
+#### Les principaux généraux autrichiens
 
 - **[[Michael von Melas]] :** commandant en chef de l'armée autrichienne.
 - **[[Peter Karl Ott]] :** général commandant une importante partie de l'aile gauche trichienne.
@@ -185,9 +187,9 @@ Son intervention sera déterminante dans le retournement de la bataille.
 - **[[Anton von Zach]] :** général qui commande une colonne autrichienne importante lors de lphase finale de la bataille.
 - **[[Konrad Valentin von Kaim]] :** général autrichien participant aux combats autour de rengo.
 
-# Déroulement de la bataille
+## Déroulement de la bataille
 
-## 1. La décision autrichienne : attaquer les Français (13 juin 1800)
+### 1. La décision autrichienne : attaquer les Français (13 juin 1800)
 
 Le **13 juin 1800**, les deux armées se trouvent dans une situation particulièrement tendue.
 
@@ -217,7 +219,7 @@ Les Autrichiens préparent leur offensive pendant la nuit.
 
 Napoléon, quant à lui, ne s'attend pas à devoir affronter l'ensemble de l'armée autrichienne dès le lendemain.
 
-## 2. Le matin du 14 juin : l'attaque autrichienne
+### 2. Le matin du 14 juin : l'attaque autrichienne
 
 À l'aube du **14 juin 1800**, les Autrichiens franchissent la Bormida par plusieurs ponts.
 
@@ -243,7 +245,7 @@ Il comprend alors qu'il a mal évalué les intentions de Melas.
 
 Il doit désormais rassembler les forces disponibles pour empêcher l'effondrement de son armée.
 
-## 3. La résistance de [[Claude Victor-Perrin]] autour de Marengo
+### 3. La résistance de [[Claude Victor-Perrin]] autour de Marengo
 
 Les premières heures sont particulièrement difficiles pour les Français.
 
@@ -267,7 +269,7 @@ Napoléon comprend qu'il doit envoyer des renforts immédiatement.
 
 Il fait alors intervenir les troupes de [[Jean Lannes]].
 
-## 4. L'intervention de [[Jean Lannes]] : empêcher l'effondrement français
+### 4. L'intervention de [[Jean Lannes]] : empêcher l'effondrement français
 
 Le général [[Jean Lannes]] reçoit l'ordre de soutenir les forces de Victor.
 
@@ -287,7 +289,7 @@ Les Français ne parviennent plus à conserver toutes leurs positions.
 
 Malgré les renforts de Lannes, la situation devient de plus en plus préoccupante.
 
-## 5. La progression autrichienne : Marengo tombe
+### 5. La progression autrichienne : Marengo tombe
 
 Au cours de la matinée, les Autrichiens intensifient leur offensive.
 
@@ -311,7 +313,7 @@ Il confie alors une partie de la poursuite à ses subordonnés.
 
 Cette décision aura des conséquences importantes : les troupes autrichiennes commencent à avancer avec moins de prudence, alors que les Français ne sont pas encore totalement vaincus.
 
-## 6. Le recul français : une bataille presque perdue (début d'après-midi)
+### 6. Le recul français : une bataille presque perdue (début d'après-midi)
 
 La situation devient extrêmement difficile pour Napoléon.
 
@@ -337,7 +339,7 @@ Il ne s'agit plus seulement de protéger la retraite française.
 
 Il devient possible de tenter une nouvelle attaque.
 
-## 7. Le retour de [[Louis Charles Antoine Desaix]] : le tournant de la bataille
+### 7. Le retour de [[Louis Charles Antoine Desaix]] : le tournant de la bataille
 
 Vers la fin de l'après-midi, [[Louis Charles Antoine Desaix]] rejoint [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]].
 
@@ -365,7 +367,7 @@ Quelques heures auparavant, l'armée française semblait condamnée à la retrai
 
 Désormais, Napoléon dispose d'une force capable de frapper les Autrichiens alors que ceux-ci commencent à se désorganiser après leur progression.
 
-## 8. La préparation de la contre-attaque française
+### 8. La préparation de la contre-attaque française
 
 [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] comprend que la réussite de la contre-attaque dépendra de sa capacité à surprendre les Autrichiens.
 
@@ -391,7 +393,7 @@ Napoléon dispose désormais de plusieurs éléments complémentaires :
 
 L'objectif est de frapper rapidement avant que [[Michael von Melas]] ne puisse réorganiser ses forces.
 
-## 9. La charge de [[François-Étienne Kellermann]] : le retournement de situation
+### 9. La charge de [[François-Étienne Kellermann]] : le retournement de situation
 
 L'un des épisodes les plus célèbres de la bataille concerne la charge de cavalerie du général [[François-Étienne Kellermann]].
 
@@ -421,7 +423,7 @@ La charge de Kellermann est l'un des éléments qui permettent aux Français de 
 
 Il faut cependant souligner que cette victoire ne repose pas sur la seule cavalerie : la réorganisation de l'infanterie par Desaix et le feu de l'artillerie de Marmont jouent également un rôle déterminant.
 
-## 10. La mort de [[Louis Charles Antoine Desaix]]
+### 10. La mort de [[Louis Charles Antoine Desaix]]
 
 Au moment même où les Français reprennent l'initiative, une tragédie survient.
 
@@ -443,7 +445,7 @@ Desaix devient l'un des principaux héros français de Marengo.
 
 Son nom restera associé à cette victoire, même si sa mort intervient au moment où l'armée française commence à reprendre le dessus.
 
-## 11. L'effondrement de l'armée autrichienne
+### 11. L'effondrement de l'armée autrichienne
 
 Après la contre-attaque française, la situation change rapidement.
 
@@ -467,7 +469,7 @@ Les Français reprennent progressivement les positions abandonnées quelques heu
 
 La bataille, qui semblait être une victoire autrichienne, vient de basculer.
 
-## 12. La victoire française : les Autrichiens se replient (soir du 14 juin)
+### 12. La victoire française : les Autrichiens se replient (soir du 14 juin)
 
 À la fin de la journée, les Français ont repris l'initiative.
 
@@ -489,7 +491,7 @@ Mais les conséquences de Marengo ne se limitent pas au champ de bataille.
 
 Le lendemain, les deux commandements vont négocier un accord qui bouleversera la situation militaire en Italie.
 
-## 13. La [[convention d'Alexandrie (15 juin 1800)]]
+### 13. La [[convention d'Alexandrie (15 juin 1800)]]
 
 Au lendemain de la bataille, [[Michael von Melas]] comprend que sa situation est devenue extrêmement difficile.
 
@@ -517,9 +519,9 @@ En une seule journée de bataille, il a réussi à renverser la situation milita
 
 Il faut toutefois distinguer cet armistice d'un traité de paix définitif : la guerre entre la France et l'Autriche n'est pas encore terminée.
 
-# Conséquences
+## Conséquences
 
-## La reconquête française de l'Italie
+### La reconquête française de l'Italie
 
 La victoire de la bataille de Marengo permet à la France de reprendre le contrôle d'une grande partie de l'Italie du Nord.
 
@@ -533,7 +535,7 @@ Cette reconquête permet à Napoléon de rétablir les positions françaises en 
 
 L'influence autrichienne dans la péninsule est considérablement réduite.
 
-## La consolidation du pouvoir de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]]
+### La consolidation du pouvoir de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]]
 
 La victoire de la bataille de Marengo possède également une dimension politique considérable.
 
@@ -553,7 +555,7 @@ La victoire contribue ainsi à stabiliser le nouveau régime.
 
 La bataille devient rapidement un symbole de la réussite du [[Consulat]].
 
-## La paix avec l'Autriche : le [[Traité de Lunéville (9 février 1801)]]
+### La paix avec l'Autriche : le [[Traité de Lunéville (9 février 1801)]]
 
 Malgré la victoire de la bataille de Marengo, la guerre n'est pas immédiatement terminée.
 
@@ -575,7 +577,7 @@ Le Royaume-Uni poursuit toutefois la guerre jusqu'à la signature du [[traité d
 
 La France retrouve ainsi une période de paix relative après près de dix années de conflits révolutionnaires et militaires.
 
-## Le renforcement du Consulat (1800-1802)
+### Le renforcement du Consulat (1800-1802)
 
 La victoire de la bataille de Marengo contribue à transformer le Consulat en un régime politique de plus en plus solide.
 
@@ -589,9 +591,9 @@ La victoire de Marengo n'est évidemment pas la seule raison de cette évolution
 
 Quelques années plus tard, le **2 décembre 1804**, Napoléon devient empereur des Français.
 
-# Une bataille devenue mythique
+## Une bataille devenue mythique
 
-## Le sacrifice de Desaix
+### Le sacrifice de Desaix
 
 La mémoire de [[Marengo]] est profondément associée à la mort du général [[Louis Charles Antoine Desaix]].
 
@@ -603,7 +605,7 @@ Il fait notamment construire un monument commémoratif en son honneur au col du 
 
 La mort de Desaix représente également un élément important de la mémoire napoléonienne : celle d'un général qui a contribué à sauver une armée au moment où la défaite semblait inévitable.
 
-## Le mythe de la victoire personnelle de Napoléon
+### Le mythe de la victoire personnelle de Napoléon
 
 Marengo occupe une place particulière dans la construction de la légende napoléonienne.
 
@@ -625,7 +627,7 @@ La victoire finale dépend de plusieurs facteurs :
 
 Marengo démontre ainsi que le succès militaire ne repose pas uniquement sur les décisions d'un chef, mais également sur la capacité des différents commandants à réagir à une situation imprévue.
 
-## Une victoire qui a failli devenir une défaite
+### Une victoire qui a failli devenir une défaite
 
 Marengo est particulièrement intéressante du point de vue militaire.
 
@@ -644,7 +646,7 @@ Mais plusieurs éléments permettent de renverser la situation :
 
 La bataille illustre donc l'importance des réserves, de la coordination entre les différentes armes et de la capacité à exploiter une faiblesse adverse.
 
-## La place de Marengo dans l'histoire napoléonienne
+### La place de Marengo dans l'histoire napoléonienne
 
 Marengo constitue l'un des événements fondateurs du pouvoir de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]].
 
@@ -660,7 +662,7 @@ Elle marque plutôt une étape décisive dans l'affirmation de la puissance fran
 
 La paix avec l'Autriche sera temporaire : en **1805**, celle-ci rejoindra une nouvelle coalition contre Napoléon, qui remportera alors la victoire d'[[Austerlitz]].
 
-## Une victoire qui ne doit pas faire oublier les hommes
+### Une victoire qui ne doit pas faire oublier les hommes
 
 Derrière les représentations glorieuses de Marengo se trouvent des milliers de soldats français et autrichiens.
 

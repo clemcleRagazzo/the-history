@@ -1,4 +1,6 @@
-# Informations générales
+# Eudes d'Aquitaine (vers 660-vers 735)
+
+## Informations générales
 
 - **Nom complet :** Eudes d'Aquitaine (également appelé Odon ou Eudes le Grand)
 - **Naissance :** Vers 660 ou 670 (date et lieu incertains)
@@ -15,7 +17,7 @@ Eudes d'Aquitaine est un duc qui gouverne un vaste territoire du sud-ouest de l'
 
 Il doit notamment défendre ses territoires contre les ambitions des Francs, mais également contre l'expansion musulmane venue de la péninsule Ibérique.
 
-# 1. L'affirmation du duché d'Aquitaine (vers 700–715)
+## 1. L'affirmation du duché d'Aquitaine (vers 700–715)
 
 Au début du VIIIe siècle, Eudes d'Aquitaine exerce son autorité sur l'[[Aquitaine]] et la [[Vasconie]], deux territoires situés dans le sud-ouest de la Gaule.
 
@@ -25,7 +27,7 @@ Eudes d'Aquitaine cherche à préserver cette indépendance face aux ambitions d
 
 Son pouvoir repose sur les aristocraties locales et sur les alliances qu'il entretient avec les différentes populations de son duché, notamment les Vascons.
 
-# 2. La guerre contre les Francs et les conflits régionaux (715–721)
+## 2. La guerre contre les Francs et les conflits régionaux (715–721)
 
 Après la mort de Pépin de Herstal en **714**, les royaumes francs connaissent une importante crise politique. Charles Martel doit progressivement s'imposer face à ses adversaires et rétablir son autorité sur les territoires francs.
 
@@ -35,7 +37,7 @@ Toutefois, les relations avec [[Charles Martel (vers 688-22 octobre 741)]] reste
 
 Eudes doit également faire face à une nouvelle menace : l'expansion des forces musulmanes d'Al-Andalus, qui franchissent les Pyrénées et progressent dans le sud de la Gaule.
 
-# 3. La victoire de la [[Bataille de Toulouse (721)]] (721)
+## 3. La victoire de la [[Bataille de Toulouse (721)]] (721)
 
 En **721**, Eudes doit faire face à une importante offensive musulmane. Une armée omeyyade, dirigée par le gouverneur d'[[Al-Andalus]], **[[Al-Samh ibn Malik al-Khawlani]]**, franchit les Pyrénées et vient assiéger Toulouse.
 
@@ -45,7 +47,7 @@ Cette victoire, connue sous le nom de **[[Bataille de Toulouse (721)]] (721)**, 
 
 Eudes fait également connaître sa victoire au pape Grégoire II, qui lui avait envoyé des objets bénis en signe de soutien.
 
-# 4. Les relations avec Charles Martel et la nouvelle menace musulmane (721–732)
+## 4. Les relations avec Charles Martel et la nouvelle menace musulmane (721–732)
 
 Malgré sa victoire, Eudes doit continuer à composer avec les ambitions de [[Charles Martel (vers 688-22 octobre 741)]], qui cherche à rétablir l'autorité franque sur les territoires périphériques.
 
@@ -63,7 +65,7 @@ Les deux hommes unissent alors leurs forces pour affronter l'armée omeyyade. En
 
 Cette victoire renforce considérablement la position de [[Charles Martel (vers 688-22 octobre 741)]], dont l'influence s'étend désormais davantage vers le sud
 
-# 5. La fin de son règne et l'affirmation des Francs (732–735)
+## 5. La fin de son règne et l'affirmation des Francs (732–735)
 
 Après la [[Bataille de Poitiers (octobre 732)]], Eudes conserve son titre de duc, mais sa position politique est fragilisée. L'intervention de [[Charles Martel (vers 688-22 octobre 741)]] en [[Aquitaine]] marque une étape supplémentaire dans la progression de l'autorité franque vers le sud.
 
@@ -75,7 +77,7 @@ Hunald conserve néanmoins le pouvoir ducal, à condition de reconnaître l'auto
 
 La soumission reste fragile : les descendants d'Eudes poursuivront les conflits contre les souverains francs, notamment sous le règne de [[Pépin III le Bref (vers 714-24 septembre 768)]].
 
-## Bilan et héritage
+### Bilan et héritage
 
 Eudes d'Aquitaine aura gouverné pendant plusieurs décennies un territoire qui cherche à préserver son autonomie face aux royaumes francs.
 

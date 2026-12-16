@@ -2,7 +2,9 @@
 aliases:
   - Pepin III
 ---
-# Informations générales
+# Pépin III le Bref (vers 714-24 septembre 768)
+
+## Informations générales
 
 - **Nom complet :** Pépin III, dit Pépin le Bref
 - **Surnom :** Le Bref (en référence à sa petite taille, selon la tradition)
@@ -18,7 +20,7 @@ aliases:
 - **Frères :** [[Carloman]] et Grifo (demi-frère)
 - **Successeur :** [[Charlemagne]] et [[Carloman Ier]], ses fils
 
-# 1. L'héritage de [[Charles Martel (vers 688-22 octobre 741)]] (741–747)
+## 1. L'héritage de [[Charles Martel (vers 688-22 octobre 741)]] (741–747)
 
 À la mort de son père, [[Charles Martel (vers 688-22 octobre 741)]], en **741**, Pépin le Bref hérite d'une partie du pouvoir franc avec son frère aîné [[Carloman]]. Conformément aux dernières volontés de leur père, les deux frères se partagent les territoires et les responsabilités politiques.
 
@@ -30,7 +32,7 @@ Les premières années de leur gouvernement sont marquées par plusieurs révolt
 
 En **747**, [[Carloman]] abandonne le pouvoir et se retire dans la vie monastique, notamment au [[monastère du Mont-Cassin]], en [[Italie]]. Pépin le Bref devient alors le principal dirigeant des Francs. Il poursuit seul la politique de consolidation engagée par son père.
 
-# 2. La fin de la dynastie mérovingienne (747–751)
+## 2. La fin de la dynastie mérovingienne (747–751)
 
 Après le départ de [[Carloman]], Pépin le Bref détient seul le pouvoir politique et militaire du royaume franc. Il conserve toutefois une difficulté majeure : malgré son autorité réelle, il ne possède pas le titre de roi, qui demeure entre les mains de la dynastie mérovingienne.
 
@@ -44,7 +46,7 @@ Pépin le Bref est ensuite élu roi des Francs par l'assemblée des grands du ro
 
 Cet événement marque la naissance officielle de la dynastie carolingienne. Pour la première fois, la famille de [[Charles Martel (vers 688-22 octobre 741)]] accède directement à la royauté.
 
-# 3. L'alliance avec la papauté et le sacre royal (754)
+## 3. L'alliance avec la papauté et le sacre royal (754)
 
 L'accession de Pépin le Bref au trône marque le début d'une alliance politique particulièrement importante entre les Carolingiens et la papauté.
 
@@ -60,7 +62,7 @@ Le pape lui accorde également le titre de **patrice des Romains**, qui symbolis
 
 Cette alliance devient l'un des fondements politiques de l'expansion carolingienne. Elle sera notamment déterminante sous le règne de son fils [[Charlemagne]].
 
-# 4. Les campagnes contre les Lombards et la naissance des États pontificaux (754–756)
+## 4. Les campagnes contre les Lombards et la naissance des États pontificaux (754–756)
 
 À la suite de son engagement auprès du [[pape Zacharie]], Pépin le Bref entreprend plusieurs expéditions militaires en Italie contre les Lombards.
 
@@ -76,7 +78,7 @@ Il marque une transformation majeure des relations entre l'Église et le pouvoir
 
 En contrepartie, la papauté demeure étroitement liée à la protection militaire des rois carolingiens.
 
-# 5. La conquête de la Septimanie et la prise de Narbonne (752–759)
+## 5. La conquête de la Septimanie et la prise de Narbonne (752–759)
 
 Pépin le Bref poursuit également l'œuvre militaire de son père dans le sud de la Gaule, où plusieurs territoires demeurent sous domination musulmane.
 
@@ -92,7 +94,7 @@ Cette conquête permet à Pépin le Bref de repousser durablement la présence p
 
 La [[Conquête de Narbonne (752-759)]] constitue une étape importante dans l'expansion méridionale du royaume carolingien. Elle prépare également les futures campagnes de [[Charlemagne]] au-delà des Pyrénées.
 
-# 6. La conquête de l'Aquitaine (760–768)
+## 6. La conquête de l'Aquitaine (760–768)
 
 Pépin doit également faire face à une longue révolte en Aquitaine, territoire qui avait conservé une importante autonomie sous les Mérovingiens et les premiers Pippinides.
 
@@ -108,7 +110,7 @@ Pépin le Bref meurt toutefois la même année, en **768**, avant d'avoir pu ach
 
 La région est finalement intégrée plus fermement au royaume franc sous le règne de ses fils.
 
-# 7. La politique religieuse et la consolidation du royaume
+## 7. La politique religieuse et la consolidation du royaume
 
 Pépin le Bref poursuit la politique de rapprochement avec l'Église entreprise par son père et son frère Carloman.
 
@@ -124,7 +126,7 @@ Pépin le Bref développe ainsi un modèle de gouvernement dans lequel le pouvoi
 
 Cette coopération constitue l'un des fondements du pouvoir carolingien et sera considérablement développée par [[Charlemagne]].
 
-# 8. La mort et le partage du royaume (768)
+## 8. La mort et le partage du royaume (768)
 
 À la fin de son règne, Pépin le Bref demeure l'un des souverains les plus puissants d'Europe occidentale. Il a considérablement étendu les territoires francs, renforcé l'autorité royale et établi une alliance durable avec la papauté.
 

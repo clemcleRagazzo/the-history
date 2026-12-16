@@ -3,7 +3,9 @@ aliases:
   - Campagne de 1805
   - Campagne de la Troisième Coalition
 ---
-# Informations générales
+# Campagne d'Austerlitz (septembre - décembre 1805)
+
+## Informations générales
 
 - **Nom :** Campagne d'Austerlitz
 - **Autre appellation :** Campagne de 1805 / Campagne de la Troisième Coalition
@@ -26,7 +28,7 @@ aliases:
     - Affaiblissement durable du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]], qui disparaît en 1806.
     - Renforcement du prestige militaire et politique de Napoléon Bonaparte.
 
-## Le camp de Boulogne et le projet d'invasion de l'Angleterre
+### Le camp de Boulogne et le projet d'invasion de l'Angleterre
 
 Depuis plusieurs années, Napoléon prépare une invasion du Royaume-Uni.
 
@@ -47,7 +49,7 @@ Ce déplacement est remarquable : les troupes françaises, initialement prépar�
 [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] vient de transformer une armée destinée à envahir l'[[Angleterre]] en une immense machine de guerre continentale.
 
 
-## La [[campagne d'Allemagne]] et l'[[encerclement d'Ulm]] (septembre-octobre 1805)
+### La [[campagne d'Allemagne]] et l'[[encerclement d'Ulm]] (septembre-octobre 1805)
 
 Le **10 septembre 1805**, les Autrichiens envahissent la Bavière, alliée de la France.
 
@@ -71,7 +73,7 @@ La victoire est considérable : Napoléon vient de neutraliser une armée entiè
 
 L'empereur français peut désormais marcher vers Vienne.
 
-## La [[prise de Vienne (novembre 1805)]]
+### La [[prise de Vienne (novembre 1805)]]
 
 Le **13 novembre 1805**, les troupes françaises entrent dans [[Vienne]], capitale de l'[[Empire d'Autriche]].
 
@@ -87,7 +89,7 @@ Les Russes et les Autrichiens se regroupent progressivement en Moravie, dans la 
 
 Les deux camps se rapprochent d'un affrontement majeur.
 
-## Une situation dangereuse pour [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]]
+### Une situation dangereuse pour [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]]
 
 Malgré ses victoires, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] n'est pas dans une situation aussi confortable qu'on pourrait le croire.
 

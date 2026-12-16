@@ -1,6 +1,8 @@
+# Révolution française (1789-1793)
+
 La révolution française commence en 1789 et se termine en 1793. Durant cette courte période adviendront des réformes aujourd'hui encore d'actualités.
 
-# Contexte
+## Contexte
 
 Avant 1789, la France est un royaume dirigé par une **[[Monarchie Absolue]]** sous le règne de [[Louis XVI]]. Le roi concentre entre ses mains l'essentiel des pouvoirs politiques et gouverne avec l'aide de ses ministres. La société française est organisée en trois ordres : le [[Clergé]], la [[Noblesse]] et le [[Tiers état]].
 
@@ -16,7 +18,7 @@ Les finances royales, déjà fragilisées par les dépenses de la monarchie et l
 
 Face à l'impossibilité de résoudre la crise, [[Louis XVI]] convoque les [[États généraux de 1789]]. Cette décision va ouvrir une période de bouleversements politiques et sociaux sans précédent.
 
-# Introduction
+## Introduction
 
 Je pense qu'on peut dire que la [[Révolution française (1789-1793)]] commence avec les [[États généraux de 1789]], convoqués pour résoudre le problème de faillite financière du [[Royaume de France]].
 

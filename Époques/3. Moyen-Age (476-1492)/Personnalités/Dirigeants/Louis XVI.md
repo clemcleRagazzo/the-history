@@ -1,4 +1,6 @@
-# Informations générales
+# Louis XVI
+
+## Informations générales
 
 - Nom complet : Louis XVI de Bourbon
 - Surnom : Louis Capet (après la chute de la monarchie)
@@ -10,7 +12,7 @@
 - Mère : [[Marie-Josèphe de Saxe]]
 - Successeur : Aucun (abolition de la monarchie et proclamation de la Première République)
 
-## Biographie
+### Biographie
 
 Louis XVI devient roi de France en 1774, à l'âge de 19 ans, après la mort de son grand-père [[Louis XV]]. Il hérite d'un royaume confronté à de graves difficultés financières et à de nombreuses inégalités sociales.
 
@@ -22,7 +24,7 @@ Le 10 août 1792, la monarchie est renversée et Louis XVI est emprisonné. Il e
 
 Il est guillotiné le 21 janvier 1793, à Paris. Sa mort marque la fin de la monarchie française traditionnelle et ouvre une nouvelle période de l'histoire de France.
 
-## Ses principales réalisations
+### Ses principales réalisations
 
 - Réformes économiques : Il tente de réformer les impôts et les finances du royaume pour réduire les dettes de l'État.
 - Soutien à l'indépendance américaine : Il aide les insurgés américains contre la Grande-Bretagne lors de la guerre d'indépendance des États-Unis.

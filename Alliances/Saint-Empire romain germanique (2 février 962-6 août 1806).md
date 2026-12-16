@@ -1,4 +1,6 @@
-# Informations générales
+# Saint-Empire romain germanique (2 février 962-6 août 1806)
+
+## Informations générales
 
 - Nom complet : Saint-Empire romain germanique
 - Nom latin : Sacrum Romanum Imperium
@@ -27,9 +29,9 @@ L'empereur est élu par un collège de princes-électeurs. Son autorité dépend
 
 Pendant près de neuf siècles, le Saint-Empire romain germanique traverse des transformations politiques, religieuses et territoriales majeures. Il disparaît officiellement en **1806**, sous la pression des conquêtes napoléoniennes et de la création de la [[Confédération du Rhin]].
 
-# Contexte historique
+## Contexte historique
 
-## 1. L'héritage de l'Empire carolingien
+### 1. L'héritage de l'Empire carolingien
 
 Le Saint-Empire romain germanique trouve ses origines dans la fragmentation de l'Empire carolingien.
 
@@ -49,7 +51,7 @@ Ces royaumes évoluent progressivement de manière indépendante.
 
 La Francie orientale devient le principal centre politique de la future construction impériale germanique.
 
-## 2. La formation du royaume de Germanie
+### 2. La formation du royaume de Germanie
 
 Au cours du IXe et du Xe siècle, le pouvoir royal se consolide en Francie orientale.
 
@@ -69,7 +71,7 @@ Le **2 février 962**, il est couronné empereur à Rome par le pape [[Jean XII]
 
 Cette date constitue la convention historiographique habituelle pour la fondation du Saint-Empire romain germanique.
 
-# 3. La création du Saint-Empire romain germanique
+## 3. La création du Saint-Empire romain germanique
 
 Le couronnement de [[Otton de Saxe (912-973)]] en **962** établit une nouvelle construction impériale en Europe occidentale.
 
@@ -86,9 +88,9 @@ Les empereurs interviennent dans la nomination des évêques et des abbés, qui 
 
 Cependant, l'autorité impériale demeure dépendante des grands seigneurs et des pouvoirs locaux.
 
-# Détail : fonctionnement et organisation
+## Détail : fonctionnement et organisation
 
-## Un empire composé de nombreux territoires
+### Un empire composé de nombreux territoires
 
 Le Saint-Empire romain germanique ne possède pas une organisation territoriale uniforme.
 
@@ -115,7 +117,7 @@ Quelques territoires importants :
 
 Les frontières de l'Empire évoluent constamment au cours des siècles. Certains territoires sont intégrés, d'autres gagnent en autonomie ou finissent par sortir de son influence.
 
-## L'empereur et son pouvoir
+### L'empereur et son pouvoir
 
 L'empereur constitue la plus haute autorité politique de l'Empire.
 
@@ -133,7 +135,7 @@ Les princes conservent une grande partie de leur pouvoir politique, militaire et
 
 L'empereur doit donc négocier avec les différents dirigeants pour faire appliquer ses décisions.
 
-## L'élection impériale
+### L'élection impériale
 
 Le titre impérial devient progressivement associé à une monarchie élective.
 
@@ -153,9 +155,9 @@ Ces sept électeurs détiennent un rôle essentiel dans la désignation de l'emp
 
 À partir de **1438**, la dignité impériale est presque continuellement détenue par les membres de la maison de Habsbourg, jusqu'à la disparition de l'Empire, à l'exception notamment du règne de [[Charles VII du Saint-Empire]].
 
-# Les grandes dynasties impériales
+## Les grandes dynasties impériales
 
-## Les Ottoniens (919-1024)
+### Les Ottoniens (919-1024)
 
 La dynastie ottonienne joue un rôle fondamental dans la construction du Saint-Empire.
 
@@ -171,7 +173,7 @@ Ses principaux souverains sont :
 
 Ses successeurs poursuivent l'expansion de l'influence impériale en Europe centrale et en Italie.
 
-## Les Saliens (1024-1125)
+### Les Saliens (1024-1125)
 
 La dynastie salienne succède aux Ottoniens.
 
@@ -184,7 +186,7 @@ Ses principaux souverains sont :
 
 Cette dynastie est notamment marquée par le conflit entre le pouvoir impérial et la papauté concernant la nomination des évêques.
 
-## Les Hohenstaufen (1138-1254)
+### Les Hohenstaufen (1138-1254)
 
 La dynastie des Hohenstaufen constitue l'une des familles impériales les plus importantes du Moyen Âge.
 
@@ -202,7 +204,7 @@ Ses principaux souverains sont :
 
 La disparition de la dynastie entraîne une période de fortes divisions politiques.
 
-## Les Habsbourg (1438-1806)
+### Les Habsbourg (1438-1806)
 
 La maison de Habsbourg domine durablement la dignité impériale à partir du XVe siècle.
 
@@ -224,7 +226,7 @@ Les Habsbourg développent progressivement un ensemble de possessions dynastique
 
 Le centre de gravité de leur puissance se déplace progressivement vers l'Europe centrale.
 
-# Le conflit entre l'empereur et la papauté
+## Le conflit entre l'empereur et la papauté
 
 Au XIe siècle, les relations entre le pouvoir impérial et l'Église deviennent particulièrement conflictuelles.
 
@@ -248,7 +250,7 @@ Il prend officiellement fin avec le concordat de Worms, signé le **23 septembre
 
 Cet accord distingue davantage l'investiture spirituelle, relevant de l'Église, et l'investiture temporelle, liée aux pouvoirs politiques.
 
-# L'expansion et les ambitions impériales en Italie
+## L'expansion et les ambitions impériales en Italie
 
 À partir du Xe siècle, les empereurs germaniques cherchent à renforcer leur influence sur la péninsule italienne.
 
@@ -266,7 +268,7 @@ La paix de Constance, signée en **1183**, reconnaît une importante autonomie a
 
 L'autorité impériale demeure donc limitée en Italie, malgré les ambitions de plusieurs empereurs.
 
-# Le Grand Interrègne (1254-1273)
+## Le Grand Interrègne (1254-1273)
 
 Après la disparition de la dynastie des Hohenstaufen, l'Empire traverse une période d'instabilité politique.
 
@@ -282,7 +284,7 @@ En **1273**, les princes élisent [[Rodolphe Ier de Habsbourg]] comme roi des Ro
 
 Son élection marque la fin conventionnelle du Grand Interrègne et le début de l'ascension politique de la maison de Habsbourg.
 
-# La Bulle d'or de 1356
+## La Bulle d'or de 1356
 
 Au XIVe siècle, les difficultés liées à l'élection impériale rendent nécessaire une clarification des règles politiques.
 
@@ -299,7 +301,7 @@ La Bulle d'or renforce considérablement les princes-électeurs.
 
 Elle contribue à institutionnaliser le fonctionnement politique du Saint-Empire, mais confirme également la fragmentation de son pouvoir.
 
-# Les réformes impériales et la montée de l'autonomie des princes
+## Les réformes impériales et la montée de l'autonomie des princes
 
 À partir du XVe siècle, plusieurs empereurs cherchent à réorganiser les institutions impériales.
 
@@ -317,7 +319,7 @@ L'Empire devient progressivement une structure politique plus institutionnalisé
 
 Cependant, les princes conservent une autonomie considérable.
 
-# La Réforme protestante et les divisions religieuses
+## La Réforme protestante et les divisions religieuses
 
 Au début du XVIe siècle, le Saint-Empire est profondément transformé par la Réforme protestante.
 
@@ -345,7 +347,7 @@ Les princes peuvent alors choisir la confession de leur territoire, selon le pri
 
 Le calvinisme n'est cependant pas reconnu par cet accord.
 
-# La [[Guerre de Trente Ans (1618-1648)]]
+## La [[Guerre de Trente Ans (1618-1648)]]
 
 Les tensions religieuses et politiques persistent malgré la paix d'Augsbourg.
 
@@ -374,7 +376,7 @@ Ils reconnaissent notamment le calvinisme, renforcent l'autonomie des États imp
 
 Le Saint-Empire romain germanique conserve son existence, mais son autorité centrale est considérablement affaiblie.
 
-# Le Saint-Empire romain germanique à l'époque moderne
+## Le Saint-Empire romain germanique à l'époque moderne
 
 Après **1648**, le Saint-Empire continue d'exister en tant qu'ensemble politique.
 
@@ -400,11 +402,11 @@ La [[guerre de Succession d'Autriche (1740-1748)]] et la [[Guerre de Sept Ans (1
 
 Le Saint-Empire romain germanique devient progressivement un cadre politique dominé par deux grandes puissances concurrentes.
 
-# Les institutions impériales
+## Les institutions impériales
 
 À l'époque moderne, le Saint-Empire possède plusieurs institutions politiques et judiciaires.
 
-## La Diète d'Empire
+### La Diète d'Empire
 
 La Diète d'Empire (_Reichstag_) constitue l'une des principales institutions politiques.
 
@@ -420,7 +422,7 @@ Elle est organisée en trois collèges :
 
 Elle participe aux décisions concernant les affaires communes de l'Empire.
 
-## Les Cercles impériaux
+### Les Cercles impériaux
 
 Les Cercles impériaux (_Reichskreise_) constituent des regroupements territoriaux créés pour faciliter l'administration et la défense de l'Empire.
 
@@ -435,7 +437,7 @@ Ils participent notamment :
 
 Ils ne couvrent cependant pas l'intégralité des territoires impériaux.
 
-## La Chambre impériale de justice
+### La Chambre impériale de justice
 
 La Chambre impériale de justice (_Reichskammergericht_) est créée en **1495**.
 
@@ -443,7 +445,7 @@ Elle constitue une juridiction suprême chargée de régler les conflits entre l
 
 Elle contribue à limiter le recours aux guerres privées.
 
-# La fin du Saint-Empire romain germanique
+## La fin du Saint-Empire romain germanique
 
 À la fin du XVIIIe siècle, les guerres révolutionnaires françaises bouleversent l'équilibre politique européen.
 
@@ -474,7 +476,7 @@ Il conserve toutefois son titre d'empereur d'Autriche, adopté en **1804**.
 
 Après près de 850 ans d'existence sous sa forme impériale conventionnelle, le Saint-Empire disparaît.
 
-# Résumé
+## Résumé
 
 Le Saint-Empire romain germanique est une construction politique fondée en **962** avec le couronnement de [[Otton de Saxe (912-973)|Otton Ier du Saint-Empire]].
 
@@ -492,7 +494,7 @@ La Réforme protestante, la [[Guerre de Trente Ans (1618-1648)]] et les traités
 
 Finalement, les conquêtes de [[Napoléon Ier]] et la création de la Confédération du Rhin provoquent la disparition du Saint-Empire en **1806**.
 
-# Conséquences
+## Conséquences
 
 - Héritage carolingien : le Saint-Empire romano germanique reprend une partie de l'héritage politique et religieux de l'Empire carolingien.
 - Construction de l'autorité impériale : le couronnement de [[Otton de Saxe (912-973)|Otton Ier du Saint-Empire]] en **962** établit durablement une dignité impériale en Europe centrale.

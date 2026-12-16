@@ -1,4 +1,6 @@
-# Informations générales
+# Confédération germanique (1815-1866)
+
+## Informations générales
 
 - **Nom complet :** Confédération germanique
 - **Nom allemand :** Deutscher Bund
@@ -21,9 +23,9 @@ Elle rassemble des États souverains qui souhaitent préserver leur indépendanc
 
 L'[[Autriche]] y occupe une position dominante grâce à la présidence de la Diète, mais la [[Prusse]] constitue progressivement son principal concurrent. Leur rivalité politique et territoriale finit par provoquer la dissolution de la Confédération germanique en 1866.
 
-# Contexte historique
+## Contexte historique
 
-## 1. La réorganisation de l'Europe après Napoléon
+### 1. La réorganisation de l'Europe après Napoléon
 
 Après la défaite de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] en 1814-1815, les grandes puissances européennes se réunissent lors du congrès de Vienne (1814-1815).
 
@@ -33,7 +35,7 @@ L'Allemagne constitue un enjeu important de ces négociations. Le [[Saint-Empire
 
 Les puissances européennes choisissent de créer une confédération plutôt que de réunifier l'Allemagne en un seul État.
 
-# 2. La création de la Confédération germanique
+## 2. La création de la Confédération germanique
 
 Le **8 juin 1815**, les représentants des États allemands adoptent l'Acte fédératif de l'Allemagne, qui établit officiellement la Confédération germanique.
 
@@ -45,9 +47,9 @@ Le 9 juin 1815, son organisation est également intégrée au traité final du c
 
 Wikisource+1
 
-## Détail : fonctionnement et organisation
+### Détail : fonctionnement et organisation
 
-### Une union de 39 États souverains
+#### Une union de 39 États souverains
 
 La Confédération germanique ne constitue pas un pays unifié. Chaque membre conserve son propre souverain, son administration, ses lois et ses institutions.
 
@@ -71,7 +73,7 @@ En 1815, elle rassemble 35 États monarchiques et 4 villes libres :
 
 Certains membres ne possèdent qu'une partie de leur territoire dans la Confédération. C'est notamment le cas de l'Autriche et de la Prusse, dont les possessions dépassent largement les frontières de l'ancienne Allemagne. Le roi du Danemark y est représenté en tant que duc de Holstein, et le roi des Pays-Bas en tant que grand-duc de Luxembourg.
 
-# La [[Diète fédérale de Francfort (8 juin 1815 - 1866)]]
+## La [[Diète fédérale de Francfort (8 juin 1815 - 1866)]]
 
 La Confédération germanique ne possède pas de parlement élu ni de gouvernement central.
 
@@ -85,7 +87,7 @@ Les décisions importantes nécessitent des accords entre les États, ce qui ren
 
 Wikisource+1
 
-# La protection militaire
+## La protection militaire
 
 La Confédération germanique possède également une dimension militaire.
 
@@ -93,7 +95,7 @@ Les États membres s'engagent à contribuer à la défense collective de l'Allem
 
 Cependant, il n'existe pas d'armée nationale permanente comparable à celle d'un État unifié. Les contingents restent liés aux différents souverains.
 
-# La rivalité entre l'[[Autriche]] et la [[Prusse]]
+## La rivalité entre l'[[Autriche]] et la [[Prusse]]
 
 La Confédération germanique est progressivement dominée par deux puissances concurrentes : l'Autriche et la Prusse.
 
@@ -105,7 +107,7 @@ Cette union douanière facilite les échanges commerciaux entre de nombreux Éta
 
 La rivalité entre les deux puissances devient progressivement le principal obstacle à l'évolution de la Confédération.
 
-# Les mouvements libéraux et nationalistes
+## Les mouvements libéraux et nationalistes
 
 Au XIXe siècle, une partie de la population allemande réclame davantage de libertés politiques et souhaite l'unification des États allemands en une seule nation.
 
@@ -119,7 +121,7 @@ Cependant, les divisions entre les révolutionnaires et le refus du roi de Pruss
 
 La Confédération germanique est finalement rétablie dans son organisation antérieure.
 
-# Résumé
+## Résumé
 
 La Confédération germanique est une union politique de 39 États allemands créée en 1815 lors du congrès de Vienne.
 
@@ -129,7 +131,7 @@ Son fonctionnement repose sur une assemblée de représentants installée à Fra
 
 Toutefois, elle ne parvient pas à devenir un véritable État allemand unifié. La rivalité entre l'[[Autriche]] et la [[Prusse]], ainsi que les mouvements nationalistes et libéraux, fragilisent progressivement son organisation.
 
-# Conséquences
+## Conséquences
 
 - **Maintien de la division politique allemande :** les États allemands conservent leur souveraineté et ne forment pas un pays unifié.
 - **Domination politique autrichienne :** l'Autriche conserve la présidence de la Confédération germanique et cherche à maintenir son influence en Europe centrale.

@@ -1,4 +1,6 @@
-# Informations générales
+# Marco Polo (1254-8 janvier 1324)
+
+## Informations générales
 
 - **Nom complet :** Marco Polo
 - **Nom italien :** Marco Polo
@@ -25,9 +27,9 @@ Au XIIIe siècle, l'expansion de l'Empire mongol favorise ces échanges. La domi
 
 C'est dans ce contexte que Marco Polo entreprend son célèbre voyage vers la Chine. Son séjour auprès de Kubilai Khan et ses descriptions des sociétés asiatiques contribuent à faire connaître en Europe des régions dont les habitants possèdent encore peu de connaissances directes.
 
-# Biographie
+## Biographie
 
-## 1. Jeunesse et famille de marchands (vers 1254-1271)
+### 1. Jeunesse et famille de marchands (vers 1254-1271)
 
 Marco Polo naît vers **1254 à Venise**, dans une famille de marchands appartenant à la bourgeoisie commerciale de la République de Venise.
 
@@ -41,7 +43,7 @@ Les deux frères ont notamment parcouru les territoires de l'Asie centrale et re
 
 Cette première expédition familiale va profondément influencer le destin de Marco Polo.
 
-## 2. Le départ vers l'Asie et la rencontre avec [[Kubilai Khan]] (1271-1275)
+### 2. Le départ vers l'Asie et la rencontre avec [[Kubilai Khan]] (1271-1275)
 
 En **1271**, Niccolò et Maffeo Polo préparent un nouveau voyage vers l'Asie. Cette fois, Marco, âgé d'environ 17 ans, les accompagne.
 
@@ -64,7 +66,7 @@ Après plusieurs années de voyage, ils atteignent finalement la cour de Kubilai
 
 Cette rencontre marque le début d'une longue période durant laquelle Marco Polo séjourne dans l'Empire mongol.
 
-## 3. Le séjour à la cour de [[Kubilai Khan]] (1275-1291)
+### 3. Le séjour à la cour de [[Kubilai Khan]] (1275-1291)
 
 [[Kubilai Khan]] est l'un des souverains les plus puissants de son époque. Petit-fils de Gengis Khan, il a étendu son autorité sur une grande partie de l'Asie et fondé la dynastie Yuan en Chine, dont il devient le premier empereur.
 
@@ -92,7 +94,7 @@ Ses récits présentent ainsi une civilisation urbaine, commerciale et administr
 
 Marco Polo affirme avoir occupé une fonction administrative importante auprès de Kubilai Khan. Cependant, la nature exacte de ses responsabilités reste discutée par les historiens, car les sources indépendantes confirmant son parcours sont relativement rares.
 
-## 4. Les descriptions de la Chine et des richesses de l'Asie
+### 4. Les descriptions de la Chine et des richesses de l'Asie
 
 Durant son séjour en Asie, Marco Polo découvre des territoires dont la richesse et l'organisation le surprennent profondément.
 
@@ -112,7 +114,7 @@ Ses descriptions ne sont cependant pas toutes parfaitement exactes. Certaines so
 
 Il faut donc distinguer les observations personnelles de Marco Polo des informations qu'il rapporte indirectement.
 
-## 5. Le retour vers l'Europe (1291-1295)
+### 5. Le retour vers l'Europe (1291-1295)
 
 Après environ seize années passées en Asie, Marco Polo et sa famille souhaitent retourner à Venise.
 
@@ -143,7 +145,7 @@ Ils arrivent finalement à Venise en **1295**, après environ vingt-quatre anné
 
 Marco Polo retrouve alors sa ville natale, dont il était parti adolescent.
 
-## 6. La guerre contre Gênes et la rédaction du Livre des merveilles (1298-1299)
+### 6. La guerre contre Gênes et la rédaction du Livre des merveilles (1298-1299)
 
 À son retour, Marco Polo retrouve une [[République de Venise]] engagée dans des rivalités commerciales et politiques avec Gênes.
 
@@ -179,7 +181,7 @@ Marco Polo est libéré en **1299**, après la conclusion d'un accord de paix en
 
 Le livre va connaître une diffusion importante en Europe et contribuer à transformer les connaissances géographiques des lecteurs occidentaux.
 
-## 7. La vie à Venise et les dernières années (1300-1324)
+### 7. La vie à Venise et les dernières années (1300-1324)
 
 Après sa libération, Marco Polo reprend progressivement ses activités commerciales à Venise.
 
@@ -197,7 +199,7 @@ Son livre est également connu sous le nom de _Il Milione_. L'origine de cette a
 
 Marco Polo passe ainsi les dernières années de sa vie dans sa ville natale, loin des territoires asiatiques qu'il avait parcourus durant sa jeunesse.
 
-## 8. La mort de Marco Polo (1324)
+### 8. La mort de Marco Polo (1324)
 
 Marco Polo meurt le **8 janvier 1324 à Venise**, à environ 69 ans.
 
@@ -213,7 +215,7 @@ Marco Polo est enterré à Venise, dans l'église San Lorenzo, associée à sa f
 
 Sa disparition ne met cependant pas fin à la diffusion de son œuvre. Les manuscrits de ses voyages continuent de circuler et deviennent progressivement une référence pour les Européens qui cherchent à mieux comprendre l'Asie.
 
-## 9. L'héritage de Marco Polo et son influence sur les grandes découvertes
+### 9. L'héritage de Marco Polo et son influence sur les grandes découvertes
 
 L'héritage de Marco Polo dépasse largement sa propre existence.
 

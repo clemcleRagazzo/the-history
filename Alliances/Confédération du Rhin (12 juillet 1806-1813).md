@@ -2,7 +2,9 @@
 aliases:
   - Confédération du Rhin
 ---
-## **Informations générales**
+# Confédération du Rhin (12 juillet 1806-1813)
+
+### **Informations générales**
 
 - **Nom complet :** Confédération des États du Rhin
 - **Nom allemand :** Rheinbund
@@ -27,9 +29,9 @@ Elle répond à plusieurs objectifs : réorganiser les territoires allemands, re
 
 Sa création entraîne indirectement la disparition du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]], une institution politique qui existait depuis près de mille ans.
 
-# Contexte historique
+## Contexte historique
 
-# 1. Le [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] avant [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]]
+## 1. Le [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] avant [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]]
 
 Le [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] est une entité politique fondée au Xe siècle, regroupant de nombreux territoires d'Europe centrale, principalement germanophones.
 
@@ -37,7 +39,7 @@ Contrairement à un État moderne unifié, il est constitué d'une multitude de 
 
 À la fin du XVIIIe siècle, le [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] est politiquement affaibli. Ses divisions internes et les rivalités entre ses principaux États, notamment l'[[Autriche]] et la [[Prusse]], limitent sa capacité à agir comme une puissance unifiée.
 
-# 2. Les conquêtes napoléoniennes en Allemagne
+## 2. Les conquêtes napoléoniennes en Allemagne
 
 À partir de **1805**, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] remporte plusieurs victoires décisives contre les puissances européennes.
 
@@ -47,7 +49,7 @@ Napoléon profite de cette situation pour réorganiser les territoires allemands
 
 Il cherche ainsi à créer un ensemble de territoires alliés à la [[France]], capables de soutenir sa politique continentale.
 
-# 3. La création de la Confédération du Rhin
+## 3. La création de la Confédération du Rhin
 
 Le **12 juillet 1806**, seize États allemands signent l'acte de la Confédération du Rhin, à Paris.
 
@@ -57,9 +59,9 @@ En contrepartie, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]
 
 Face à cette rupture, l'empereur [[François Ier d'Autriche (1768-1835)|François II du Saint-Empire]] renonce à la couronne du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] le **6 août 1806**. Le [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] cesse alors officiellement d'exister.
 
-## Détail : fonctionnement et organisation
+### Détail : fonctionnement et organisation
 
-### Une alliance d'États allemands
+#### Une alliance d'États allemands
 
 La Confédération du Rhin n'est pas un pays unifié.
 
@@ -76,7 +78,7 @@ Parmi les principaux membres figurent :
 
 La Confédération s'agrandit progressivement, intégrant de nouveaux territoires au fil des conquêtes et des réorganisations napoléoniennes.
 
-## Le rôle de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]]
+### Le rôle de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]]
 
 [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] occupe la fonction de Protecteur de la Confédération.
 
@@ -86,7 +88,7 @@ En réalité, les souverains allemands conservent leurs titres et leurs institut
 
 La Confédération constitue ainsi un système d'États alliés, largement soumis aux intérêts stratégiques de Napoléon.
 
-## Les obligations militaires
+### Les obligations militaires
 
 Les États membres doivent fournir des contingents militaires à la France.
 
@@ -94,7 +96,7 @@ Ces soldats participent aux campagnes napoléoniennes aux côtés de la Grande A
 
 La Confédération permet donc à [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] de disposer de ressources militaires supplémentaires sans dépendre exclusivement des soldats français.
 
-## Les transformations politiques et territoriales
+### Les transformations politiques et territoriales
 
 La création de la Confédération entraîne une profonde réorganisation de l'[[Allemagne]].
 
@@ -107,7 +109,7 @@ Cette politique de regroupement territorial est notamment connue sous le nom de 
 
 Ces transformations contribuent à simplifier considérablement la carte politique allemande.
 
-## Résumé
+### Résumé
 
 La Confédération du Rhin est une alliance politique et militaire créée par [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] en 1806, regroupant plusieurs dizaines d'États allemands sous son protectorat.
 
@@ -115,7 +117,7 @@ Elle permet à [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] de renforcer s
 
 Sa création provoque également la disparition du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]], dont les territoires sont profondément réorganisés.
 
-## Conséquences
+### Conséquences
 
 - **Disparition du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] :** [[François Ier d'Autriche (1768-1835)|François II du Saint-Empire]] abandonne sa couronne impériale le **6 août 1806**.
 - **Renforcement de la domination française :** [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] étend son influence politique et militaire sur une grande partie de l'[[Allemagne]].

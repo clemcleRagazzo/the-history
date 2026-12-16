@@ -1,4 +1,6 @@
-# Informations générales
+# Alexandre Ier de Russie (23 décembre 1777-1er décembre 1825)
+
+## Informations générales
 
 - **Nom complet :** Alexandre Pavlovitch Romanov
 - **Nom impérial :** Alexandre Ier de Russie
@@ -24,9 +26,9 @@ Alexandre Ier de Russie naît dans une période où l'[[Empire russe]] cherche �
 
 Son accession au pouvoir intervient au moment où la France révolutionnaire, puis napoléonienne, bouleverse l'équilibre politique européen. Alexandre Ier va devenir l'un des principaux adversaires de [[Napoléon Ier (1769-1821)]], avant de jouer un rôle central dans la réorganisation de l'Europe après la chute de l'Empire français.
 
-# Biographie
+## Biographie
 
-## 1. Jeunesse et formation politique (1777-1801)
+### 1. Jeunesse et formation politique (1777-1801)
 
 Alexandre Pavlovitch Romanov naît le **23 décembre 1777** à [[Saint-Pétersbourg]], capitale de l'[[Empire russe]]. Il est le fils aîné du futur empereur [[Paul Ier de Russie (1754-1801)]] et de [[Sophie-Dorothée de Wurtemberg (1759-1828)]]. Il est également le petit-fils de [[Catherine II de Russie (1729-1796)]], qui règne alors sur la Russie.
 
@@ -46,7 +48,7 @@ Dans la nuit du **23 au 24 mars 1801**, des officiers conspirateurs pénètrent 
 
 Alexandre Ier accède alors au trône. Il hérite d'un immense empire, mais également du souvenir de l'assassinat de son propre père, événement qui le marquera profondément.
 
-## 2. L'accession au pouvoir et les premières réformes (1801-1805)
+### 2. L'accession au pouvoir et les premières réformes (1801-1805)
 
 Le **23 mars 1801**, Alexandre Ier devient empereur de Russie à seulement 23 ans.
 
@@ -77,7 +79,7 @@ Sur le plan international, Alexandre Ier cherche initialement à maintenir un é
 
 Il rejoint finalement les coalitions européennes opposées à [[Napoléon Ier (1769-1821)]].
 
-## 3. Les coalitions européennes et les premières défaites (1805-1807)
+### 3. Les coalitions européennes et les premières défaites (1805-1807)
 
 Les ambitions territoriales de [[Napoléon Ier (1769-1821)]] inquiètent progressivement Alexandre Ier. La France étend son influence en Allemagne et en Italie, menaçant les intérêts stratégiques russes.
 
@@ -118,7 +120,7 @@ Les deux souverains envisagent même une coopération pour se partager certaines
 
 Cette rencontre inaugure une période de coopération entre la Russie et la France, même si les intérêts des deux empires restent profondément différents.
 
-## 4. L'alliance avec Napoléon et l'expansion territoriale russe (1807-1811)
+### 4. L'alliance avec Napoléon et l'expansion territoriale russe (1807-1811)
 
 Après les [[Traités de Tilsit (7 et 9 juillet 1807)]], Alexandre Ier cherche à profiter de la paix avec la France pour renforcer son empire et poursuivre ses réformes intérieures.
 
@@ -161,7 +163,7 @@ La France souhaite également maintenir son influence sur la Pologne, ce qui inq
 
 Les deux empires se rapprochent progressivement d'un nouvel affrontement.
 
-## 5. La [[Campagne de Russie (24 juin au 14-30 décembre 1812)]] et la résistance russe (1812)
+### 5. La [[Campagne de Russie (24 juin au 14-30 décembre 1812)]] et la résistance russe (1812)
 
 En **1812**, les relations entre Alexandre Ier et Napoléon Ier sont devenues particulièrement tendues.
 
@@ -205,7 +207,7 @@ Celui qui avait été contraint de négocier à Tilsit devient désormais le pri
 
 La résistance russe donne également naissance à un sentiment patriotique particulièrement fort au sein de la population et de l'armée.
 
-## 6. La [[Sixième Coalition]] et la chute de Napoléon (1813-1814)
+### 6. La [[Sixième Coalition]] et la chute de Napoléon (1813-1814)
 
 Après la destruction d'une grande partie de la Grande Armée en Russie, Alexandre Ier décide de poursuivre la guerre jusqu'à la défaite définitive de Napoléon.
 
@@ -237,7 +239,7 @@ La dynastie des Bourbons est restaurée avec [[Louis XVIII (1755-1824)]], qui re
 
 Alexandre Ier se trouve désormais dans une position diplomatique exceptionnelle. Il est l'un des principaux artisans de la chute de l'Empire français et devient un acteur incontournable de la réorganisation de l'Europe.
 
-## 7. Le [[Congrès de Vienne (1814-1815)]] et la nouvelle Europe (1814-1815)
+### 7. Le [[Congrès de Vienne (1814-1815)]] et la nouvelle Europe (1814-1815)
 
 Après la première abdication de Napoléon, les grandes puissances européennes organisent une conférence internationale afin de redessiner les frontières et de rétablir un équilibre politique sur le continent.
 
@@ -269,7 +271,7 @@ Les trois monarques affirment vouloir préserver la paix européenne et défendr
 
 Alexandre Ier devient ainsi l'un des principaux défenseurs du nouvel ordre européen.
 
-## 8. La politique intérieure et le tournant conservateur (1815-1825)
+### 8. La politique intérieure et le tournant conservateur (1815-1825)
 
 Après les guerres napoléoniennes, Alexandre Ier de Russie dispose d'un prestige considérable en Europe.
 
@@ -323,7 +325,7 @@ Alexandre Ier se montre également de plus en plus réticent à soutenir les mou
 
 Ainsi, alors qu'il avait participé à la libération de plusieurs territoires de la domination napoléonienne, il devient progressivement un défenseur du système monarchique conservateur mis en place après **1815**.
 
-## 9. La mort d'Alexandre Ier et l'insurrection décembriste (1825)
+### 9. La mort d'Alexandre Ier et l'insurrection décembriste (1825)
 
 À la fin de son règne, Alexandre Ier de Russie est confronté à une situation intérieure difficile.
 
@@ -359,7 +361,7 @@ Nicolas Ier consolide ensuite son pouvoir et met en place un régime particuliè
 
 La mort d'Alexandre Ier marque ainsi la fin d'un règne qui avait commencé sous le signe des réformes et de l'ouverture, avant de s'achever dans un climat de conservatisme et de tensions politiques.
 
-## Héritage historique
+### Héritage historique
 
 Alexandre Ier de Russie occupe une place centrale dans l'histoire européenne du début du XIXe siècle.
 

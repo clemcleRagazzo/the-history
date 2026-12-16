@@ -1,4 +1,6 @@
-# Informations générales
+# Bataille de la Boorne (734)
+
+## Informations générales
 - **Date :** 734 (certaines chroniques postérieures mentionnent 736)
 - **Lieu :** Rives de la rivière Boorne, en Frise (actuels Pays-Bas)
 - **Belligérants :** Royaume franc contre peuple frison
@@ -7,9 +9,9 @@
 - **Issue :** Victoire franque
 - **Conséquence immédiate :** Mort du chef frison et soumission d'une partie de la Frise à l'autorité franque
 
-# Contexte historique
+## Contexte historique
 
-## Les rivalités entre Francs et Frisons
+### Les rivalités entre Francs et Frisons
 
 Au début du VIIIe siècle, [[Charles Martel (vers 688-22 octobre 741)]] cherche à consolider et à étendre l'autorité franque vers le nord. La Frise représente un territoire particulièrement stratégique en raison de sa position sur la mer du Nord et de ses importants réseaux commerciaux. Sa soumission permettrait aux Francs de sécuriser leurs frontières, de mieux contrôler les échanges régionaux et d'accroître leur influence économique.
 
@@ -21,7 +23,7 @@ Les relations entre les deux peuples sont marquées par des affrontements récur
 
 Le roi frison Radbod (ou Redbad), mort en **719**, avait notamment résisté à plusieurs reprises aux ambitions franques. Après sa disparition, le pouvoir frison semble s'être affaibli, facilitant les avancées de [[Charles Martel (vers 688-22 octobre 741)]].
 
-## L'expansion franque sous [[Charles Martel (vers 688-22 octobre 741)]]
+### L'expansion franque sous [[Charles Martel (vers 688-22 octobre 741)]]
 
 À partir des années 720, Charles Martel entreprend plusieurs campagnes militaires afin de consolider les frontières septentrionales du royaume franc.
 
@@ -31,9 +33,9 @@ Une partie des territoires frisons occidentaux passe progressivement sous influe
 
 En **734**, [[Charles Martel (vers 688-22 octobre 741)]] organise une nouvelle expédition militaire destinée à soumettre les Frisons et à consolider les conquêtes précédentes.
 
-# Déroulement de la bataille
+## Déroulement de la bataille
 
-## L'expédition de [[Charles Martel (vers 688-22 octobre 741)]]
+### L'expédition de [[Charles Martel (vers 688-22 octobre 741)]]
 
 Pour mener cette campagne, [[Charles Martel (vers 688-22 octobre 741)]] rassemble une importante flotte et prépare une expédition maritime.
 
@@ -43,7 +45,7 @@ Cette opération témoigne de la capacité de Charles Martel à organiser une in
 
 Son armée établit un campement sur les rives de la Boorne, où elle se prépare à affronter les forces frisonnes.
 
-### L'affrontement sur la Boorne
+#### L'affrontement sur la Boorne
 
 Les Frisons sont commandés par Bubo, également désigné sous le nom de Poppo dans certaines sources historiques. Il dirige les forces qui tentent de s'opposer à l'avancée franque.
 
@@ -53,7 +55,7 @@ La chronique de Frédégaire présente [[Charles Martel (vers 688-22 octobre 741
 
 Les circonstances précises de la bataille demeurent inconnues. Aucun récit suffisamment détaillé ne permet de reconstituer les formations militaires, les mouvements des troupes ou les différentes phases du combat.
 
-## Conséquences
+### Conséquences
 
 **La domination franque sur la Frise occidentale :** La victoire permet à Charles Martel d'étendre considérablement son autorité sur les territoires frisons situés à l'ouest de la rivière Lauwers. La frontière orientale de la domination franque progresse ainsi vers cette rivière.
 
@@ -65,7 +67,7 @@ Les circonstances précises de la bataille demeurent inconnues. Aucun récit suf
 
 **Le renforcement de Charles Martel :** Cette victoire confirme sa puissance militaire et sa capacité à soumettre des peuples voisins. Elle participe à la consolidation de son autorité sur les frontières septentrionales du royaume franc.
 
-## Une victoire aux sources limitées
+### Une victoire aux sources limitées
 
 La bataille de la Boorne est principalement connue grâce à la continuation de la chronique de Frédégaire, une source franque relativement proche des événements.
 

@@ -2,7 +2,9 @@
 aliases:
   - Charles le Gros
 ---
-# Informations générales
+# Charles III le Gros (13 juin 839-13 janvier 888)
+
+## Informations générales
 
 - **Nom complet :** Charles III de Francie orientale, dit Charles le Gros (839-888).
 - **Surnoms :** Charles le Gros.
@@ -20,9 +22,9 @@ aliases:
     - Roi de Francie occidentale : **884-887**.
 - **Importance historique :** Dernier souverain carolingien à avoir réuni sous son autorité l'essentiel de l'ancien empire de Charlemagne.
 
-## Contexte historique
+### Contexte historique
 
-### La fragmentation de l'empire carolingien
+#### La fragmentation de l'empire carolingien
 
 À la mort de [[Charlemagne (vers 742-814)]], son fils [[Louis Ier le Pieux (778-840)]] hérite de l'[[Empire carolingien]].
 
@@ -40,7 +42,7 @@ En **870**, le [[Traité de Meerssen (870)]] partage une partie de la Francie m�
 
 Les Carolingiens continuent néanmoins de régner sur les différents royaumes issus de l'empire.
 
-### Une dynastie fragilisée
+#### Une dynastie fragilisée
 
 Au cours de la seconde moitié du IXe siècle, les différentes branches de la dynastie carolingienne connaissent une succession de décès prématurés et de règnes relativement courts.
 
@@ -48,9 +50,9 @@ Les invasions vikings aggravent les difficultés politiques et militaires. Les s
 
 Charles grandit dans cette période de fragmentation. Il ne semble pas destiné à réunir l'ensemble de l'héritage carolingien, mais les décès successifs de ses proches vont progressivement le placer en position de récupérer plusieurs royaumes.
 
-## Biographie
+### Biographie
 
-### 1. Naissance et héritage familial (839-876)
+#### 1. Naissance et héritage familial (839-876)
 
 Charles naît en **839** au sein de la dynastie carolingienne. Il est le fils cadet de [[Louis II le Germanique (vers 806-876)]] et d'[[Emma de Bavière (vers 808-876)]].
 
@@ -68,7 +70,7 @@ Charles devient ainsi roi d'Alémanie, une région correspondant approximativeme
 
 Il possède désormais son propre territoire, mais reste l'un des trois souverains carolingiens de Francie orientale.
 
-### 2. La conquête du royaume d'Italie et le couronnement impérial (879-881)
+#### 2. La conquête du royaume d'Italie et le couronnement impérial (879-881)
 
 La situation dynastique évolue rapidement en **879**.
 
@@ -88,7 +90,7 @@ Ce couronnement lui confère un prestige considérable et renforce sa position p
 
 Toutefois, la dignité impériale ne lui donne pas automatiquement le contrôle des territoires de ses frères.
 
-### 3. La réunification de la Francie orientale (882)
+#### 3. La réunification de la Francie orientale (882)
 
 En **880**, Charles participe avec ses cousins, les rois [[Louis III de France (vers 863-882)]] et [[Carloman II (vers 867-884)]], à la lutte contre [[Boson de Provence (vers 844-887)]], qui s'est fait reconnaître roi en Provence.
 
@@ -104,7 +106,7 @@ Il exerce désormais son autorité sur la [[Bavière]], la [[Franconie]], la [[S
 
 Cette accumulation de territoires constitue une étape majeure dans son ascension.
 
-### 4. La réunification de l'Empire carolingien (884-885)
+#### 4. La réunification de l'Empire carolingien (884-885)
 
 Un nouvel événement dynastique permet à Charles de récupérer la Francie occidentale.
 
@@ -129,7 +131,7 @@ Cette réunification demeure cependant fragile. Charles doit gouverner des terri
 
 Cambridge Assets+2
 
-### 5. Le siège de Paris et les invasions vikings (885-886)
+#### 5. Le siège de Paris et les invasions vikings (885-886)
 
 L'une des principales difficultés du règne de Charles est l'incapacité de la monarchie à protéger efficacement les territoires contre les incursions vikings.
 
@@ -166,7 +168,7 @@ Le siège prend fin en **886**, mais les Vikings poursuivent leurs opérations d
 
 Cet épisode fragilise durablement l'autorité de Charles et nourrit les critiques contre son gouvernement.
 
-### 6. Les difficultés politiques et la contestation de son autorité (885-887)
+#### 6. Les difficultés politiques et la contestation de son autorité (885-887)
 
 Au-delà des invasions vikings, Charles III doit faire face à des difficultés internes.
 
@@ -194,7 +196,7 @@ Cette affaire détériore encore davantage les relations entre l'empereur et une
 
 La crise politique devient alors particulièrement grave : les aristocrates doutent de sa capacité à maintenir l'unité de l'empire et à assurer une succession stable.
 
-### 7. La déposition de Charles le Gros (887)
+#### 7. La déposition de Charles le Gros (887)
 
 En **novembre 887**, une coalition d'aristocrates de Francie orientale se retourne contre Charles.
 
@@ -215,7 +217,7 @@ Cependant, la situation n'est pas identique dans tous les anciens territoires de
 
 La déposition de Charles entraîne ainsi la disparition définitive de l'unité politique de l'ancien empire carolingien.
 
-### 8. La mort de Charles le Gros (888)
+#### 8. La mort de Charles le Gros (888)
 
 Après son abdication, Charles se retire dans ses possessions alémaniques.
 
@@ -231,9 +233,9 @@ Avec lui disparaît le dernier souverain carolingien à avoir réuni sous son au
 
 La dynastie carolingienne ne disparaît pas pour autant : plusieurs de ses descendants continuent de régner dans différents royaumes européens.
 
-## Héritage historique
+### Héritage historique
 
-### 1. Le dernier empereur à réunifier l'empire carolingien
+#### 1. Le dernier empereur à réunifier l'empire carolingien
 
 Charles le Gros occupe une place particulière dans l'histoire carolingienne.
 
@@ -245,7 +247,7 @@ Il parvient ainsi à réunir sous son autorité des territoires qui avaient ét�
 
 Cependant, cette réunification repose davantage sur les circonstances dynastiques que sur une véritable reconstruction institutionnelle.
 
-### 2. La fragmentation définitive de l'empire
+#### 2. La fragmentation définitive de l'empire
 
 La déposition de Charles en **887** accélère la fragmentation politique de l'espace carolingien.
 
@@ -258,7 +260,7 @@ Plusieurs royaumes indépendants apparaissent ou se consolident :
 
 Cette évolution contribue à la formation des futures structures politiques de l'Europe occidentale.
 
-### 3. Une réputation historique controversée
+#### 3. Une réputation historique controversée
 
 Charles le Gros est traditionnellement présenté comme un souverain faible, incapable de défendre son empire face aux invasions vikings et aux ambitions de ses aristocrates.
 
@@ -274,7 +276,7 @@ Son empire était extrêmement vaste et reposait sur des équilibres politiques 
 
 Il faut également préciser que le surnom « le Gros » n'est pas contemporain de son règne : il apparaît plusieurs siècles après sa mort.
 
-## Conclusion
+### Conclusion
 
 Charles le Gros est un personnage essentiel pour comprendre la fin de l'Empire carolingien.
 

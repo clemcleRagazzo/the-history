@@ -1,3 +1,5 @@
+# Conquête du nouveau continent
+
 En cette fin du XVe siècle, deux royaumes de la péninsule Ibérique nourrissent de grandes ambitions maritimes : l'Espagne et le Portugal. Tous deux convoitent les richesses de l'Orient, notamment les épices et la soie, dont le commerce passe par de nombreux intermédiaires avant d'atteindre l'Europe. Chaque étape augmente leur prix et réduit les bénéfices des marchands européens.
 
 La conquête européenne du Nouveau Monde débute en **1492**, avec l'expédition de [[Christophe Colomb (1451-20 mai 1506)]], navigateur génois convaincu qu'il est possible de rejoindre l'Asie en naviguant vers l'ouest. À cette époque, les Européens recherchent de nouvelles routes commerciales vers l'Orient, notamment pour accéder aux précieuses épices, à la soie et aux autres marchandises asiatiques. Les routes terrestres et maritimes traditionnelles sont coûteuses et complexes, notamment en raison de l'expansion de l'[[Empire Ottoman]]. Parallèlement, les Portugais développent leur propre voie maritime en contournant l'Afrique.
@@ -75,7 +77,7 @@ Le choc microbien constitue ainsi l'une des conséquences les plus meurtrières 
 
 ----
 
-### L'expansion portugaise et la colonisation du Brésil (1494-1750)
+#### L'expansion portugaise et la colonisation du Brésil (1494-1750)
 
 Pendant que les Espagnols explorent les [[Caraïbes]] et s'apprêtent à conquérir les grands empires américains, les Portugais poursuivent leur propre expansion maritime. Leur priorité n'est d'ailleurs pas immédiatement l'Amérique, mais l'Afrique et l'Asie, où ils cherchent à contrôler directement le commerce des épices.
 
@@ -99,7 +101,7 @@ Le traité est toutefois annulé en 1761, avant qu'un nouvel accord, le [[Trait�
 
 ----
 
-# Conquête de l'[[Empire aztèque]]
+## Conquête de l'[[Empire aztèque]]
 
 En 1519, les Espagnols ne se contentent plus d'explorer les îles des Caraïbes. Ils cherchent désormais à pénétrer sur le continent américain, où circulent des récits faisant état de grandes cités et d'immenses richesses.
 
@@ -127,7 +129,7 @@ La conquête de l'Empire aztèque marque une étape décisive dans l'expansion e
 
 ----
 
-# Conquête de l'[[Empire inca]]
+## Conquête de l'[[Empire inca]]
 
 La nouvelle de la conquête de l'[[Empire aztèque]] circule rapidement parmi les conquistadors espagnols. Au sud du continent, un autre empire immense attire leur attention : l'[[Empire inca]], qui s'étend le long de la cordillère des Andes, depuis l'actuelle [[Colombie]] jusqu'au [[Chili]] et à l'[[Argentine]].
 
@@ -153,7 +155,7 @@ L'[[Empire inca]] a perdu son indépendance, même si les populations andines co
 
 ----
 
-### La controverse de Valladolid : les Indiens ont-ils les mêmes droits que les Européens ? (1550-1551)
+#### La controverse de Valladolid : les Indiens ont-ils les mêmes droits que les Européens ? (1550-1551)
 
 À mesure que la colonisation espagnole progresse, les violences commises contre les populations autochtones suscitent des contestations, y compris au sein de l'Église catholique et de la monarchie espagnole. Certains religieux dénoncent les massacres, les conversions forcées et l'exploitation des populations indigènes. Parmi eux, le dominicain [[Bartolomé de Las Casas]] devient l'un des plus fervents défenseurs des Indiens. Il considère que ces populations sont des êtres humains libres, doués de raison, et qu'elles ne peuvent être soumises par la violence au nom de la religion.
 
@@ -169,7 +171,7 @@ Cependant, malgré ces débats, l'exploitation des populations indigènes et la 
 
 ----
 
-# Le début du commerce triangulaire
+## Le début du commerce triangulaire
 
 La conquête des grands empires ouvre une nouvelle phase : celle de l'exploitation économique des territoires américains.
 
@@ -204,7 +206,7 @@ Mais cette répartition ne satisfait personne. Les colons britanniques souhaiten
 
 ----
 
-# La Guerre de Sept Ans
+## La Guerre de Sept Ans
 
 Au milieu du XVIIIe siècle, les tensions entre la [[France]] et la [[Grande-Bretagne]] atteignent leur paroxysme en Amérique du Nord.
 
@@ -226,7 +228,7 @@ Cette décision va provoquer une nouvelle crise, cette fois entre la Grande-Bret
 
 ----
 
-# Indépendance des Etats-Unis
+## Indépendance des Etats-Unis
 
 Après la [[Guerre de Sept Ans (1756-1763)]], le gouvernement britannique impose de nouvelles taxes à ses colonies américaines afin de rembourser ses dettes. Les colons contestent ces prélèvements, estimant qu'ils ne doivent pas être soumis à des décisions fiscales prises par un Parlement dans lequel ils ne sont pas représentés.
 

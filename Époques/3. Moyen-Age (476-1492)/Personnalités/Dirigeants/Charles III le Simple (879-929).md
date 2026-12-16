@@ -1,4 +1,6 @@
-# Informations générales
+# Charles III le Simple (879-929)
+
+## Informations générales
 
 - **Nom complet :** Charles de France, devenu [[Charles III le Simple (879-929)]].
 - **Surnoms :** Charles le Simple, Charles III.
@@ -40,9 +42,9 @@ En **923**, il est capturé par [[Herbert II de Vermandois (vers 884-943)]], qui
 
 Son règne illustre ainsi une période charnière de l'histoire de la Francie occidentale : celle du déclin de l'autorité carolingienne, de la montée en puissance des grandes familles aristocratiques et de la transformation progressive du pouvoir royal.
 
-# Contexte historique
+## Contexte historique
 
-## La fragmentation de l'[[Empire carolingien]]
+### La fragmentation de l'[[Empire carolingien]]
 
 Depuis le règne de [[Charlemagne (vers 742-814)]], les Carolingiens dominent une grande partie de l'Europe occidentale.
 
@@ -62,7 +64,7 @@ Les comtes, les ducs et les marquis disposent de pouvoirs militaires, économiqu
 
 La succession royale devient également un enjeu de compétition entre différentes familles aristocratiques.
 
-## Les invasions vikings
+### Les invasions vikings
 
 À partir de la fin du VIIIe siècle, les populations scandinaves multiplient les expéditions maritimes en Europe occidentale.
 
@@ -78,7 +80,7 @@ Ils doivent régulièrement négocier avec les chefs vikings, leur verser des so
 
 Cette situation favorise l'ascension de certains chefs militaires et de grandes familles aristocratiques.
 
-## La concurrence entre Carolingiens et Robertiens
+### La concurrence entre Carolingiens et Robertiens
 
 À la fin du IXe siècle, deux grandes dynasties se disputent progressivement le pouvoir en Francie occidentale.
 
@@ -93,9 +95,9 @@ Charles III doit donc défendre simultanément ses droits héréditaires et sa c
 
 C'est dans ce contexte qu'il devient roi.
 
-# Biographie
+## Biographie
 
-## 1. Naissance et enfance dans la dynastie carolingienne (879-893)
+### 1. Naissance et enfance dans la dynastie carolingienne (879-893)
 
 Charles de France naît le **17 septembre 879**, quelques mois après la mort de son père, [[Louis II le Bègue (846-879)]], roi des Francs occidentaux.
 
@@ -121,7 +123,7 @@ Les aristocrates ne choisissent pas Charles III le Simple, encore trop jeune, ma
 
 Charles grandit donc en étant privé de la couronne à laquelle son appartenance dynastique lui donne pourtant des prétentions.
 
-## 2. La rivalité avec [[Eudes Ier (vers 852-898)]] et le couronnement de 893 (888-898)
+### 2. La rivalité avec [[Eudes Ier (vers 852-898)]] et le couronnement de 893 (888-898)
 
 Après son accession au trône en **888**, [[Eudes Ier (vers 852-898)]] doit faire face à l'opposition de plusieurs partisans des Carolingiens.
 
@@ -131,7 +133,7 @@ L'un des principaux soutiens de Charles III le Simple est [[Foulques de Reims (v
 
 Ce dernier cherche à restaurer la dynastie carolingienne et considère Charles comme le souverain légitime.
 
-### Le couronnement de 893
+#### Le couronnement de 893
 
 Le **28 janvier 893**, Charles III le Simple est couronné roi à [[Reims]] par l'archevêque [[Foulques de Reims (vers 850-900)]].
 
@@ -145,7 +147,7 @@ Eudes conserve néanmoins une position dominante et parvient à maintenir son au
 
 Les affrontements ne débouchent pas sur une victoire décisive de Charles III le Simple.
 
-### La reconnaissance d'un héritier
+#### La reconnaissance d'un héritier
 
 Progressivement, les deux camps comprennent qu'une coexistence politique est préférable à une guerre civile prolongée.
 
@@ -157,7 +159,7 @@ Cette succession représente une victoire importante pour les Carolingiens.
 
 Elle ne signifie cependant pas que les Robertiens disparaissent de la vie politique. Leur puissance aristocratique demeure considérable et leur soutien reste indispensable au nouveau souverain.
 
-## 3. L'accession au pouvoir et la restauration de l'autorité carolingienne (898-910)
+### 3. L'accession au pouvoir et la restauration de l'autorité carolingienne (898-910)
 
 À la mort d'[[Eudes Ier (vers 852-898)]], Charles devient le principal souverain de la Francie occidentale.
 
@@ -188,7 +190,7 @@ Les Vikings continuent de mener des expéditions sur les territoires francs, not
 
 Charles doit donc trouver une solution durable à cette menace.
 
-## 4. Le problème normand et le traité de Saint-Clair-sur-Epte (911)
+### 4. Le problème normand et le traité de Saint-Clair-sur-Epte (911)
 
 Au début du Xe siècle, les incursions vikings représentent toujours une menace majeure pour la Francie occidentale.
 
@@ -202,7 +204,7 @@ Charles comprend qu'une solution exclusivement militaire risque de ne pas suffir
 
 Il envisage donc de négocier avec Rollon.
 
-### La [[bataille de Chartres (911)]]
+#### La [[bataille de Chartres (911)]]
 
 En **911**, les forces de [[Rollon (vers 860-vers 933)]] menacent plusieurs territoires du nord du royaume.
 
@@ -214,7 +216,7 @@ Les Vikings subissent une défaite devant la ville.
 
 Cette défaite contribue à favoriser l'ouverture de négociations entre Charles et Rollon.
 
-### Le traité de Saint-Clair-sur-Epte (911)
+#### Le traité de Saint-Clair-sur-Epte (911)
 
 En **911**, Charles III le Simple conclut le [[Traité de Saint-Clair-sur-Epte (911)]] avec [[Rollon (vers 846-930)]].
 
@@ -239,7 +241,7 @@ Cette décision permet de stabiliser une région stratégique et favorise progre
 
 La naissance de la [[Normandie]] constitue ainsi l'un des héritages politiques les plus importants du règne de Charles III.
 
-## 5. L'expansion en Lotharingie (911-920)
+### 5. L'expansion en Lotharingie (911-920)
 
 La [[Lotharingie]] constitue un ancien royaume carolingien situé entre la Francie occidentale et la Francie orientale.
 
@@ -253,7 +255,7 @@ La disparition de ce souverain provoque une crise successorale.
 
 Charles profite de cette situation pour étendre son influence sur la [[Lotharingie]].
 
-### La reconnaissance de Charles par les Lotharingiens
+#### La reconnaissance de Charles par les Lotharingiens
 
 Une partie des aristocrates lotharingiens reconnaît Charles comme souverain.
 
@@ -265,7 +267,7 @@ Cependant, cette expansion provoque également des tensions avec les aristocrate
 
 Parmi ses principaux adversaires figure [[Gislebert de Lotharingie (vers 890-939)]], qui cherche à préserver son autonomie et ses propres ambitions politiques.
 
-### Le rapprochement avec [[Henri Ier l'Oiseleur (876-936)]]
+#### Le rapprochement avec [[Henri Ier l'Oiseleur (876-936)]]
 
 La situation diplomatique évolue également en Francie orientale.
 
@@ -281,7 +283,7 @@ Charles III le Simple conserve cependant une autorité contestée en Lotharingie
 
 Les rivalités entre les aristocrates locaux et le pouvoir royal vont progressivement fragiliser sa position.
 
-## 6. Les tensions avec la noblesse et la montée de l'opposition (920-922)
+### 6. Les tensions avec la noblesse et la montée de l'opposition (920-922)
 
 Au début des années 920, Charles III le Simple rencontre des difficultés croissantes avec les grands aristocrates de son royaume.
 
@@ -293,7 +295,7 @@ Charles lui accorde notamment des biens et des fonctions qui auraient pu revenir
 
 Les grands du royaume considèrent progressivement que leurs intérêts sont menacés.
 
-### La révolte de 920
+#### La révolte de 920
 
 En **920**, plusieurs aristocrates se soulèvent contre le roi.
 
@@ -309,7 +311,7 @@ Cependant, la situation reste instable.
 
 Les conflits se poursuivent en Lotharingie et les relations entre le roi et les grands seigneurs se dégradent de nouveau.
 
-### Le déclenchement de la [[révolte de 922]]
+#### Le déclenchement de la [[révolte de 922]]
 
 En **922**, Charles accorde notamment l'abbaye de [[Chelles]] à Haganon.
 
@@ -323,7 +325,7 @@ Les opposants décident alors de mettre en place une nouvelle royauté.
 
 Cette fois, ils choisissent un membre de la famille des Robertiens.
 
-## 7. La proclamation de [[Robert Ier de France (vers 866-923)]] et la guerre civile (922-923)
+### 7. La proclamation de [[Robert Ier de France (vers 866-923)]] et la guerre civile (922-923)
 
 Le **29 juin 922**, [[Robert Ier (vers 866-923)]] est couronné roi à [[Reims]].
 
@@ -341,7 +343,7 @@ Il rassemble ses partisans, notamment en Lotharingie, et prépare une nouvelle c
 
 La situation devient particulièrement dangereuse pour le royaume.
 
-### La [[bataille de Soissons (923)]]
+#### La [[bataille de Soissons (923)]]
 
 En **923**, Charles organise une expédition militaire contre les partisans de Robert.
 
@@ -359,7 +361,7 @@ Les forces de Charles subissent une défaite stratégique et le roi doit battre 
 
 La disparition de Robert ne permet donc pas au souverain carolingien de retrouver son autorité.
 
-### L'élection de [[Raoul de Bourgogne (vers 890-936)]]
+#### L'élection de [[Raoul de Bourgogne (vers 890-936)]]
 
 Après la mort de Robert, ses partisans cherchent rapidement un nouveau souverain.
 
@@ -379,7 +381,7 @@ Il se tourne notamment vers [[Herbert II de Vermandois (vers 884-943)]], dont il
 
 Cette décision va provoquer sa chute définitive.
 
-## 8. La capture et l'emprisonnement de Charles III (923-929)
+### 8. La capture et l'emprisonnement de Charles III (923-929)
 
 Après sa défaite face aux partisans de [[Raoul de Bourgogne (vers 890-936)]], Charles cherche à reconstituer une coalition capable de lui permettre de retrouver son trône.
 
@@ -389,7 +391,7 @@ Cependant, Herbert poursuit ses propres ambitions politiques.
 
 Il entretient des relations avec les différents camps et cherche à tirer profit de l'instabilité pour renforcer son pouvoir territorial.
 
-### La trahison d'[[Herbert II de Vermandois (vers 884-943)]]
+#### La trahison d'[[Herbert II de Vermandois (vers 884-943)]]
 
 En **923**, [[Herbert II de Vermandois (vers 884-943)]] attire Charles III le Simple dans une rencontre au cours de laquelle il le fait prisonnier.
 
@@ -403,7 +405,7 @@ Son épouse, [[Edwige de Wessex (vers 902-après 951)]], parvient à fuir avec l
 
 Elle trouve refuge en Angleterre auprès de son père, [[Édouard l'Ancien (vers 874-924)]], puis bénéficie de la protection de son frère, [[Æthelstan (vers 894-939)]], roi des Anglo-Saxons.
 
-### Un roi prisonnier, mais toujours politiquement important
+#### Un roi prisonnier, mais toujours politiquement important
 
 La capture de Charles III le Simple ne met pas immédiatement fin à son importance politique.
 
@@ -425,7 +427,7 @@ Le roi prisonnier ne dispose plus des moyens nécessaires pour retrouver son tr�
 
 Cette période est particulièrement intéressante pour comprendre la nature du pouvoir monarchique au Xe siècle : même privé de sa liberté, un roi conserve une valeur politique en raison de sa légitimité dynastique.
 
-### La mort en captivité
+#### La mort en captivité
 
 Charles III le Simple demeure prisonnier à [[Péronne]] jusqu'à la fin de sa vie.
 
@@ -443,13 +445,13 @@ L'emprisonnement et la mort de Charles constituent ainsi l'un des épisodes les 
 
 serena.sharepress.it+1
 
-## 9. La famille et les alliances matrimoniales
+### 9. La famille et les alliances matrimoniales
 
 La vie familiale de Charles III le Simple présente également un intérêt politique important.
 
 Ses mariages contribuent à établir des relations avec plusieurs grandes familles aristocratiques et avec le royaume anglo-saxon.
 
-### Son premier mariage avec Frédérune
+#### Son premier mariage avec Frédérune
 
 En **907**, Charles III le Simple épouse [[Frédérune (vers 887-917)]], issue d'une famille aristocratique dont les origines exactes sont discutées.
 
@@ -459,7 +461,7 @@ Le couple a plusieurs filles.
 
 Frédérune meurt en **917**, à 30 ans, laissant Charles III le Simple veuf.
 
-### Son second mariage avec [[Edwige de Wessex (vers 902-après 951)]]
+#### Son second mariage avec [[Edwige de Wessex (vers 902-après 951)]]
 
 En **919**, Charles épouse [[Edwige de Wessex (vers 902-après 951)]], fille d'[[Édouard l'Ancien (vers 874-924)]], roi des Anglo-Saxons.
 
@@ -471,7 +473,7 @@ Lorsque Charles est capturé en **923**, Edwige quitte la Francie occidentale av
 
 Cette situation explique le surnom d'« Outremer » donné ultérieurement à [[Louis IV d'Outremer (920-954)]], qui grandit pendant plusieurs années hors de son royaume paternel.
 
-## 10. La succession et le retour des Carolingiens (929-936)
+### 10. La succession et le retour des Carolingiens (929-936)
 
 À la mort de Charles III, [[Raoul de Bourgogne (vers 890-936)]] conserve la couronne.
 
@@ -483,7 +485,7 @@ Le jeune [[Louis IV d'Outremer (920-954)]] ne possède pas encore les moyens mil
 
 Il grandit en Angleterre sous la protection de la famille royale anglo-saxonne.
 
-### La mort de [[Raoul de Bourgogne (vers 890-936)]]
+#### La mort de [[Raoul de Bourgogne (vers 890-936)]]
 
 Le **15 janvier 936**, [[Raoul de Bourgogne (vers 890-936)]] meurt sans héritier masculin.
 
@@ -495,7 +497,7 @@ Plusieurs grands aristocrates souhaitent alors trouver un souverain capable de r
 
 Il soutient finalement le retour du fils de Charles III.
 
-### Le retour de Louis IV d'Outremer
+#### Le retour de Louis IV d'Outremer
 
 En **936**, [[Louis IV d'Outremer (920-954)]] revient d'Angleterre avec le soutien de plusieurs aristocrates.
 
@@ -507,13 +509,13 @@ Cependant, Louis IV doit rapidement faire face aux mêmes difficultés que son p
 
 Son règne s'inscrit donc dans la continuité des tensions politiques qui avaient provoqué la chute de Charles III.
 
-# Héritage historique
+## Héritage historique
 
 Charles III le Simple occupe une place importante dans l'histoire de la Francie occidentale.
 
 Son règne est marqué par deux évolutions contradictoires : d'un côté, il parvient à restaurer temporairement l'autorité carolingienne et à stabiliser plusieurs territoires ; de l'autre, il ne réussit pas à empêcher les grandes familles aristocratiques de s'émanciper progressivement du pouvoir royal.
 
-## 1. La naissance de la [[Normandie]]
+### 1. La naissance de la [[Normandie]]
 
 Son héritage territorial le plus durable est probablement le [[Traité de Saint-Clair-sur-Epte (911)]].
 
@@ -528,7 +530,7 @@ Cette décision entraîne plusieurs transformations :
 
 La [[Normandie]] deviendra par la suite l'un des territoires les plus importants de l'Europe médiévale.
 
-## 2. Le maintien de la dynastie carolingienne
+### 2. Le maintien de la dynastie carolingienne
 
 Charles III est l'un des derniers souverains carolingiens à avoir exercé une autorité relativement étendue sur la Francie occidentale.
 
@@ -536,7 +538,7 @@ Malgré son emprisonnement, sa dynastie conserve une légitimité politique suff
 
 Cette restauration démontre que la légitimité dynastique carolingienne demeure importante, même après plusieurs décennies de rivalités avec les Robertiens.
 
-## 3. L'affirmation des grandes familles aristocratiques
+### 3. L'affirmation des grandes familles aristocratiques
 
 La chute de Charles III le Simple illustre également la transformation des rapports de force entre le souverain et les aristocrates.
 
@@ -548,7 +550,7 @@ Les événements de **922-923** démontrent ainsi que la couronne ne dépend plu
 
 La capacité à obtenir le soutien des grands du royaume devient un élément déterminant de l'accession au pouvoir.
 
-## 4. L'importance de la Lotharingie
+### 4. L'importance de la Lotharingie
 
 L'expansion de Charles III le Simple en [[Lotharingie]] constitue une tentative importante de restauration de l'ancien espace politique carolingien.
 
@@ -558,7 +560,7 @@ Cependant, cette intégration demeure fragile et ne survit pas durablement à sa
 
 La Lotharingie reste un territoire disputé entre les puissances de Francie occidentale et de Francie orientale.
 
-## 5. La signification du surnom « le Simple »
+### 5. La signification du surnom « le Simple »
 
 Le surnom de « Simple » ne doit pas être interprété avec son sens français contemporain.
 
@@ -570,7 +572,7 @@ Ce surnom a néanmoins contribué à façonner une image historiographique parfo
 
 Son règne révèle pourtant une réelle capacité à négocier avec ses adversaires, à exploiter les rivalités régionales et à construire des alliances politiques.
 
-# Conclusion
+## Conclusion
 
 Charles III le Simple est un souverain dont le règne illustre les difficultés de la monarchie carolingienne à la fin du IXe siècle et au début du Xe siècle.
 

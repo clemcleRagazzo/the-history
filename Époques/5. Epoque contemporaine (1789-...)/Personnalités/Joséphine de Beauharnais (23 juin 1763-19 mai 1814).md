@@ -1,4 +1,9 @@
-# Informations générales
+# Joséphine de Beauharnais (23 juin 1763-19 mai 1814)
+
+![[assets/Jacques-Louis_David,_The_Coronation_of_Napoleon_edit.jpg|700]]
+*Le Sacre de Napoléon, avec le couronnement de Joséphine, J.-L. David*
+
+## Informations générales
 
 - **Nom complet :** Marie Josèphe Rose Tascher de La Pagerie
 - **Nom d'usage :** Joséphine de Beauharnais
@@ -26,9 +31,9 @@ Joséphine naît dans une famille de propriétaires terriens de la Martinique, �
 
 Son existence traverse plusieurs périodes politiques majeures : la monarchie de l'Ancien Régime, la [[Révolution française (1789-1793)]], le [[Directoire]], le [[Consulat]] et le [[Premier Empire]]. Elle devient l'épouse de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] avant son accession au pouvoir impérial, puis la première impératrice des Français.
 
-# Biographie
+## Biographie
 
-## 1. Jeunesse et enfance en [[Martinique]] (1763-1779)
+### 1. Jeunesse et enfance en [[Martinique]] (1763-1779)
 
 Joséphine de Beauharnais naît le **23 juin 1763** aux Trois-Îlets, en [[Martinique]], alors colonie française. Elle grandit sur la propriété familiale de La Pagerie, une exploitation agricole consacrée notamment à la production de sucre.
 
@@ -40,7 +45,7 @@ Elle grandit dans une société coloniale esclavagiste. Sa famille possède des 
 
 À seize ans, elle quitte la [[Martinique]] pour rejoindre la [[France]]. Sa famille a organisé son mariage avec un jeune aristocrate, [[Alexandre de Beauharnais]].
 
-## 2. Premier mariage et naissance de ses enfants (1779-1788)
+### 2. Premier mariage et naissance de ses enfants (1779-1788)
 
 Le **13 décembre 1779**, Joséphine épouse [[Alexandre de Beauharnais]] à Noisy-le-Grand.
 
@@ -59,7 +64,7 @@ Joséphine de Beauharnais profite de cette période pour développer ses relatio
 
 En 1788, confrontée à des difficultés financières, elle retourne en Martinique avec sa fille Hortense.
 
-## 3. La Révolution française et l'emprisonnement (1789-1794)
+### 3. La Révolution française et l'emprisonnement (1789-1794)
 
 La [[Révolution française (1789-1793)]] bouleverse profondément la vie de Joséphine.
 
@@ -81,7 +86,7 @@ Elle est libérée le **6 août 1794**, après environ trois mois de détention.
 
 Veuve et mère de deux enfants, elle se retrouve dans une situation financière difficile. Elle parvient néanmoins à retrouver progressivement une place dans la société parisienne.
 
-## 4. La rencontre avec Napoléon et le mariage (1795-1796)
+### 4. La rencontre avec Napoléon et le mariage (1795-1796)
 
 Après sa libération, Joséphine fréquente les cercles mondains du [[Directoire]], où se retrouvent plusieurs personnalités influentes de la nouvelle société française.
 
@@ -107,7 +112,7 @@ Les tensions conjugales s'aggravent lorsque [[Napoléon Bonaparte (15 août 1769
 
 En **1799**, à son retour d'[[Égypte]], il envisage sérieusement de se séparer d'elle. Joséphine de Beauharnais parvient finalement à préserver leur mariage.
 
-## 5. Le Consulat et l'influence politique (1799-1804)
+### 5. Le Consulat et l'influence politique (1799-1804)
 
 Le [[coup d'État du 18 Brumaire]] permet à Napoléon de prendre le pouvoir le 9 novembre 1799.
 
@@ -134,7 +139,7 @@ Son influence est essentiellement sociale et relationnelle : elle contribue à d
 
 En 1804, lorsque [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] devient empereur, Joséphine de Beauharnais accède à son tour au rang impérial.
 
-## 6. Le sacre et le divorce (1804-1809)
+### 6. Le sacre et le divorce (1804-1809)
 
 Le **2 décembre 1804**, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)]] est sacré empereur des Français dans la cathédrale Notre-Dame de Paris.
 
@@ -160,7 +165,7 @@ Leur séparation est douloureuse pour les deux époux. [[Napoléon Bonaparte (15
 
 Joséphine de Beauharnais se retire alors principalement à Malmaison.
 
-## 7. La vie après Napoléon et la mort (1809-1814)
+### 7. La vie après Napoléon et la mort (1809-1814)
 
 Après son divorce, Joséphine de Beauharnais conserve une position privilégiée malgré la fin de son rôle d'impératrice auprès de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]].
 
@@ -182,7 +187,7 @@ Le **29 mai 1814**, Joséphine meurt au château de Malmaison, à l'âge de 50 a
 
 [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]], alors exilé sur l'île d'Elbe, apprend sa mort. Il conservera jusqu'à la fin de sa vie un souvenir important de leur relation.
 
-## 8. Héritage historique
+### 8. Héritage historique
 
 Joséphine occupe une place particulière dans l'histoire du [[Premier Empire]].
 

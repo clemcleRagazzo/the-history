@@ -1,4 +1,6 @@
-# Présentation
+# Traité de Saragosse
+
+## Présentation
 
 - **Date de signature :** 22 avril 1529
 - **Lieu :** Saragosse, royaume d'Aragon
@@ -6,7 +8,7 @@
 - **Nature :** traité diplomatique et contrat de cession de droits
 - **Enjeu principal :** régler le conflit entre l'Espagne et le Portugal concernant la possession des [[Îles Moluques]] et le commerce des épices en Asie.
 
-# Résumé — En bref
+## Résumé — En bref
 
 Au début du XVIe siècle, l'Espagne et le Portugal cherchent à contrôler les routes maritimes et les richesses commerciales du monde. Les deux royaumes revendiquent notamment les [[Îles Moluques]], un archipel d'Asie du Sud-Est particulièrement important pour la production du [[Clou de girofle]].
 
@@ -18,7 +20,7 @@ Le traité prévoit également une possibilité de récupérer les droits cédé
 
 Encyclopaedia of Portuguese Expansion+1
 
-# Contexte historique
+## Contexte historique
 
 À la fin du XVe siècle, les royaumes ibériques développent leurs explorations maritimes pour accéder directement aux richesses d'Asie, notamment aux épices.
 
@@ -32,7 +34,7 @@ L'arrivée des Espagnols dans la région rend le conflit avec le Portugal partic
 
 Encyclopaedia of Portuguese Expansion+1
 
-# Déroulement du traité
+## Déroulement du traité
 
 1. **22 avril 1529 :** signature du traité à Saragosse.
     
@@ -49,21 +51,21 @@ Le traité prévoit aussi que le Portugal ne construise pas de nouvelles fortere
 
 Encyclopaedia of Portuguese Expansion+1
 
-## **Conséquences**
+### **Conséquences**
 
-### **À court terme**
+#### **À court terme**
 
 - Le Portugal consolide sa domination commerciale sur les Moluques.
 - L'Espagne abandonne ses prétentions directes sur l'archipel.
 - Les tensions entre les deux couronnes diminuent.
 
-### **À long terme**
+#### **À long terme**
 
 - Le Portugal conserve une position dominante dans le commerce des épices de la région.
 - Les revendications espagnoles sur les Philippines créent de nouvelles tensions : les Portugais considèrent que ces îles relèvent de leur zone de démarcation.
 - La question territoriale ne disparaît pas immédiatement. En 1750, un nouveau traité entre l'Espagne et le Portugal annule notamment les anciennes lignes de démarcation et confirme la possession espagnole des Philippines.
 
-## **Importance historique**
+### **Importance historique**
 
 Le traité de Saragosse montre que les grandes explorations ne sont pas seulement des aventures maritimes : elles sont aussi des entreprises économiques et diplomatiques.
 

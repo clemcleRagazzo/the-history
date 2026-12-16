@@ -1,3 +1,5 @@
+# Serment du jeu de paume (17 juin 1789)
+
 ## Le contexte
 
 Le 17 juin 1789, face au blocage des États généraux et au désaccord sur le mode de scrutin, les députés du [[Tiers état]], rejoints par une partie du [[Clergé]], prennent une décision historique : ils se proclament **Assemblée nationale**.

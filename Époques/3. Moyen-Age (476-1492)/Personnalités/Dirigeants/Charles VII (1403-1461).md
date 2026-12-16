@@ -1,4 +1,6 @@
-# Informations générales
+# Charles VII (1403-1461)
+
+## Informations générales
 
 - **Nom complet :** Charles de France, devenu [[Charles VII (1403-1461)]]
 - **Surnoms :** Charles le Victorieux, Charles le Bien-Servi, le Roi de Bourges.
@@ -17,9 +19,9 @@
     - Souverain ayant conduit la reconquête du royaume pendant la [[Guerre de Cent Ans (1337-1453)]].
 - **Père :** [[Charles VI (1368-1422)|Charles VI de France]] (1368-1422), roi de France.
 - **Mère :** [[Isabeau de Bavière (1370-1435)]] (1370-1435), reine de France.
-- **Épouse :** [[Marie d'Anjou (1404-1463)]] (1404-1463), mariée en **1422**.
+- **Épouse :** [[Marie d'Anjou (1404-1463)]], mariée en **1422**.
 - **Maîtresse principale :** [[Agnès Sorel (1422-1450)]] (vers 1422-1450), favorite du roi à partir des années 1440.
-- **Enfants :** Charles VII et Marie d'Anjou ont eu quatorze enfants, dont plusieurs sont morts en bas âge. Parmi les plus importants :
+- **Enfants :** Charles VII et [[Marie d'Anjou (1404-1463)]] ont eu quatorze enfants, dont plusieurs sont morts en bas âge. Parmi les plus importants :
     - [[Louis XI (1423-1483)]], futur roi de France.
     - [[Jean de France (1426-1426)]].
     - [[Radegonde de France (1428-1445)]].
@@ -35,9 +37,9 @@ Lorsque Charles VII devient roi en **1422**, une grande partie du territoire fra
 
 Son règne va pourtant profondément transformer la monarchie française. Grâce à l'intervention de [[Jeanne d'Arc (vers 1412-1431)]], à la réconciliation avec le duc de Bourgogne et à d'importantes réformes militaires et administratives, Charles VII parvient progressivement à reprendre le contrôle du territoire. À sa mort, en **1461**, les Anglais ne conservent plus que [[Calais]] sur le continent français.
 
-# Contexte historique
+## Contexte historique
 
-## La crise de la monarchie française
+### La crise de la monarchie française
 
 À la fin du XIVe siècle et au début du XVe siècle, le [[Royaume de France]] traverse une période particulièrement difficile.
 
@@ -50,7 +52,7 @@ La [[Guerre de Cent Ans (1337-1453)]] oppose depuis **1337** les royaumes de Fra
 
 En **1407**, l'assassinat de [[Louis Ier d'Orléans (1372-1407)]] sur ordre du duc [[Jean Ier de Bourgogne (1371-1419)]], dit Jean sans Peur, déclenche une guerre civile particulièrement violente.
 
-## La crise dynastique et le traité de Troyes
+### La crise dynastique et le traité de Troyes
 
 Le roi [[Charles VI (1368-1422)]] souffre de troubles mentaux récurrents qui l'empêchent régulièrement d'exercer pleinement ses fonctions. Son incapacité à gouverner favorise les luttes d'influence autour de la couronne.
 
@@ -60,7 +62,7 @@ En **1420**, le [[Traité de Troyes (1420)]] organise une succession extrêmemen
 
 Cette décision constitue une menace directe pour les prétentions de Charles au trône.
 
-## Une France divisée et occupée
+### Une France divisée et occupée
 
 Au début des années 1420, le territoire français est profondément morcelé.
 
@@ -73,9 +75,9 @@ La monarchie française ne dispose pas encore d'une armée permanente suffisamme
 
 C'est dans ce contexte que Charles VII doit construire progressivement les moyens politiques, militaires et économiques de reconquérir son royaume.
 
-# Biographie
+## Biographie
 
-## 1. Naissance et jeunesse à la cour de France (1403-1417)
+### 1. Naissance et jeunesse à la cour de France (1403-1417)
 
 Charles de France naît le **22 février 1403** à [[Paris]]. Il est le quatrième fils du roi [[Charles VI (1368-1422)]] et de la reine [[Isabeau de Bavière (1370-1435)]].
 
@@ -93,7 +95,7 @@ Charles grandit donc dans un environnement marqué par l'instabilité politique 
 
 Il devient alors l'héritier direct de la couronne française, dans une période où le pouvoir royal est particulièrement affaibli.
 
-## 2. La guerre civile et l'exclusion de la succession (1418-1422)
+### 2. La guerre civile et l'exclusion de la succession (1418-1422)
 
 La situation politique se détériore fortement en **1418**.
 
@@ -134,7 +136,7 @@ De son côté, Charles se considère comme le souverain légitime du royaume de 
 
 Il devient ainsi le principal adversaire de la double monarchie anglo-française.
 
-## 3. L'accession au trône et les premières difficultés militaires (1422-1428)
+### 3. L'accession au trône et les premières difficultés militaires (1422-1428)
 
 À la mort de son père, Charles devient roi de France sous le nom de [[Charles VII (1403-1461)]].
 
@@ -171,7 +173,7 @@ La chute de cette place pourrait leur permettre de franchir la Loire et de progr
 
 La situation du roi devient alors extrêmement préoccupante.
 
-## 4. Jeanne d'Arc et le rétablissement de la légitimité royale (1429-1431)
+### 4. Jeanne d'Arc et le rétablissement de la légitimité royale (1429-1431)
 
 L'année **1429** constitue un tournant majeur dans le règne de Charles VII.
 
@@ -181,7 +183,7 @@ Alors que la situation militaire semble désespérée, une jeune femme originair
 
 Il s'agit de [[Jeanne d'Arc (vers 1412-1431)]].
 
-### La rencontre de Chinon
+#### La rencontre de Chinon
 
 [[Jeanne d'Arc (vers 1412-1431)]] parvient à obtenir une audience auprès de Charles VII au château de [[Chinon]], au début de l'année **1429**.
 
@@ -193,7 +195,7 @@ Le souverain se trouve face à une situation délicate. Il doit déterminer si c
 
 Charles VII finit par lui accorder sa confiance et autorise son intégration à l'expédition destinée à secourir [[Orléans]].
 
-### La délivrance d'Orléans
+#### La délivrance d'Orléans
 
 En **avril 1429**, [[Jeanne d'Arc (vers 1412-1431)]] rejoint les forces françaises devant [[Orléans]].
 
@@ -209,7 +211,7 @@ Le **18 juin 1429**, les Français remportent la [[Bataille de Patay (18 juin 14
 
 Cette succession de victoires permet d'envisager la marche vers [[Reims]], où les rois de France sont traditionnellement sacrés.
 
-### Le sacre de Reims
+#### Le sacre de Reims
 
 Le **17 juillet 1429**, Charles VII est sacré roi de France dans la [[Cathédrale de Reims]].
 
@@ -223,7 +225,7 @@ La cérémonie permet également de renforcer l'image du roi auprès de ses suje
 
 Jeanne d'Arc a donc contribué à transformer une cause politique et militaire fragilisée en une véritable entreprise de reconquête légitimée par le sacre.
 
-### L'échec devant Paris et la capture de Jeanne d'Arc
+#### L'échec devant Paris et la capture de Jeanne d'Arc
 
 Après le sacre, Jeanne souhaite poursuivre les opérations militaires et reprendre rapidement [[Paris]] face aux Anglais.
 
@@ -247,7 +249,7 @@ En **1450**, après la reconquête de la Normandie, Charles VII ordonnera une en
 
 L'intervention de Jeanne d'Arc demeure l'un des événements les plus importants du règne de Charles VII : elle contribue à restaurer la légitimité du roi et à redonner confiance aux forces françaises.
 
-## 5. La réconciliation avec la Bourgogne et la reconquête politique (1432-1437)
+### 5. La réconciliation avec la Bourgogne et la reconquête politique (1432-1437)
 
 Après le sacre de Reims, Charles VII comprend que les victoires militaires ne suffiront pas à reconquérir durablement le royaume.
 
@@ -255,7 +257,7 @@ La division entre les Français constitue l'un des principaux avantages des Angl
 
 Il doit donc parvenir à réconcilier les deux grandes branches de la noblesse française.
 
-### La fin de l'influence de [[Georges Ier de La Trémoille (1382-1446)]]
+#### La fin de l'influence de [[Georges Ier de La Trémoille (1382-1446)]]
 
 Au début des années 1430, [[Georges Ier de La Trémoille (1382-1446)]] exerce encore une influence importante sur Charles VII.
 
@@ -267,7 +269,7 @@ En **1433**, [[Georges Ier de La Trémoille (1382-1446)]] est écarté du pouvoi
 
 Cette évolution permet à [[Arthur III de Bretagne|Arthur de Richemont]] de retrouver une influence déterminante dans la conduite des affaires militaires.
 
-### Le [[Traité d'Arras (1435)]]
+#### Le [[Traité d'Arras (1435)]]
 
 Le **21 septembre 1435**, le [[Traité d'Arras (1435)]] est signé entre les représentants de Charles VII et le duc [[Philippe III de Bourgogne (1396-1467)]], sous le nom de [[Philippe III de Bourgogne (1396-1467)|Philippe Le Bon]].
 
@@ -281,7 +283,7 @@ Cette réconciliation représente une victoire diplomatique considérable pour C
 
 Les Anglais perdent un allié essentiel et se retrouvent progressivement isolés sur le territoire français.
 
-### La reconquête de Paris
+#### La reconquête de Paris
 
 Après le rapprochement avec la Bourgogne, les forces royales peuvent reprendre l'offensive.
 
@@ -295,7 +297,7 @@ En **1437**, il effectue son entrée solennelle dans Paris.
 
 La monarchie retrouve progressivement une administration plus stable et une capacité d'action sur une partie beaucoup plus importante du territoire.
 
-## 6. La réorganisation du royaume et les réformes politiques (1438-1440)
+### 6. La réorganisation du royaume et les réformes politiques (1438-1440)
 
 Après les succès diplomatiques et militaires des années précédentes, Charles VII entreprend de renforcer les structures de l'État.
 
@@ -303,7 +305,7 @@ Il ne souhaite plus dépendre uniquement des alliances féodales et des armées 
 
 Son objectif est de rendre la monarchie capable de financer durablement ses institutions et de maintenir l'ordre sur l'ensemble du territoire.
 
-### La Pragmatique Sanction de Bourges (1438)
+#### La Pragmatique Sanction de Bourges (1438)
 
 Le **7 juillet 1438**, Charles VII promulgue la [[Pragmatique Sanction de Bourges (1438)]].
 
@@ -320,7 +322,7 @@ Cette politique contribue à développer les bases du [[gallicanisme]], doctrine
 
 Elle permet également à Charles VII de renforcer son influence sur les institutions religieuses.
 
-### La [[Praguerie (1440)]]
+#### La [[Praguerie (1440)]]
 
 La consolidation du pouvoir royal provoque cependant des résistances au sein de la noblesse.
 
@@ -336,7 +338,7 @@ Le dauphin Louis est finalement pardonné, mais ses relations avec son père res
 
 La Praguerie démontre que le renforcement de la monarchie ne fait pas disparaître les rivalités aristocratiques. Elle montre également que Charles VII est désormais suffisamment puissant pour résister à une coalition de grands seigneurs.
 
-## 7. Les réformes militaires et la création d'une armée permanente (1439-1448)
+### 7. Les réformes militaires et la création d'une armée permanente (1439-1448)
 
 L'une des transformations les plus importantes du règne de Charles VII concerne l'organisation militaire.
 
@@ -354,7 +356,7 @@ Les ravages causés par les bandes de mercenaires, parfois appelées les [[Écor
 
 Charles VII cherche donc à établir une organisation militaire plus stable et directement contrôlée par la monarchie.
 
-### L'ordonnance de 1439 et la réforme fiscale
+#### L'ordonnance de 1439 et la réforme fiscale
 
 En **1439**, Charles VII fait adopter une ordonnance importante concernant l'organisation de l'armée et le maintien de l'ordre.
 
@@ -368,7 +370,7 @@ En disposant de recettes fiscales plus régulières, le roi peut financer une ar
 
 Cette réforme constitue une étape majeure dans la construction de l'État monarchique.
 
-### **La création des compagnies d'ordonnance (1445)**
+#### **La création des compagnies d'ordonnance (1445)**
 
 Le **26 mai 1445**, Charles VII promulgue la [[Grande Ordonnance de Louppy-le-Château (1445)]], qui organise les premières [[Compagnies d'ordonnance]].
 
@@ -392,7 +394,7 @@ Cette réforme contribue à réduire les pillages et à renforcer la discipline 
 
 Elle constitue l'une des premières étapes de la constitution d'une armée permanente en France.
 
-### La création des francs-archers (1448)
+#### La création des francs-archers (1448)
 
 En **1448**, Charles VII poursuit la réorganisation militaire en créant les [[Francs-archers]].
 
@@ -402,7 +404,7 @@ Ces hommes bénéficient d'exemptions fiscales en échange de leur obligation mi
 
 Le système permet à la monarchie de disposer d'une réserve de soldats mobilisables sans devoir entretenir en permanence l'ensemble des effectifs.
 
-### Le développement de l'artillerie royale
+#### Le développement de l'artillerie royale
 
 Charles VII soutient également le développement de l'artillerie.
 
@@ -416,7 +418,7 @@ Ces transformations permettent à Charles VII de disposer d'une armée plus stru
 
 Elles contribueront directement aux victoires françaises de la fin de la [[Guerre de Cent Ans (1337-1453)]].
 
-## 8. La reprise économique et le rôle de Jacques Cœur (1440-1453)
+### 8. La reprise économique et le rôle de Jacques Cœur (1440-1453)
 
 La reconstruction du royaume ne repose pas uniquement sur les réformes militaires.
 
@@ -424,7 +426,7 @@ Après plusieurs décennies de guerre, de pillages et de destructions, la France
 
 Charles VII cherche à restaurer les circuits commerciaux, à sécuriser les routes et à améliorer les ressources financières de la monarchie.
 
-### Jacques Cœur, financier du royaume
+#### Jacques Cœur, financier du royaume
 
 L'un des personnages les plus importants de cette période est [[Jacques Cœur (vers 1395-1456)]].
 
@@ -445,7 +447,7 @@ Sa fortune repose notamment sur :
 
 Il participe ainsi au redressement économique du royaume et à la consolidation financière de la monarchie.
 
-### **La chute de Jacques Cœur (1451-1453)**
+#### **La chute de Jacques Cœur (1451-1453)**
 
 La puissance économique de Jacques Cœur suscite cependant de nombreuses jalousies à la cour.
 
@@ -461,7 +463,7 @@ Sa chute illustre les tensions entre la monarchie, les milieux financiers et les
 
 Elle ne remet cependant pas en cause les transformations économiques et administratives engagées sous Charles VII.
 
-## 9. La reconquête de la Normandie et de la Guyenne (1449-1453)
+### 9. La reconquête de la Normandie et de la Guyenne (1449-1453)
 
 À partir de **1444**, les rapports de force évoluent favorablement pour Charles VII.
 
@@ -471,7 +473,7 @@ Cette période de répit offre au roi l'occasion de renforcer son armée, de ré
 
 Les Anglais connaissent également des difficultés politiques et financières. Leur position en France devient de plus en plus fragile.
 
-### La reconquête de la Normandie (1449-1450)
+#### La reconquête de la Normandie (1449-1450)
 
 En **1449**, les troupes françaises reprennent l'offensive en [[Normandie]].
 
@@ -489,7 +491,7 @@ La région est ainsi presque entièrement reconquise par Charles VII.
 
 Cette victoire permet à la monarchie de récupérer un territoire particulièrement riche et stratégiquement important.
 
-### La reconquête de la Guyenne
+#### La reconquête de la Guyenne
 
 Après la Normandie, Charles VII tourne son attention vers le sud-ouest.
 
@@ -511,7 +513,7 @@ Elles parviennent à reprendre Bordeaux et à rétablir temporairement leur pré
 
 Charles VII organise alors une nouvelle campagne militaire.
 
-### La [[bataille de Castillon (1453)]]
+#### La [[bataille de Castillon (1453)]]
 
 Le **17 juillet 1453**, les Français affrontent les forces anglaises lors de la [[Bataille de Castillon (17 juillet 1453)]].
 
@@ -533,7 +535,7 @@ L'Angleterre ne conserve finalement que [[Calais]] comme possession continentale
 
 La monarchie française sort considérablement renforcée de ce conflit.
 
-## 10. Les dernières années du règne et les tensions avec le dauphin Louis (1453-1461)
+### 10. Les dernières années du règne et les tensions avec le dauphin Louis (1453-1461)
 
 Après la victoire de Castillon, Charles VII peut consacrer davantage de temps à la consolidation de son royaume.
 
@@ -541,7 +543,7 @@ La fin de la [[Guerre de Cent Ans (1337-1453)]] lui permet de renforcer l'admini
 
 Cependant, une nouvelle difficulté apparaît au sein même de sa famille : ses relations avec son fils aîné, le dauphin [[Louis XI (1423-1483)]].
 
-### Les relations conflictuelles avec [[Louis XI]]
+#### Les relations conflictuelles avec [[Louis XI]]
 
 Depuis la [[Praguerie (1440)]], les relations entre Charles VII et son fils sont particulièrement mauvaises.
 
@@ -557,7 +559,7 @@ Charles VII considère cette décision comme une véritable opposition à son au
 
 Le dauphin demeure alors en Bourgogne jusqu'à la mort de son père.
 
-### Agnès Sorel et la vie privée du roi
+#### Agnès Sorel et la vie privée du roi
 
 La vie privée de Charles VII est également marquée par sa relation avec [[Agnès Sorel (1422-1450)]].
 
@@ -573,7 +575,7 @@ Les circonstances de sa mort ont longtemps suscité des interrogations. Des accu
 
 Sa disparition constitue un événement personnel important pour Charles VII.
 
-### La consolidation de la monarchie
+#### La consolidation de la monarchie
 
 Durant les dernières années de son règne, Charles VII poursuit le renforcement de l'autorité royale.
 
@@ -585,7 +587,7 @@ Le souverain cherche à préserver les acquis de ses réformes et à assurer la 
 
 Cependant, la rupture familiale avec le dauphin laisse présager une succession difficile.
 
-## 11. La mort de Charles VII et la succession de Louis XI (1461)
+### 11. La mort de Charles VII et la succession de Louis XI (1461)
 
 Au début de l'année **1461**, Charles VII est âgé de 57 ans et règne depuis près de quatre décennies.
 
@@ -599,7 +601,7 @@ La cause exacte de sa mort demeure discutée. Les récits historiques évoquent 
 
 Son fils aîné lui succède immédiatement sous le nom de [[Louis XI (1423-1483)]].
 
-### L'avènement de [[Louis XI]]
+#### L'avènement de [[Louis XI]]
 
 Le nouveau roi hérite d'un royaume profondément différent de celui que Charles VII avait reçu en **1422**.
 
@@ -609,7 +611,7 @@ Louis XI poursuit le renforcement de la monarchie, mais adopte une politique per
 
 La succession de Charles VII marque donc une nouvelle étape dans la construction de l'État monarchique français.
 
-# Héritage historique
+## Héritage historique
 
 Charles VII occupe une place essentielle dans l'histoire de la monarchie française.
 
@@ -617,7 +619,7 @@ Lorsqu'il devient roi en **1422**, il hérite d'un royaume profondément divisé
 
 À sa mort en **1461**, la situation a radicalement changé.
 
-## 1. Le vainqueur de la guerre de Cent Ans
+### 1. Le vainqueur de la guerre de Cent Ans
 
 Son héritage le plus important demeure la reconquête du royaume pendant la [[Guerre de Cent Ans (1337-1453)]].
 
@@ -633,7 +635,7 @@ Les principales étapes de cette reconquête sont :
 
 La France retrouve ainsi une grande partie des territoires perdus pendant le conflit.
 
-## **2. Le renforcement de l'État royal**
+### **2. Le renforcement de l'État royal**
 
 Charles VII transforme profondément les institutions de la monarchie.
 
@@ -649,7 +651,7 @@ La création des [[Compagnies d'ordonnance]] en **1445** constitue particulière
 
 Ces transformations contribuent à faire évoluer la monarchie médiévale vers un État plus centralisé, disposant de moyens militaires et financiers permanents.
 
-## 3. Le développement du [[gallicanisme]]
+### 3. Le développement du [[gallicanisme]]
 
 La [[Pragmatique Sanction de Bourges (1438)]] représente également une étape importante dans les relations entre la monarchie française et la papauté.
 
@@ -657,7 +659,7 @@ Elle renforce l'autonomie de l'Église de France et permet au roi d'exercer une 
 
 Cette politique contribue au développement du [[gallicanisme]], qui constituera un élément important de la pensée politique et religieuse française pendant plusieurs siècles.
 
-## 4. La place de Jeanne d'Arc dans son règne
+### 4. La place de Jeanne d'Arc dans son règne
 
 La relation entre Charles VII et [[Jeanne d'Arc (vers 1412-1431)]] demeure l'un des aspects les plus célèbres de son histoire.
 
@@ -669,7 +671,7 @@ Cependant, son abandon après sa capture en **1430** reste un élément controve
 
 Charles VII fait finalement réexaminer son procès après la reconquête de la Normandie. En **1456**, la condamnation de Jeanne est annulée par un tribunal ecclésiastique.
 
-## 5. Une monarchie transformée
+### 5. Une monarchie transformée
 
 Charles VII ne se contente pas de reconquérir les territoires perdus.
 
@@ -681,7 +683,7 @@ Son fils [[Louis XI (1423-1483)]] héritera de ces institutions et poursuivra le
 
 La monarchie française entre ainsi dans une nouvelle phase de son histoire, caractérisée par une centralisation croissante du pouvoir.
 
-## Conclusion
+### Conclusion
 
 Charles VII est parfois éclipsé dans la mémoire collective par la figure de [[Jeanne d'Arc (vers 1412-1431)]], dont l'intervention en **1429** a profondément marqué son règne.
 

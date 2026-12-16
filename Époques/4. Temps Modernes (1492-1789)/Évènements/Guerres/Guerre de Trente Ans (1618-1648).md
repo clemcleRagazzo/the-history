@@ -1,3 +1,5 @@
+# Guerre de Trente Ans (1618-1648)
+
 La guerre de Trente Ans, qui se déroule de **1618 à 1648**, est un conflit majeur opposant plusieurs puissances européennes, principalement au sein du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]]. Initialement déclenchée par des tensions religieuses entre catholiques et protestants, elle devient progressivement une guerre politique et territoriale impliquant les grandes monarchies européennes.
 
 Le conflit oppose notamment les Habsbourg d'Autriche et leurs alliés catholiques aux princes protestants du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]], soutenus successivement par le [[Danemark]] et la [[Suède]], puis par la [[France]]. Malgré son appartenance au camp catholique, la [[France]] intervient contre les Habsbourg afin de limiter leur puissance en Europe.
@@ -6,7 +8,7 @@ La guerre se caractérise par une succession de campagnes militaires, de changem
 
 Elle s'achève par les **traités de Westphalie**, signés le **24 octobre 1648**, qui mettent fin aux principaux affrontements et réorganisent durablement l'équilibre politique et religieux de l'Europe.
 
-# Informations générales
+## Informations générales
 
 - **Nom complet :** Guerre de Trente Ans
 - **Période :** **1618-1648**
@@ -18,7 +20,7 @@ Elle s'achève par les **traités de Westphalie**, signés le **24 octobre 1648*
 - **Issue générale :** Échec des ambitions hégémoniques des Habsbourg et victoire stratégique de leurs adversaires
 - **Principaux traités :** [[Traité de Münster (1648)]] et [[Traité d'Osnabrück (1648)]]
 
-## Parties engagées
+### Parties engagées
 
 **Camp des Habsbourg et alliés catholiques :**
 
@@ -45,7 +47,7 @@ Elle s'achève par les **traités de Westphalie**, signés le **24 octobre 1648*
 - [[Jules Mazarin]], principal ministre après la mort de Richelieu.
 - La France soutient d'abord financièrement les adversaires des Habsbourg avant d'intervenir directement dans la guerre en **1635**.
 
-### Principaux commandants
+#### Principaux commandants
 
 - **Habsbourg et catholiques :** [[Albrecht von Wallenstein]], [[Johann Tserclaes, comte de Tilly]], [[Matthias Gallas]], [[Ottavio Piccolomini]].
 - **Bohême et protestants :** [[Christian Ier d'Anhalt-Bernbourg]], [[Ernst von Mansfeld]], [[Gabriel Bethlen]].
@@ -54,9 +56,9 @@ Elle s'achève par les **traités de Westphalie**, signés le **24 octobre 1648*
 - **France :** [[Louis II de Bourbon-Condé]], [[Henri de La Tour d'Auvergne, vicomte de Turenne]], [[Louis XIII]], [[Armand Jean du Plessis de Richelieu]].
 - **Espagne :** [[Ambrogio Spinola]], [[Fernando de Austria]].
 
-# Contexte historique
+## Contexte historique
 
-## 1. Les divisions religieuses du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]]
+### 1. Les divisions religieuses du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]]
 
 Depuis le début du XVIe siècle, l'Europe est profondément divisée par la [[Réforme protestante]], initiée par [[Martin Luther]] en **1517**.
 
@@ -73,7 +75,7 @@ Cependant, cet accord présente plusieurs limites :
 
 La situation devient progressivement instable.
 
-## 2. La formation des alliances religieuses
+### 2. La formation des alliances religieuses
 
 Face aux tensions croissantes, les princes allemands constituent deux grandes alliances.
 
@@ -89,7 +91,7 @@ Deux blocs opposés se dessinent donc dans le Saint-Empire.
 
 Cette division rend toute crise locale susceptible de dégénérer en affrontement général.
 
-## 3. La crise de succession des Habsbourg
+### 3. La crise de succession des Habsbourg
 
 La dynastie des [[Habsbourg]] domine une grande partie de l'Europe centrale.
 
@@ -101,13 +103,13 @@ La situation se dégrade lorsque les autorités impériales interviennent dans l
 
 La révolte de **1618** devient alors le point de départ de la guerre.
 
-# Déroulement de la guerre
+## Déroulement de la guerre
 
-## 1. 1618-1623 : la période bohémienne et palatine
+### 1. 1618-1623 : la période bohémienne et palatine
 
 La guerre commence par une révolte des États protestants de Bohême contre l'autorité des Habsbourg. Elle s'étend rapidement au reste du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]].
 
-### Bohême
+#### Bohême
 
 **23 mai 1618 – [[Défenestration de Prague (1618)]]**
 
@@ -147,7 +149,7 @@ La répression s'accompagne de confiscations de propriétés, de conversions for
 
 La Bohême est progressivement recatholicisée.
 
-### Palatinat et Allemagne occidentale
+#### Palatinat et Allemagne occidentale
 
 La défaite bohémienne ne met pas fin à la guerre. Les adversaires des Habsbourg continuent de résister dans d'autres territoires allemands.
 
@@ -181,13 +183,13 @@ Cette victoire met pratiquement fin à la résistance militaire de l'Union prote
 
 À la fin de cette première phase, les Habsbourg semblent avoir remporté une victoire décisive.
 
-## 2. 1625-1629 : l'intervention danoise
+### 2. 1625-1629 : l'intervention danoise
 
 L'expansion de la puissance impériale inquiète les États protestants du nord de l'Europe.
 
 Le roi [[Christian IV de Danemark]], également duc de Holstein et prince du Saint-Empire, décide d'intervenir pour défendre les intérêts protestants et renforcer son influence dans le nord de l'Allemagne.
 
-### Allemagne du Nord
+#### Allemagne du Nord
 
 **9 mai 1625 – Intervention de [[Christian IV de Danemark]]**
 
@@ -235,7 +237,7 @@ Le [[Danemark]] abandonne son intervention militaire dans le [[Saint-Empire roma
 
 La victoire impériale semble alors presque totale.
 
-### **Le renforcement du pouvoir impérial**
+#### **Le renforcement du pouvoir impérial**
 
 **6 mars 1629 – [[Édit de restitution (1629)]]**
 
@@ -253,13 +255,13 @@ Sous la pression des princes catholiques et de l'électeur de Bavière, Ferdinan
 
 Cette décision affaiblit temporairement la direction militaire impériale.
 
-## 3. 1630-1635 : l'intervention suédoise
+### 3. 1630-1635 : l'intervention suédoise
 
 La Suède devient le principal adversaire militaire des Habsbourg.
 
 Le roi [[Gustave II Adolphe de Suède]] intervient dans le conflit pour défendre les intérêts protestants, mais également pour renforcer la puissance suédoise dans la mer Baltique et en Allemagne.
 
-### Allemagne du Nord
+#### Allemagne du Nord
 
 **6 juillet 1630 – Débarquement de [[Gustave II Adolphe de Suède]] en Poméranie**
 
@@ -313,7 +315,7 @@ Les troupes de Gustave II Adolphe entrent dans Munich, capitale de la Bavière.
 
 Cette occupation représente une humiliation majeure pour Maximilien Ier de Bavière et menace directement les intérêts des princes catholiques.
 
-### **Le retour de Wallenstein**
+#### **Le retour de Wallenstein**
 
 **15 avril 1632 – Rappel d'[[Albrecht von Wallenstein]]**
 
@@ -337,7 +339,7 @@ Sa disparition constitue un choc majeur pour la Suède et le camp protestant.
 
 La direction politique du royaume revient à sa fille [[Christine de Suède]], encore mineure, tandis que le gouvernement est assuré par une régence dirigée par [[Axel Oxenstierna]].
 
-### **La reprise en main impériale**
+#### **La reprise en main impériale**
 
 **25 février 1634 – Assassinat d'[[Albrecht von Wallenstein]]**
 
@@ -357,7 +359,7 @@ L'armée suédoise perd une grande partie de sa capacité offensive en Allemagne
 
 Cette défaite remet en cause les succès obtenus depuis l'intervention de Gustave II Adolphe.
 
-### La [[Paix de Prague (1635)]]
+#### La [[Paix de Prague (1635)]]
 
 **30 mai 1635 – [[Paix de Prague (1635)]]**
 
@@ -369,13 +371,13 @@ Cependant, la [[Suède]] refuse de signer cette paix et poursuit la guerre.
 
 La [[France]], inquiète du renforcement des Habsbourg, décide alors d'intervenir directement.
 
-## 4. 1635-1648 : l'intervention française et la phase franco-suédoise
+### 4. 1635-1648 : l'intervention française et la phase franco-suédoise
 
 La guerre change progressivement de nature. Elle ne se limite plus à un affrontement entre catholiques et protestants : les rivalités dynastiques et territoriales deviennent déterminantes.
 
 La France, pourtant catholique, entre directement en guerre contre les Habsbourg afin d'empêcher leur domination sur l'Europe.
 
-### L'entrée en guerre de la France
+#### L'entrée en guerre de la France
 
 **19 mai 1635 – Déclaration de guerre de la [[France]] à l'[[Espagne]]**
 
@@ -399,7 +401,7 @@ Les armées franco-néerlandaises assiègent Louvain, dans les Pays-Bas espagnol
 
 L'armée espagnole parvient à défendre la ville et oblige les Français à abandonner leur entreprise.
 
-### Les offensives espagnoles et suédoises
+#### Les offensives espagnoles et suédoises
 
 **15 août 1636 – [[Prise de Corbie (1636)]]**
 
@@ -427,7 +429,7 @@ Son fils [[Ferdinand III du Saint-Empire]] lui succède.
 
 Il cherche à poursuivre la guerre tout en préparant progressivement les conditions d'une paix avec les princes allemands.
 
-### La lutte pour l'Alsace et le Rhin
+#### La lutte pour l'Alsace et le Rhin
 
 **28 février – 2 mars 1638 – [[Bataille de Rheinfelden (1638)]]**
 
@@ -457,7 +459,7 @@ Sa conquête renforce considérablement la position stratégique française sur 
 
 Ses troupes passent progressivement au service de la France.
 
-### Les succès suédois et français
+#### Les succès suédois et français
 
 **14 avril 1639 – [[Bataille de Chemnitz (1639)]]**
 
@@ -471,7 +473,7 @@ La flotte néerlandaise commandée par [[Maarten Tromp]] détruit une importante
 
 Cette défaite affaiblit les capacités maritimes espagnoles et perturbe les communications entre l'Espagne et les Pays-Bas espagnols.
 
-### Les crises de la monarchie espagnole
+#### Les crises de la monarchie espagnole
 
 **7 juin 1640 – Révolte de la Catalogne**
 
@@ -489,7 +491,7 @@ Le [[Portugal]] se soulève contre la domination espagnole et proclame la fin de
 
 L'Espagne doit désormais affronter plusieurs crises internes en plus de la guerre contre la France et les Provinces-Unies.
 
-### L'épuisement des forces impériales
+#### L'épuisement des forces impériales
 
 **20 mars 1641 – [[Traité de Wismar (1636)|Renouvellement de l'alliance franco-suédoise]]**
 
@@ -519,7 +521,7 @@ Il a joué un rôle déterminant dans l'entrée en guerre de la France et dans l
 
 [[Jules Mazarin]] lui succède progressivement comme principal ministre et poursuit sa politique étrangère.
 
-### 1643 : la victoire française de Rocroi
+#### 1643 : la victoire française de Rocroi
 
 **14 mai 1643 – Mort de [[Louis XIII]]**
 
@@ -543,7 +545,7 @@ Les forces impériales et bavaroises, commandées notamment par [[Franz von Merc
 
 Cette victoire montre que les Habsbourg conservent une importante capacité militaire malgré leurs défaites précédentes.
 
-### 1644 : la poursuite des campagnes militaires
+#### 1644 : la poursuite des campagnes militaires
 
 **5 août – 9 août 1644 – [[Bataille de Fribourg-en-Brisgau (1644)]]**
 
@@ -557,7 +559,7 @@ La flotte suédoise remporte une victoire contre la flotte danoise dans la mer B
 
 Cette défaite affaiblit la puissance navale danoise et facilite les opérations suédoises dans la région.
 
-### 1645 : les victoires décisives des Suédois
+#### 1645 : les victoires décisives des Suédois
 
 **6 mars 1645 – [[Bataille de Jankau]]**
 
@@ -581,7 +583,7 @@ Les Français remportent une victoire coûteuse. Franz von Mercy est tué au cou
 
 Cette bataille affaiblit considérablement la capacité militaire bavaroise.
 
-### 1646-1647 : les négociations et l'épuisement
+#### 1646-1647 : les négociations et l'épuisement
 
 La guerre se poursuit alors que les grandes puissances sont de plus en plus épuisées financièrement et militairement.
 
@@ -601,7 +603,7 @@ La Bavière reprend progressivement sa coopération militaire avec les forces im
 
 La guerre se poursuit jusqu'à la conclusion des accords définitifs.
 
-### 1648 : les dernières campagnes et la paix
+#### 1648 : les dernières campagnes et la paix
 
 **17 mai 1648 – [[Bataille de Zusmarshausen]]**
 
@@ -629,9 +631,9 @@ Ces traités mettent officiellement fin à la guerre de Trente Ans.
 
 La guerre entre la France et l'Espagne se poursuit toutefois jusqu'en **1659**, date de la signature du [[Traité des Pyrénées (1659)]].
 
-# Conclusion et fin de la guerre
+## Conclusion et fin de la guerre
 
-## 1. Les traités de paix de 1648
+### 1. Les traités de paix de 1648
 
 La guerre prend fin grâce aux négociations menées dans deux villes du Saint-Empire : [[Münster]] et [[Osnabrück]].
 
@@ -672,9 +674,9 @@ Leurs principales dispositions sont :
 
 Ces accords mettent fin à la guerre de Trente Ans, sans pour autant régler toutes les rivalités entre les puissances européennes.
 
-## 2. Les conséquences territoriales
+### 2. Les conséquences territoriales
 
-### Pour la France
+#### Pour la France
 
 La France sort considérablement renforcée de la guerre.
 
@@ -688,7 +690,7 @@ La France devient progressivement l'une des principales puissances continentales
 
 Cependant, la guerre contre l'Espagne continue jusqu'en **1659**.
 
-### Pour la Suède
+#### Pour la Suède
 
 La Suède obtient des gains territoriaux considérables.
 
@@ -700,7 +702,7 @@ La Suède obtient des gains territoriaux considérables.
 
 La Suède devient l'une des grandes puissances européennes et consolide son statut de puissance baltique.
 
-### Pour le Saint-Empire romain germanique
+#### Pour le Saint-Empire romain germanique
 
 Le Saint-Empire conserve son existence, mais l'autorité impériale est considérablement limitée.
 
@@ -712,7 +714,7 @@ Le Saint-Empire conserve son existence, mais l'autorité impériale est considé
 
 L'empereur reste à la tête du Saint-Empire, mais il ne peut plus prétendre imposer aussi facilement sa volonté aux princes.
 
-### Pour la Bavière
+#### Pour la Bavière
 
 La Bavière conserve les territoires acquis pendant la guerre.
 
@@ -720,7 +722,7 @@ La Bavière conserve les territoires acquis pendant la guerre.
 - Conservation de la dignité électorale, qui lui permet de participer à l'élection de l'empereur.
 - Confirmation de son statut de puissance importante au sein du Saint-Empire.
 
-### Pour le Brandebourg
+#### Pour le Brandebourg
 
 Le [[Margraviat de Brandebourg]] obtient plusieurs territoires.
 
@@ -730,7 +732,7 @@ Le [[Margraviat de Brandebourg]] obtient plusieurs territoires.
 
 Ces acquisitions renforcent progressivement la puissance de la dynastie des Hohenzollern et préparent l'essor du futur royaume de Prusse.
 
-### Pour les [[Provinces-Unies]]
+#### Pour les [[Provinces-Unies]]
 
 Les [[Provinces-Unies]] obtiennent une reconnaissance internationale de leur indépendance.
 
@@ -740,7 +742,7 @@ Les [[Provinces-Unies]] obtiennent une reconnaissance internationale de leur ind
 
 Elles deviennent l'une des principales puissances économiques et commerciales d'Europe.
 
-### Pour l'Espagne
+#### Pour l'Espagne
 
 L'Espagne sort affaiblie de plusieurs décennies de conflits.
 
@@ -752,9 +754,9 @@ L'Espagne sort affaiblie de plusieurs décennies de conflits.
 
 La monarchie espagnole demeure une grande puissance, mais elle ne dispose plus de la même capacité à dominer les affaires européennes.
 
-## 3. Les conséquences politiques et historiques
+### 3. Les conséquences politiques et historiques
 
-### L'affaiblissement des Habsbourg
+#### L'affaiblissement des Habsbourg
 
 La guerre constitue un échec majeur pour les ambitions des Habsbourg.
 
@@ -766,7 +768,7 @@ Les Habsbourg d'Autriche conservent néanmoins leurs territoires héréditaires 
 
 La branche espagnole des Habsbourg poursuit également son règne sur l'Espagne et ses possessions.
 
-### La transformation de l'équilibre religieux européen
+#### La transformation de l'équilibre religieux européen
 
 Les [[Traités de Westphalie]] mettent fin à une partie des conflits religieux qui divisent le Saint-Empire depuis la Réforme.
 
@@ -778,7 +780,7 @@ Trois grandes confessions sont désormais reconnues :
 
 La religion ne disparaît évidemment pas des rivalités politiques, mais les princes disposent désormais d'un cadre juridique plus précis pour organiser la coexistence confessionnelle.
 
-### L'affirmation de la France
+#### L'affirmation de la France
 
 La France profite de l'affaiblissement des Habsbourg pour renforcer sa position en Europe.
 
@@ -786,7 +788,7 @@ Sous [[Louis XIII]] puis [[Louis XIV]], la monarchie française poursuit une pol
 
 La guerre contribue à préparer la domination française en Europe occidentale sous le règne de Louis XIV.
 
-### L'essor de la Suède
+#### L'essor de la Suède
 
 La [[Suède]] devient une puissance incontournable dans le nord de l'Europe.
 
@@ -794,7 +796,7 @@ Elle contrôle désormais plusieurs territoires stratégiques autour de la mer B
 
 Cette période correspond à l'apogée de l'[[Empire suédois]].
 
-### La reconnaissance de l'indépendance néerlandaise
+#### La reconnaissance de l'indépendance néerlandaise
 
 La reconnaissance espagnole des Provinces-Unies marque une étape décisive dans l'histoire des Pays-Bas.
 
@@ -802,7 +804,7 @@ Les Provinces-Unies peuvent désormais développer librement leur commerce marit
 
 Leur puissance économique et financière contribue à faire d'elles l'un des centres majeurs du commerce mondial au XVIIe siècle.
 
-### La recomposition du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]]
+#### La recomposition du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]]
 
 Le Saint-Empire ne disparaît pas après la guerre.
 
@@ -812,7 +814,7 @@ Toutefois, les princes disposent désormais d'une autonomie politique et diploma
 
 Cette fragmentation facilite progressivement l'affirmation de puissances territoriales comme le [[Brandebourg-Prusse]] et l'[[Autriche]].
 
-### Les conséquences démographiques et économiques
+#### Les conséquences démographiques et économiques
 
 La guerre provoque des destructions considérables, particulièrement dans les territoires allemands.
 
@@ -831,7 +833,7 @@ Certaines régions mettent plusieurs décennies à retrouver une situation écon
 
 La guerre laisse ainsi une profonde empreinte dans la mémoire historique des territoires allemands.
 
-# Bilan de la guerre
+## Bilan de la guerre
 
 | Élément                                   | Bilan                               |
 | ----------------------------------------- | ----------------------------------- |

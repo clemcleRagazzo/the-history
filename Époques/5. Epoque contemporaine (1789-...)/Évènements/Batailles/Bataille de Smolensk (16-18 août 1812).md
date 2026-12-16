@@ -1,4 +1,6 @@
-# Informations générales
+# Bataille de Smolensk (16-18 août 1812)
+
+## Informations générales
 
 - **Date :** 16 au 18 août 1812 (28 au 30 août selon le calendrier grégorien utilisé aujourd'hui en Russie à l'époque).
 - **Lieu :** [[Smolensk]], dans l'ouest de l'[[Empire russe]], sur les rives du [[Dniepr]], dans l'actuelle Russie.
@@ -17,9 +19,9 @@
 
 La bataille de Smolensk est un affrontement particulier : Napoléon s'empare de la ville, mais ne parvient pas à empêcher les Russes de poursuivre leur retraite. La victoire française est donc réelle sur le terrain, mais elle ne produit pas le résultat stratégique recherché par l'empereur.
 
-# Contexte historique
+## Contexte historique
 
-## L'invasion française de la Russie (juin 1812)
+### L'invasion française de la Russie (juin 1812)
 
 Le **24 juin 1812**, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] franchit le [[Niémen]] à la tête de la [[Grande Armée]] et envahit l'[[Empire russe]].
 
@@ -40,7 +42,7 @@ Cette stratégie contrarie [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napo
 
 La campagne commence donc par une succession de marches, de replis et d'affrontements limités plutôt que par une bataille décisive.
 
-## Les deux armées russes et leurs désaccords
+### Les deux armées russes et leurs désaccords
 
 Au début de l'invasion, les principales forces russes sont divisées en deux grandes armées occidentales.
 
@@ -59,7 +61,7 @@ Cette divergence provoque des tensions entre les deux généraux.
 
 Leur objectif commun reste néanmoins de réunir leurs forces afin de présenter un front suffisamment puissant face à Napoléon.
 
-## La retraite vers Smolensk (juillet – août 1812)
+### La retraite vers Smolensk (juillet – août 1812)
 
 Après plusieurs semaines de marche, les armées russes continuent de reculer.
 
@@ -79,9 +81,9 @@ Pour les Russes, [[Smolensk]] représente également une position stratégique i
 
 Cependant, les désaccords entre les commandants persistent.
 
-## Le théâtre des opérations
+### Le théâtre des opérations
 
-### La ville de Smolensk
+#### La ville de Smolensk
 
 Smolensk est une ville ancienne située sur les rives du [[Dniepr]], dans l'ouest de l'[[Empire russe]].
 
@@ -101,7 +103,7 @@ Trois éléments géographiques jouent un rôle important :
 
 La ville est donc une position défensive importante, mais elle ne constitue pas une forteresse moderne capable de résister indéfiniment à une armée disposant d'une artillerie considérable.
 
-### Les commandants des deux armées
+#### Les commandants des deux armées
 
 **[[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]]**
 
@@ -133,7 +135,7 @@ Empereur de Russie, 35 ans. Il dirige politiquement l'Empire russe et demeure pr
 
 Il quitte progressivement le commandement direct des armées et laisse davantage de responsabilités aux généraux.
 
-### Les principaux généraux français
+#### Les principaux généraux français
 
 - **[[Michel Ney]] :** maréchal commandant le IIIe corps. Il participe directement aux attaques contre les positions russes.
 - **[[Joachim Murat]] :** roi de Naples et maréchal de France. Il commande la cavalerie française et participe à la progression vers Smolensk.
@@ -142,7 +144,7 @@ Il quitte progressivement le commandement direct des armées et laisse davantage
 - **[[Eugène de Beauharnais]] :** vice-roi d'Italie et commandant du IVe corps. Il participe à la campagne avec les troupes italiennes et françaises.
 - **[[Louis Friant]] :** général français commandant une division du Ier corps de Davout.
 
-### Les principaux généraux russes
+#### Les principaux généraux russes
 
 - **[[Dmitri Dokhtourov]] :** général commandant le VIe corps. Il participe à la défense de Smolensk et prend une place importante dans les combats.
 - **[[Nikolaï Raïevski]] :** général russe. Il commande les premières forces chargées de défendre la ville.
@@ -150,9 +152,9 @@ Il quitte progressivement le commandement direct des armées et laisse davantage
 - **[[Mikhaïl Barclay de Tolly]] :** commandant de la première armée de l'Ouest et responsable de la stratégie générale.
 - **[[Piotr Ivanovitch Bagration]] :** commandant de la deuxième armée de l'Ouest, dont les troupes participent à la protection des communications russes.
 
-# Déroulement de la bataille
+## Déroulement de la bataille
 
-## 1. L'approche de Smolensk : [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] cherche à intercepter les Russes (début août 1812)
+### 1. L'approche de Smolensk : [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] cherche à intercepter les Russes (début août 1812)
 
 Au début du mois d'août, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] poursuit son avancée vers l'est.
 
@@ -172,7 +174,7 @@ Les chevaux meurent en grand nombre, les convois peinent à suivre les troupes e
 
 [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] doit désormais obtenir un résultat militaire important avant que l'état de son armée ne se dégrade davantage.
 
-## 2. La première approche française : les combats du 16 août
+### 2. La première approche française : les combats du 16 août
 
 Le **16 août 1812**, les forces françaises arrivent devant Smolensk.
 
@@ -200,7 +202,7 @@ La défense russe est suffisamment solide pour empêcher une prise immédiate.
 
 Napoléon comprend alors qu'il ne pourra probablement pas obtenir une victoire rapide sans engager davantage de forces.
 
-## 3. L'arrivée des renforts russes : la ville devient un véritable champ de bataille (nuit du 16 au 17 août)
+### 3. L'arrivée des renforts russes : la ville devient un véritable champ de bataille (nuit du 16 au 17 août)
 
 Pendant la nuit, les forces russes reçoivent des renforts.
 
@@ -223,7 +225,7 @@ L'objectif français est de concentrer suffisamment de puissance de feu pour dé
 
 La bataille va désormais prendre une dimension beaucoup plus importante.
 
-## 4. Le 17 août : le bombardement de Smolensk
+### 4. Le 17 août : le bombardement de Smolensk
 
 Le **17 août 1812**, les combats reprennent dès le matin.
 
@@ -255,7 +257,7 @@ Les faubourgs de Smolensk commencent à brûler, tandis que les bâtiments en bo
 
 La ville se transforme progressivement en un immense champ de ruines.
 
-## 5. Les difficultés du commandement russe : défendre Smolensk ou sauver l'armée ?
+### 5. Les difficultés du commandement russe : défendre Smolensk ou sauver l'armée ?
 
 Pendant que les combats se poursuivent, les commandants russes doivent prendre une décision particulièrement difficile.
 
@@ -279,7 +281,7 @@ Une décision est finalement prise : une partie des forces de [[Piotr Ivanovitch
 
 Cette décision prépare progressivement l'évacuation de la ville.
 
-## 6. Les combats se poursuivent : les Français ne parviennent pas à percer
+### 6. Les combats se poursuivent : les Français ne parviennent pas à percer
 
 Durant l'après-midi du **17 août**, les attaques françaises continuent.
 
@@ -307,7 +309,7 @@ La bataille se poursuit donc dans la nuit.
 
 The Napoleon Series
 
-## 7. La décision de [[Mikhaïl Barclay de Tolly]] : abandonner la ville (nuit du 17 au 18 août)
+### 7. La décision de [[Mikhaïl Barclay de Tolly]] : abandonner la ville (nuit du 17 au 18 août)
 
 Dans la nuit du **17 au 18 août**, [[Mikhaïl Barclay de Tolly]] prend finalement la décision de retirer ses troupes.
 
@@ -335,7 +337,7 @@ Leur objectif est d'empêcher les Français de transformer l'évacuation en dér
 
 La retraite russe est finalement organisée sans destruction de l'armée.
 
-## 8. Le 18 août : les Français entrent dans Smolensk
+### 8. Le 18 août : les Français entrent dans Smolensk
 
 Le **18 août 1812**, les dernières unités russes quittent progressivement la ville.
 
@@ -357,7 +359,7 @@ Pour les Russes, la retraite continue.
 
 Smolensk est désormais aux mains de Napoléon, mais la guerre est loin d'être terminée.
 
-## 9. La destruction de Smolensk : une ville ravagée par les combats
+### 9. La destruction de Smolensk : une ville ravagée par les combats
 
 La bataille laisse Smolensk dans un état particulièrement dramatique.
 
@@ -381,7 +383,7 @@ Une partie d'entre eux se retrouve abandonnée dans une ville en flammes, sans p
 
 La destruction de Smolensk constitue ainsi l'une des conséquences humaines les plus importantes de la bataille.
 
-## 10. [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] face à une victoire incomplète
+### 10. [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] face à une victoire incomplète
 
 Après la prise de Smolensk, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] peut considérer que son armée a remporté une victoire.
 
@@ -403,9 +405,9 @@ Il choisit de continuer.
 
 La campagne entre alors dans une nouvelle phase, qui conduira les deux armées vers [[Borodino]] puis [[Moscou]].
 
-# Conséquences
+## Conséquences
 
-## La poursuite de la campagne vers Moscou
+### La poursuite de la campagne vers Moscou
 
 La prise de Smolensk permet à [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] de poursuivre son avancée vers l'est.
 
@@ -421,7 +423,7 @@ La Grande Armée a perdu une partie importante de ses effectifs depuis le franch
 
 La victoire de Smolensk ne permet donc pas de résoudre les difficultés de la campagne.
 
-## La bataille de [[Borodino]] (7 septembre 1812)
+### La bataille de [[Borodino]] (7 septembre 1812)
 
 Quelques semaines après Smolensk, les deux armées se retrouvent à proximité du village de [[Borodino]], sur la route de Moscou.
 
@@ -439,7 +441,7 @@ Les Français remportent une victoire tactique, mais les Russes parviennent une 
 
 La route de Moscou est désormais ouverte.
 
-## La prise de [[Moscou]] (14 septembre 1812)
+### La prise de [[Moscou]] (14 septembre 1812)
 
 Le **14 septembre 1812**, les troupes françaises entrent dans [[Moscou]].
 
@@ -455,7 +457,7 @@ Face à l'absence de réponse russe et à l'approche de l'hiver, il finit par or
 
 La campagne de Russie, qui devait contraindre l'Empire russe à se soumettre, se transforme progressivement en catastrophe pour la Grande Armée.
 
-## **L'importance stratégique de Smolensk**
+### **L'importance stratégique de Smolensk**
 
 La bataille de Smolensk occupe une place particulière dans la [[Campagne de Russie (24 juin au 14-30 décembre 1812)]].
 
@@ -471,9 +473,9 @@ Plusieurs éléments sont particulièrement importants :
 
 La bataille démontre ainsi la difficulté rencontrée par Napoléon : il peut conquérir les villes russes, mais il ne parvient pas à contraindre l'armée ennemie à livrer un affrontement qui entraînerait sa destruction.
 
-## Une bataille devenue un symbole de la campagne de Russie
+### Une bataille devenue un symbole de la campagne de Russie
 
-### Une victoire française sans destruction de l'ennemi
+#### Une victoire française sans destruction de l'ennemi
 
 Smolensk illustre une difficulté fondamentale de la stratégie napoléonienne en Russie.
 
@@ -487,7 +489,7 @@ Les Français prennent la ville, mais les Russes conservent leur capacité à co
 
 La différence entre victoire territoriale et victoire stratégique apparaît particulièrement clairement.
 
-### Le rôle de [[Mikhaïl Barclay de Tolly]]
+#### Le rôle de [[Mikhaïl Barclay de Tolly]]
 
 La retraite de [[Mikhaïl Barclay de Tolly]] est longtemps critiquée par une partie de l'opinion russe.
 
@@ -499,7 +501,7 @@ Smolensk illustre cette logique.
 
 Même si la ville est perdue, l'armée russe continue d'exister et peut poursuivre la guerre.
 
-### Une étape vers l'échec de la campagne de Russie
+#### Une étape vers l'échec de la campagne de Russie
 
 [[Smolensk]] ne constitue pas une défaite française.
 

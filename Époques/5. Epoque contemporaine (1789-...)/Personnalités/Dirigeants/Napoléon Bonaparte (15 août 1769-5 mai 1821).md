@@ -4,8 +4,12 @@ aliases:
   - Napoléon Ier
   - Empereur suprême
 ---
+# Napoléon Bonaparte (15 août 1769-5 mai 1821)
 
-# Informations générales
+![[assets/Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Googl.jpg|350]]
+*Napoléon dans son cabinet de travail, J.-L. David, 1812*
+
+## Informations générales
 
 - **Nom complet :** Napoléon Bonaparte
 - **Nom italien :** Napoleone Buonaparte
@@ -29,9 +33,9 @@ aliases:
 
 Napoléon naît dans une période de profonds bouleversements politiques en Europe. La monarchie française traverse une crise financière et sociale qui aboutira à la Révolution française de 1789. Les monarchies européennes, inquiètes de la propagation des idées révolutionnaires, entrent progressivement en guerre contre la France. Ces conflits vont profondément transformer le continent et permettre à Napoléon de gravir les échelons du pouvoir.
 
-# Biographie
+## Biographie
 
-## 1. Jeunesse et formation militaire (1769-1793)
+### 1. Jeunesse et formation militaire (1769-1793)
 
 Napoléon Bonaparte naît le **15 août 1769** à Ajaccio, en Corse, quelques mois après que l'île est passée sous domination française. Sa famille appartient à la petite noblesse corse.
 
@@ -43,7 +47,7 @@ Lorsque la [[Révolution française (1789-1793)]] éclate en 1789, Napoléon est
 
 La [[Révolution française (1789-1793)]] lui offre cependant des perspectives militaires inédites : l'armée française connaît une profonde réorganisation et les promotions deviennent davantage accessibles aux officiers talentueux.
 
-## 2. Les premières victoires et l'ascension militaire (1793-1795)
+### 2. Les premières victoires et l'ascension militaire (1793-1795)
 
 En septembre 1793, Napoléon participe au siège de Toulon, ville occupée par les royalistes et soutenue par les Britanniques.
 
@@ -57,7 +61,7 @@ Il organise la défense de la capitale et réprime l'insurrection du 13 Vendémi
 
 Il obtient notamment le commandement de l'armée d'Italie.
 
-## 3. La [[Campagne d'Italie (1796-1797)]] et la gloire militaire
+### 3. La [[Campagne d'Italie (1796-1797)]] et la gloire militaire
 
 En mars 1796, Napoléon épouse [[Joséphine de Beauharnais (23 juin 1763-19 mai 1814)]]. Quelques jours plus tard, il prend le commandement de l'armée d'Italie.
 
@@ -75,7 +79,7 @@ La capitulation de Mantoue permet ensuite aux Français de progresser vers l'[[A
 
 Cette campagne transforme profondément sa réputation. Il devient l'un des généraux les plus populaires de France et acquiert une influence politique considérable.
 
-## 4. La campagne d'Égypte et le retour en France (1798-1799)
+### 4. La campagne d'Égypte et le retour en France (1798-1799)
 
 En **1798**, le Directoire décide d'envoyer Napoléon en Égypte. L'objectif est notamment de menacer les intérêts commerciaux britanniques en Méditerranée et leur route vers l'Inde.
 
@@ -95,7 +99,7 @@ Napoléon décide finalement de rentrer en France en août 1799, laissant le com
 
 Son retour intervient au moment où plusieurs responsables politiques cherchent un général capable de soutenir un changement de régime.
 
-## 5. Le coup d'État et le Consulat (1799-1804)
+### 5. Le coup d'État et le Consulat (1799-1804)
 
 Le **9 novembre 1799**, correspondant au 18 Brumaire de l'an VIII, Napoléon participe à un coup d'État qui renverse le Directoire.
 
@@ -109,7 +113,7 @@ Il entreprend de réorganiser profondément la France :
 - Signature du [[Concordat de 1801]] avec le pape, rétablissant la paix religieuse.
 - Adoption du [[Code civil]] en 1804, qui unifie une grande partie du droit français.
 
-### Le financement des campagnes militaires
+#### Le financement des campagnes militaires
 
 Malgré les difficultés financières héritées de la [[Révolution française (1789-1793)]], Napoléon Bonaparte parvient à financer de vastes campagnes militaires grâce à une organisation économique et fiscale progressivement renforcée.
 
@@ -135,7 +139,7 @@ Au moment du couronnement, Napoléon prend lui-même la couronne et la place sur
 
 Il prête également un serment constitutionnel dans lequel il promet notamment de préserver les acquis de la Révolution française. Napoléon cherche ainsi à associer la grandeur de la monarchie impériale aux principes issus de la Révolution.
 
-## 6. Indépendance de Haïti
+### 6. Indépendance de Haïti
 
 L'expédition française de Saint-Domingue constitue un échec majeur pour Napoléon. Lancée en 1802 sous le commandement du général Leclerc, elle vise à rétablir l'autorité française sur la colonie et à mettre fin à l'autonomie instaurée par Toussaint Louverture.
 
@@ -145,7 +149,7 @@ Après la défaite française à Vertières en novembre 1803, les Français aban
 
 Cet échec met fin aux ambitions coloniales françaises dans les Caraïbes et contribue à la décision de Napoléon de vendre la [[Louisiane]] aux États-Unis en 1803.
 
-## 7. La vente de la Louisiane aux États-Unis (1803)
+### 7. La vente de la Louisiane aux États-Unis (1803)
 
 La Louisiane constitue un autre territoire colonial important dans les ambitions de Napoléon Bonaparte.
 
@@ -161,7 +165,7 @@ Cette transaction, connue sous le nom de _vente de la Louisiane_, permet aux Ét
 
 La France ne conservera donc la Louisiane que très brièvement après l'avoir récupérée auprès de l'Espagne.
 
-## 8. L'apogée de l'[[Empire français]] et les grandes victoires (1805-1807)
+### 8. L'apogée de l'[[Empire français]] et les grandes victoires (1805-1807)
 
 L'accession de Napoléon à l'Empire ne met pas fin aux tensions avec les monarchies européennes. La [[Grande-Bretagne]], l'[[Autriche]] et la [[Russie]] forment une nouvelle coalition contre la France.
 
@@ -189,7 +193,7 @@ Le [[Traités de Tilsit (7 et 9 juillet 1807)]], signé avec le tsar [[Alexandre
 
 À cette époque, Napoléon Bonaparte domine une grande partie de l'Europe continentale. Plusieurs territoires sont directement intégrés à l'Empire ou confiés à des membres de sa famille.
 
-## 9. L'Espagne, l'Autriche et les premières difficultés (1808-1811)
+### 9. L'Espagne, l'Autriche et les premières difficultés (1808-1811)
 
 Malgré ses victoires, l'Empire commence à rencontrer de nouvelles difficultés.
 
@@ -221,7 +225,7 @@ Le 20 mars 1811, [[Marie-Louise d'Autriche (12 décembre 1791-17 décembre 1847)
 
 À cette période, l'Empire semble toujours puissant, mais les conflits espagnols et les tensions diplomatiques avec la Russie fragilisent progressivement sa position.
 
-## 10. La [[Campagne de Russie (24 juin au 14-30 décembre 1812)]] et le début de la chute (1812)
+### 10. La [[Campagne de Russie (24 juin au 14-30 décembre 1812)]] et le début de la chute (1812)
 
 Les relations entre Napoléon Ier et le tsar [[Alexandre Ier de Russie (23 décembre 1777-1er décembre 1825)]] se détériorent progressivement, notamment en raison des désaccords commerciaux liés au blocus continental, destiné à affaiblir économiquement la Grande-Bretagne.
 
@@ -241,7 +245,7 @@ Napoléon Bonaparte parvient à ramener une fraction seulement de ses forces.
 
 Cette défaite marque un tournant majeur : les puissances européennes comprennent que l'Empire peut désormais être vaincu.
 
-## 11. La sixième coalition et la première abdication (1813-1814)
+### 11. La sixième coalition et la première abdication (1813-1814)
 
 Après la catastrophe russe, la [[Prusse]] rejoint les adversaires de Napoléon Ier. La [[Russie]], la [[Grande-Bretagne]], la [[Suède]] et l'[[Autriche]] finissent également par s'unir contre lui.
 
@@ -267,7 +271,7 @@ La chute de l'Empire marque également un effondrement dans la vie personnelle d
 
 Napoléon doit ainsi affronter ses dernières années sans celle qu'il avait choisie pour partager son trône, ni l'enfant qu'il destinait à lui succéder. Cette solitude donne une dimension particulièrement tragique à la fin de son parcours : après avoir cherché à maîtriser le destin de l'Europe, il ne parvient même plus à préserver sa propre famille.
 
-## 12. Les [[Cent-Jours (1815)]] et la [[Bataille de Waterloo (18 juin 1805)]]
+### 12. Les [[Cent-Jours (1815)]] et la [[Bataille de Waterloo (18 juin 1815)]]
 
 L'exil de [[Napoléon Ier]] ne dure pas longtemps.
 
@@ -281,7 +285,7 @@ Les puissances européennes refusent son retour et forment une nouvelle coalitio
 
 Le **16 juin 1815**, il remporte la [[Bataille de Ligny (16 juin 1815)]] contre les Prussiens, mais ne parvient pas à détruire complètement leur armée.
 
-Deux jours plus tard, le 18 juin, il affronte les Britanniques et leurs alliés à la [[Bataille de Waterloo (18 juin 1805)]].
+Deux jours plus tard, le 18 juin, il affronte les Britanniques et leurs alliés à la [[Bataille de Waterloo (18 juin 1815)]].
 
 Les troupes françaises sont finalement vaincues, notamment grâce à l'arrivée de l'armée prussienne commandée par [[Gebhard Leberecht von Blücher]].
 
@@ -289,7 +293,7 @@ Cette défaite met définitivement fin aux ambitions impériales de Napoléon Ie
 
 Il abdique une seconde fois le **22 juin 1815**.
 
-## 12. L'exil et la mort à Sainte-Hélène (1815-1821)
+### 12. L'exil et la mort à Sainte-Hélène (1815-1821)
 
 Après sa seconde abdication, Napoléon Bonaparte espère pouvoir quitter l'Europe et rejoindre les États-Unis. Les Britanniques l'en empêchent et décident de l'exiler sur l'[[île de Sainte-Hélène]], une possession britannique située dans l'Atlantique Sud.
 

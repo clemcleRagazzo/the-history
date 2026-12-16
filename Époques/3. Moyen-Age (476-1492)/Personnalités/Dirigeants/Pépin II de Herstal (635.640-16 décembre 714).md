@@ -1,4 +1,6 @@
-# Informations générales
+# Pépin II de Herstal (635.640-16 décembre 714)
+
+## Informations générales
 
 - **Nom complet :** Pépin II de Herstal
 - **Surnoms :** Pépin le Jeune, Pépin le Gros, Pépin de Herstal
@@ -16,7 +18,7 @@
 - **Fils :** [[Drogon de Champagne]], [[Grimoald II]] et [[Charles Martel (vers 688-22 octobre 741)]]
 - **Petit-fils :** [[Théodoald]]
 
-# 1. L'héritage des Pippinides et les premières années (vers 635–680)
+## 1. L'héritage des Pippinides et les premières années (vers 635–680)
 
 Pépin II de Herstal naît vers **635 ou 640**, probablement dans la région de [[Liège]], au sein d'une famille aristocratique austrasienne particulièrement influente. Il est le fils de [[Ansegisel]], aristocrate franc issu de la famille des Arnulfiens, et de [[Begga d'Andenne]], fille de [[Pépin de Landen]], maire du palais d'Austrasie.
 
@@ -30,7 +32,7 @@ Son père, [[Ansegisel]], est assassiné dans des circonstances violentes, proba
 
 À la disparition de son père, Pépin de Herstal renforce progressivement sa position au sein de l'aristocratie austrasienne. Il rassemble autour de lui des fidèles et développe une puissance militaire qui lui permet de participer aux luttes politiques opposant les différents royaumes francs.
 
-# 2. La lutte contre Ébroïn et les premières défaites (vers 675–681)
+## 2. La lutte contre Ébroïn et les premières défaites (vers 675–681)
 
 À partir de **675**, Pépin de Herstal apparaît dans les sources comme un dirigeant important de l'aristocratie austrasienne. Il exerce alors une autorité militaire et politique dans le royaume d'Austrasie.
 
@@ -48,7 +50,7 @@ En **681**, [[Ébroïn]] est assassiné par un aristocrate franc nommé [[Ermenf
 
 La disparition d'[[Ébroïn]] permet progressivement à Pépin de Herstal de retrouver une marge de manœuvre politique.
 
-# 3. La victoire de la [[bataille de Tertry (680-687)]] et la domination des royaumes francs (687–690)
+## 3. La victoire de la [[bataille de Tertry (680-687)]] et la domination des royaumes francs (687–690)
 
 Après la mort d'[[Ébroïn]], les relations entre l'Austrasie et la Neustrie connaissent une période d'accalmie. Le maire du palais neustrien [[Waratton]] parvient temporairement à maintenir un équilibre avec Pépin de Herstal.
 
@@ -74,7 +76,7 @@ Il devient le principal dirigeant de l'ensemble du territoire franc, tout en con
 
 La [[bataille de Tertry (680-687)]] constitue un événement fondateur dans l'ascension des Pippinides. Elle marque le début de la domination politique de cette famille sur les royaumes francs et prépare l'avènement de la dynastie carolingienne.
 
-# 4. L'expansion de l'autorité franque en Germanie (689–695)
+## 4. L'expansion de l'autorité franque en Germanie (689–695)
 
 Après avoir imposé son autorité sur les royaumes francs, Pépin de Herstal entreprend de renforcer les frontières orientales du territoire.
 
@@ -92,7 +94,7 @@ Vers **695**, il contribue à l'établissement de l'évêché d'[[Utrecht]], des
 
 Cette politique religieuse et militaire permet de renforcer durablement la présence franque dans les régions situées à l'est du Rhin.
 
-# 5. La consolidation du pouvoir et l'organisation dynastique (695–708)
+## 5. La consolidation du pouvoir et l'organisation dynastique (695–708)
 
 Une fois son autorité étendue à l'ensemble des royaumes francs, Pépin de Herstal cherche à organiser durablement le gouvernement de ses territoires.
 
@@ -114,7 +116,7 @@ Cette situation familiale provoque des tensions autour de la succession. Les des
 
 En **708**, [[Drogon de Champagne]] meurt. Cette disparition constitue une première perte importante pour la succession organisée par Pépin de Herstal.
 
-# 6. Les campagnes contre les peuples germaniques et les Alamans (vers 700–712)
+## 6. Les campagnes contre les peuples germaniques et les Alamans (vers 700–712)
 
 Pépin II de Herstal poursuit ses interventions militaires dans les territoires situés à l'est du royaume franc.
 
@@ -130,7 +132,7 @@ Ces opérations permettent aux Francs de renforcer leur influence sur les territ
 
 Pépin de Herstal contribue ainsi à étendre l'espace politique franc bien au-delà des anciennes frontières mérovingiennes.
 
-# 7. Les dernières années et les conflits de succession (708–714)
+## 7. Les dernières années et les conflits de succession (708–714)
 
 Les dernières années du gouvernement de Pépin de Herstal sont marquées par des difficultés familiales et politiques.
 
@@ -152,7 +154,7 @@ Elle exerce alors la régence au nom de l'enfant et tente d'écarter [[Charles M
 
 Cependant, ce dernier rassemble progressivement des partisans et entreprend de reprendre le contrôle du pouvoir franc.
 
-# 8. L'héritage politique et la naissance de la dynastie carolingienne
+## 8. L'héritage politique et la naissance de la dynastie carolingienne
 
 Pépin de Herstal laisse derrière lui une transformation majeure de l'organisation politique des royaumes francs.
 

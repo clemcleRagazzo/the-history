@@ -1,4 +1,6 @@
-# Informations générales
+# Guillaume Le conquérant (vers 1027-9 septembre 1087)
+
+## Informations générales
 
 - **Nom complet :** Guillaume Ier de Normandie (Guillaume le Conquérant)
 - **Nom de naissance :** Guillaume de Normandie
@@ -24,7 +26,7 @@
   - [[Adèle de Normandie (vers 1067-1137)]]
   - Plusieurs autres enfants, dont Agathe, Cécile et Constance.
 
-# Contexte historique
+## Contexte historique
 
 Au XIe siècle, l'Europe occidentale est organisée autour de nombreuses principautés et royaumes féodaux. Le [[royaume d'Angleterre]] est alors dirigé par une dynastie anglo-saxonne, tandis que le [[duché de Normandie]] constitue une principauté particulièrement puissante du royaume de France.
 
@@ -32,9 +34,9 @@ Les relations entre les souverains reposent largement sur les liens familiaux, l
 
 Cette crise successorale permet à Guillaume, duc de Normandie, de revendiquer la couronne anglaise. Sa conquête transforme durablement les institutions, l'aristocratie et les relations politiques entre l'Angleterre et le continent.
 
-# Biographie
+## Biographie
 
-## 1. Jeunesse et accession au duché de Normandie (1027-1047)
+### 1. Jeunesse et accession au duché de Normandie (1027-1047)
 
 Guillaume de Normandie naît vers **1027 ou 1028** à Falaise, dans le duché de [[Normandie]]. Il est le fils illégitime de [[Robert Ier de Normandie (vers 1000-1035)]], duc de Normandie, et d'[[Herleva de Falaise]], également appelée Arlette.
 
@@ -52,7 +54,7 @@ En **1047**, une révolte aristocratique menace directement son autorité. Avec 
 
 Cette victoire constitue un tournant : Guillaume n'est plus seulement un jeune duc dont le pouvoir dépend de ses protecteurs, mais un dirigeant capable d'imposer son autorité par les armes.
 
-## 2. Consolidation du pouvoir et mariage avec Mathilde de Flandre (1047-1060)
+### 2. Consolidation du pouvoir et mariage avec Mathilde de Flandre (1047-1060)
 
 Après la victoire de Val-ès-Dunes, Guillaume poursuit son objectif : renforcer son autorité sur l'ensemble du [[duché de Normandie]].
 
@@ -80,7 +82,7 @@ Il parvient notamment à prendre le contrôle du [[Maine]] au début des années
 
 À la mort d'[[Henri Ier de France (1008-1060)]] en **1060**, Guillaume est devenu l'un des principaux dirigeants de l'Europe occidentale. Son duché est désormais solidement établi.
 
-## 3. La succession du trône d'Angleterre (1060-1066)
+### 3. La succession du trône d'Angleterre (1060-1066)
 
 De l'autre côté de la Manche, le royaume d'[[Angleterre]] est dirigé par [[Édouard le Confesseur (vers 1003-5 janvier 1066)]]. Celui-ci ne possède pas d'héritier direct, ce qui rend sa succession incertaine.
 
@@ -106,7 +108,7 @@ Le duc rassemble une importante armée composée de Normands, mais également de
 
 Il fait construire et rassembler une flotte capable de transporter ses troupes à travers la Manche.
 
-## 4. La conquête de l'Angleterre et la bataille d'Hastings (1066)
+### 4. La conquête de l'Angleterre et la bataille d'Hastings (1066)
 
 L'année **1066** constitue le tournant majeur de la vie de Guillaume.
 
@@ -146,7 +148,7 @@ Il devient ainsi le premier souverain de la dynastie normande à régner sur l'A
 
 La conquête normande marque une rupture majeure dans l'histoire du royaume : une nouvelle aristocratie venue du continent prend progressivement le contrôle des terres et des principales fonctions politiques.
 
-## 5. La consolidation de la domination normande (1067-1075)
+### 5. La consolidation de la domination normande (1067-1075)
 
 Après son couronnement, Guillaume doit désormais assurer le contrôle effectif de son nouveau royaume.
 
@@ -170,7 +172,7 @@ Il renforce également son contrôle sur l'Église anglaise. Plusieurs évêques
 
 En **1070**, il fait notamment nommer [[Lanfranc de Pavie (vers 1005-1089)]] archevêque de Cantorbéry. Celui-ci devient un collaborateur essentiel dans la réorganisation de l'Église anglaise.
 
-### La révolte du Nord et la dévastation du Nord de l'Angleterre
+#### La révolte du Nord et la dévastation du Nord de l'Angleterre
 
 Malgré les victoires normandes, le nord de l'[[Angleterre]] demeure particulièrement difficile à contrôler.
 
@@ -188,7 +190,7 @@ Cette politique provoque une famine importante et entraîne une dévastation dur
 
 La résistance organisée finit par être écrasée, permettant à Guillaume de renforcer son contrôle sur l'ensemble du royaume.
 
-## 6. Les guerres contre ses voisins et les difficultés familiales (1075-1083)
+### 6. Les guerres contre ses voisins et les difficultés familiales (1075-1083)
 
 Alors que la domination normande se consolide en Angleterre, Guillaume doit également préserver ses possessions continentales.
 
@@ -218,7 +220,7 @@ Le **2 novembre 1083**, [[Mathilde de Flandre (vers 1031-1083)]] meurt à Caen.
 
 Son décès constitue une perte personnelle importante pour Guillaume. Elle avait été son épouse pendant plus de trente ans et avait joué un rôle essentiel dans les alliances politiques de la dynastie normande.
 
-## 7. Le [[Domesday Book (1086)]] et l'organisation du royaume (1083-1086)
+### 7. Le [[Domesday Book (1086)]] et l'organisation du royaume (1083-1086)
 
 À mesure que son règne avance, Guillaume cherche à renforcer l'administration et les ressources financières du royaume d'[[Angleterre]].
 
@@ -248,7 +250,7 @@ Cette mesure renforce l'autorité royale en affirmant que les grands seigneurs d
 
 Le règne de Guillaume contribue ainsi à renforcer les structures administratives et fiscales de la monarchie anglaise.
 
-## 8. Les dernières campagnes et la mort (1086-1087)
+### 8. Les dernières campagnes et la mort (1086-1087)
 
 Durant les dernières années de son règne, Guillaume doit encore défendre ses possessions continentales.
 
@@ -268,7 +270,7 @@ Son corps est ensuite transporté à [[Caen]], où il est inhumé dans l'[[Abbay
 
 Sa mort met fin à un règne de plus de cinquante ans sur la Normandie et de vingt et un ans sur l'Angleterre.
 
-## 9. La succession et le partage de ses possessions (1087)
+### 9. La succession et le partage de ses possessions (1087)
 
 Avant sa mort, Guillaume organise la transmission de ses territoires à ses fils.
 
@@ -290,13 +292,13 @@ La dynastie normande issue de Guillaume le Conquérant règne sur l'Angleterre j
 
 En **1154**, le fils de Mathilde, Henri II d'Angleterre, accède au trône et fonde la dynastie des Plantagenêts. Les descendants de Guillaume le Conquérant continuent ainsi de régner sur l'Angleterre, bien que la lignée masculine normande se soit éteinte.
 
-## 10. Héritage historique
+### 10. Héritage historique
 
 Guillaume le Conquérant est considéré comme l'une des figures majeures de l'histoire médiévale européenne.
 
 Sa conquête de l'[[Angleterre]] en **1066** constitue un bouleversement politique, social et culturel dont les conséquences se prolongent pendant plusieurs siècles.
 
-### Transformation de la société anglaise
+#### Transformation de la société anglaise
 
 La conquête normande entraîne le remplacement d'une grande partie de l'aristocratie anglo-saxonne par des seigneurs normands.
 
@@ -304,7 +306,7 @@ Le français normand devient progressivement la langue de l'aristocratie, de la 
 
 Cette coexistence linguistique contribue à transformer profondément la langue anglaise, notamment son vocabulaire juridique, administratif et politique.
 
-### Transformation architecturale
+#### Transformation architecturale
 
 Guillaume développe considérablement la construction de fortifications en Angleterre.
 
@@ -312,13 +314,13 @@ Les châteaux normands deviennent des instruments essentiels du contrôle milita
 
 La [[Tour de Londres]] constitue l'un des héritages architecturaux les plus importants de son règne.
 
-### Renforcement du pouvoir royal
+#### Renforcement du pouvoir royal
 
 Le [[Domesday Book (1086)]] et le serment de Salisbury témoignent de sa volonté de mieux contrôler les terres, les ressources et les grands seigneurs du royaume.
 
 Son règne contribue à renforcer les structures administratives de la monarchie anglaise et à établir une aristocratie largement dépendante du pouvoir royal.
 
-### Un héritage durable
+#### Un héritage durable
 
 La conquête normande rapproche durablement l'histoire politique de l'[[Angleterre]] et celle des territoires français.
 

@@ -1,4 +1,6 @@
-# Informations générales
+# Congrès de Vienne (1814-1815)
+
+## Informations générales
 
 - **Nom complet :** Congrès de Vienne
 - **Période :** Septembre 1814 – 9 juin 1815
@@ -21,9 +23,9 @@ Les représentants des grandes puissances cherchent notamment à rétablir les a
 
 Le Congrès aboutit à un nouvel équilibre européen, fondé sur la coopération entre les grandes puissances et la limitation des ambitions territoriales des États.
 
-# Contexte historique
+## Contexte historique
 
-# 1. La chute du Premier Empire français
+## 1. La chute du Premier Empire français
 
 Après plusieurs années de guerres, l'[[Empire français]] est progressivement affaibli par les coalitions européennes.
 
@@ -37,7 +39,7 @@ Les armées coalisées envahissent ensuite le territoire français et entrent da
 
 La monarchie française est restaurée avec l'arrivée au pouvoir de Louis XVIII, frère de Louis XVI.
 
-# 2. Le premier [[Traité de Paris (1763)]]
+## 2. Le premier [[Traité de Paris (1763)]]
 
 Le **30 mai 1814**, la [[France]] signe le premier traité de Paris avec les puissances victorieuses.
 
@@ -49,7 +51,7 @@ Les vainqueurs décident également de réunir une conférence internationale à
 
 Le Congrès de Vienne doit ainsi établir un nouvel ordre européen.
 
-# 3. L'ouverture du Congrès de Vienne
+## 3. L'ouverture du Congrès de Vienne
 
 À partir de **septembre 1814**, les représentants des différents États européens se réunissent à Vienne.
 
@@ -66,7 +68,7 @@ Ce dernier défend notamment le principe de légitimité dynastique, qui consist
 
 Il réussit à empêcher que la France soit complètement écartée des décisions européennes.
 
-# 4. Les rivalités entre les grandes puissances
+## 4. Les rivalités entre les grandes puissances
 
 Les négociations sont marquées par de profondes rivalités entre les vainqueurs.
 
@@ -85,9 +87,9 @@ Un compromis est finalement trouvé : la Russie obtient la majeure partie du ter
 
 **Événement associé :** [[Crise polono-saxonne (1814-1815)]]
 
-# Détail : fonctionnement et organisation
+## Détail : fonctionnement et organisation
 
-## Les grandes puissances
+### Les grandes puissances
 
 Le Congrès est principalement dirigé par les représentants des cinq grandes puissances qui déterminent l'essentiel des décisions européennes.
 
@@ -103,7 +105,7 @@ La [[France]] réussit donc à participer aux négociations aux côtés des vain
 
 D'autres États européens sont également représentés, mais leur influence sur les grandes décisions reste généralement limitée.
 
-## Le principe de légitimité
+### Le principe de légitimité
 
 Les négociateurs souhaitent rétablir les dynasties considérées comme légitimes avant les bouleversements révolutionnaires et napoléoniens.
 
@@ -116,7 +118,7 @@ Ce principe entraîne notamment :
 
 Cependant, ce principe n'est pas appliqué systématiquement. Les intérêts stratégiques des grandes puissances passent parfois avant les droits dynastiques.
 
-## Le principe d'équilibre des puissances
+### Le principe d'équilibre des puissances
 
 Les grandes puissances souhaitent empêcher qu'un État puisse acquérir une domination comparable à celle exercée par la France sous Napoléon Ier.
 
@@ -126,7 +128,7 @@ Plusieurs États sont ainsi renforcés afin de constituer des barrières territo
 
 Cette politique contribue notamment à renforcer le Royaume des Pays-Bas et le royaume de Prusse.
 
-## Les transformations territoriales
+### Les transformations territoriales
 
 Le Congrès de Vienne entraîne une profonde réorganisation de la carte européenne.
 
@@ -142,7 +144,7 @@ Parmi les principales décisions figurent :
 
 Ces modifications territoriales permettent de constituer plusieurs États suffisamment puissants pour participer au nouvel équilibre européen.
 
-# 5. La réorganisation de l'Allemagne
+## 5. La réorganisation de l'Allemagne
 
 La disparition du [[Saint-Empire romain germanique (2 février 962-6 août 1806)]] en **1806** et l'effondrement de la [[Confédération du Rhin (12 juillet 1806-1813)]] en **1813** laissent les territoires allemands dans une situation politique complexe.
 
@@ -158,7 +160,7 @@ La présidence de la Confédération est confiée à l'Autriche.
 
 **Événement associé :** [[Création de la Confédération germanique (1815)]]
 
-# 6. La signature de l'Acte final
+## 6. La signature de l'Acte final
 
 Le **9 juin 1815**, les représentants des principales puissances signent l'Acte final du Congrès de Vienne.
 
@@ -177,7 +179,7 @@ L'Acte final constitue le fondement juridique du nouvel ordre européen.
 
 Cependant, les événements militaires de **1815**, notamment le retour de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]], nécessitent de nouvelles négociations après sa défaite.
 
-# 7. Le retour de Napoléon Ier et la fin des négociations
+## 7. Le retour de Napoléon Ier et la fin des négociations
 
 Alors que le Congrès de Vienne approche de sa conclusion, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] quitte l'[[île d'Elbe]] et débarque en France le **1er mars 1815**.
 
@@ -196,11 +198,11 @@ Le second traité de Paris, signé le **20 novembre 1815**, complète le règlem
 **Événements associés :**
 
 - [[Cent-Jours (1815)]]
-- [[Bataille de Waterloo (18 juin 1805)]]
+- [[Bataille de Waterloo (18 juin 1815)]]
 - [[Seconde abdication de Napoléon Ier (1815)]]
 - [[Traité de Paris (1815)]]
 
-## Résumé
+### Résumé
 
 Le Congrès de Vienne est une conférence diplomatique organisée entre **1814 et 1815**, réunissant les principales puissances européennes après la chute de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]].
 
@@ -212,7 +214,7 @@ Le Congrès marque également la création de la Confédération germanique, qui
 
 Malgré le retour temporaire de Napoléon Ier pendant les Cent-Jours, les grandes lignes du nouvel ordre européen sont conservées.
 
-## Conséquences
+### Conséquences
 
 - **Restauration monarchique :** plusieurs dynasties européennes retrouvent leurs trônes, notamment les Bourbons en France.
 - **Nouvel équilibre européen :** les grandes puissances organisent leurs territoires afin d'empêcher l'apparition d'une nouvelle puissance hégémonique.

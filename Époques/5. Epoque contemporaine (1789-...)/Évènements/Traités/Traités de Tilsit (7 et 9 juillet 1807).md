@@ -1,3 +1,5 @@
+# Traités de Tilsit (7 et 9 juillet 1807)
+
 Les **traités de Tilsit**, signés les **7 et 9 juillet 1807**, est un ensemble d'accords diplomatiques conclus entre l'Empire français de [[Napoléon Ier]], l'[[Empire russe]] d'[[Alexandre Ier de Russie (23 décembre 1777-1er décembre 1825)]] et le royaume de Prusse de [[Frédéric-Guillaume III]].
 
 Il intervient après la victoire française de Friedland, remportée le 14 juin 1807, lors de la guerre de la [[Quatrième Coalition]].
@@ -10,7 +12,7 @@ La Prusse, quant à elle, sort considérablement affaiblie de la guerre. Elle pe
 
 Le traité de Tilsit représente ainsi l'apogée de la puissance napoléonienne en Europe. Il établit momentanément un nouvel équilibre continental, dominé par l'alliance franco-russe et la prépondérance française en Europe occidentale et centrale.
 
-## Présentation
+### Présentation
 
 - **Date de signature :**
     - 7 juillet 1807 : traité de paix entre la France et la Russie.
@@ -39,7 +41,7 @@ Le traité de Tilsit représente ainsi l'apogée de la puissance napoléonienne 
 
 **Précision historique :** il n'existe pas un unique traité de Tilsit, mais plusieurs accords complémentaires. Le traité franco-russe du 7 juillet et le traité franco-prussien du 9 juillet constituent les deux principaux textes. Des arrangements secrets accompagnent également les négociations et prévoient notamment un partage des zones d'influence entre les deux empires.
 
-## Résumé — En bref
+### Résumé — En bref
 
 Après la victoire française de la [[Bataille d'Austerlitz (2 décembre 1805)]] en 1805, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] poursuit son expansion en Europe centrale.
 
@@ -74,9 +76,9 @@ La [[Prusse]], anciennement grande puissance militaire européenne, se retrouve 
 
 Cependant, cette alliance franco-russe repose sur des intérêts divergents. Les ambitions territoriales des deux empires, notamment en Europe orientale et dans les Balkans, finiront par provoquer de nouvelles tensions.
 
-# Contexte historique
+## Contexte historique
 
-## 1. La victoire française d'Austerlitz et le [[Traité de Presbourg (26 décembre 1805)]]
+### 1. La victoire française d'Austerlitz et le [[Traité de Presbourg (26 décembre 1805)]]
 
 [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] remporte une victoire décisive contre les armées autrichiennes et russes lors de la [[Bataille d'Austerlitz (2 décembre 1805)]].
 
@@ -98,7 +100,7 @@ La Bavière, le Wurtemberg et le Bade deviennent des alliés privilégiés de la
 
 Cette réorganisation inquiète particulièrement la Prusse, qui voit apparaître à ses frontières une série d'États liés à [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]].
 
-## 2. La création de la [[Confédération du Rhin (12 juillet 1806-1813)|Confédération du Rhin]], en 1806
+### 2. La création de la [[Confédération du Rhin (12 juillet 1806-1813)|Confédération du Rhin]], en 1806
 
 Le **12 juillet 1806**, plusieurs États allemands signent l'acte de la [[Confédération du Rhin (12 juillet 1806-1813)]].
 
@@ -118,7 +120,7 @@ La [[Prusse]] se retrouve alors face à une nouvelle organisation allemande domi
 
 Elle craint notamment de perdre son influence sur les territoires situés à l'ouest de ses possessions.
 
-## 3. La formation de la [[Quatrième Coalition]] (1806)
+### 3. La formation de la [[Quatrième Coalition]] (1806)
 
 La montée en puissance française provoque une nouvelle réaction des grandes puissances européennes.
 
@@ -139,17 +141,17 @@ Les tensions deviennent particulièrement fortes lorsque [[Napoléon Bonaparte (
 
 La Prusse déclare finalement la guerre à la France en **octobre 1806**.
 
-## 4. Les batailles d'Iéna et d'Auerstaedt (14 octobre 1806)
+### 4. Les batailles d'Iéna et d'Auerstaedt (14 octobre 1806)
 
 Le **14 octobre 1806**, les armées françaises affrontent les forces prussiennes lors de deux batailles simultanées.
 
-#### **La [[Bataille d'Iéna]]**
+##### **La [[Bataille d'Iéna]]**
 
 Napoléon commande personnellement une grande partie de l'armée française.
 
 Il affronte les forces prussiennes du prince de Hohenlohe et remporte une victoire importante.
 
-#### **La [[bataille d'Auerstaedt]]**
+##### **La [[bataille d'Auerstaedt]]**
 
 Pendant ce temps, le maréchal [[Louis-Nicolas Davout]] affronte une armée prussienne beaucoup plus nombreuse, commandée notamment par le duc de Brunswick et le roi [[Frédéric-Guillaume III]].
 
@@ -163,7 +165,7 @@ Plusieurs forteresses prussiennes capitulent dans les semaines suivantes.
 
 La Prusse perd ainsi l'essentiel de sa capacité à poursuivre efficacement la guerre.
 
-## 5. L'entrée en Pologne et la [[Campagne de Russie (24 juin au 14-30 décembre 1812)]]
+### 5. L'entrée en Pologne et la [[Campagne de Russie (24 juin au 14-30 décembre 1812)]]
 
 Après la défaite prussienne, les Français poursuivent leur progression vers l'est.
 
@@ -183,7 +185,7 @@ Les armées françaises rencontrent alors les forces russes lors de plusieurs af
 
 La guerre se prolonge pendant plusieurs mois sans qu'une paix puisse être conclue.
 
-## 6. La [[bataille de Friedland (14 juin 1807)]]
+### 6. La [[bataille de Friedland (14 juin 1807)]]
 
 Le **14 juin 1807**, les armées françaises et russes s'affrontent à Friedland, en Prusse-Orientale.
 
@@ -201,7 +203,7 @@ Les deux souverains conviennent de se rencontrer à Tilsit, sur les rives du Ni�
 
 La victoire de Friedland constitue l'événement militaire immédiat qui permet à Napoléon d'imposer les conditions de la paix.
 
-## 7. La rencontre de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] et d'[[Alexandre Ier de Russie (23 décembre 1777-1er décembre 1825)]] à Tilsit (juin-juillet 1807)
+### 7. La rencontre de [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] et d'[[Alexandre Ier de Russie (23 décembre 1777-1er décembre 1825)]] à Tilsit (juin-juillet 1807)
 
 Après la victoire de Friedland, Napoléon et Alexandre Ier décident de se rencontrer personnellement afin de négocier la paix.
 
@@ -233,9 +235,9 @@ Deux jours plus tard, la France impose les conditions de paix à la Prusse.
 
 La rencontre de Tilsit marque ainsi le début d'une période de coopération entre Napoléon et Alexandre Ier.
 
-# Déroulement du traité
+## Déroulement du traité
 
-## 1. Les négociations diplomatiques
+### 1. Les négociations diplomatiques
 
 Les négociations se déroulent à Tilsit, après l'armistice du **21 juin 1807**.
 
@@ -266,7 +268,7 @@ Les négociations aboutissent à deux traités principaux :
 - Le 7 juillet 1807 : traité franco-russe.
 - Le 9 juillet 1807 : traité franco-prussien.
 
-## **2. Le traité de paix franco-russe (7 juillet 1807)**
+### **2. Le traité de paix franco-russe (7 juillet 1807)**
 
 Le premier accord met officiellement fin à la guerre entre la France et la Russie.
 
@@ -289,7 +291,7 @@ Cette reconnaissance est importante : elle donne une légitimité diplomatique a
 
 La Russie accepte également que Napoléon joue un rôle de médiateur dans les négociations de paix entre elle et l'Empire ottoman.
 
-## 3. Le traité d'alliance secret entre la [[France]] et la [[Russie]]
+### 3. Le traité d'alliance secret entre la [[France]] et la [[Russie]]
 
 En complément du traité de paix public, les deux puissances concluent un accord d'alliance secret.
 
@@ -299,7 +301,7 @@ Les deux souverains s'engagent à faire cause commune en cas de guerre contre un
 
 L'accord prévoit également plusieurs dispositions concernant les relations internationales.
 
-#### La question du [[Royaume-Uni]]
+##### La question du [[Royaume-Uni]]
 
 Napoléon souhaite isoler économiquement le [[Royaume-Uni]].
 
@@ -307,7 +309,7 @@ Alexandre Ier accepte le principe d'une coopération contre la puissance britann
 
 La [[Russie]] doit ainsi rompre ses relations diplomatiques avec Londres et participer au système du Blocus continental.
 
-#### La question de l'[[Empire ottoman]]
+##### La question de l'[[Empire ottoman]]
 
 Les deux empereurs discutent également du devenir des possessions européennes de l'Empire ottoman.
 
@@ -317,7 +319,7 @@ Les dispositions secrètes envisagent même une intervention commune contre l'Em
 
 Cette question reste toutefois source de désaccords potentiels entre les deux empires.
 
-#### La question de la Suède
+##### La question de la Suède
 
 L'alliance prévoit également une coopération diplomatique concernant la [[Suède]], alliée du [[Royaume-Uni]].
 
@@ -327,7 +329,7 @@ En cas de refus, les deux puissances envisagent des mesures contre elle.
 
 Ces dispositions montrent que Tilsit dépasse largement le cadre d'un simple traité de paix : [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] et [[Alexandre Ier]] envisagent une réorganisation des rapports de force à l'échelle européenne.
 
-## 4. La réduction territoriale du royaume de Prusse
+### 4. La réduction territoriale du royaume de Prusse
 
 Le traité franco-prussien du **9 juillet 1807** impose à [[Frédéric-Guillaume III]] d'importantes concessions territoriales.
 
@@ -353,7 +355,7 @@ Le roi de Prusse doit notamment renoncer à toute prétention sur les territoire
 
 Cette disposition permet à Napoléon de redistribuer les territoires allemands selon ses propres intérêts.
 
-## 5. La création du [[duché de Varsovie]]
+### 5. La création du [[duché de Varsovie]]
 
 L'une des dispositions les plus importantes de Tilsit concerne la Pologne.
 
@@ -389,7 +391,7 @@ Le [[duché de Varsovie]] possède une administration propre et une constitution
 
 Pour les Polonais, cette création représente néanmoins le retour d'une entité politique polonaise après plus de dix ans de disparition de leur État.
 
-## 6. La création de la ville libre de Dantzig
+### 6. La création de la ville libre de Dantzig
 
 La ville de Dantzig, aujourd'hui Gdańsk en Pologne, constitue un autre enjeu territorial majeur.
 
@@ -407,7 +409,7 @@ Une garnison française y est installée et la cité devient un point stratégiq
 
 [[Dantzig]] constitue ainsi un élément essentiel du dispositif français en Europe orientale.
 
-## 7. La création du [[royaume de Westphalie]]
+### 7. La création du [[royaume de Westphalie]]
 
 La réorganisation de l'Allemagne constitue une autre conséquence majeure du traité.
 
@@ -435,7 +437,7 @@ Sa création permet à Napoléon de contrôler indirectement une grande partie d
 
 Elle contribue également à encercler les territoires prussiens restants.
 
-## 8. La reconnaissance de la [[Confédération du Rhin (12 juillet 1806-1813)]]
+### 8. La reconnaissance de la [[Confédération du Rhin (12 juillet 1806-1813)]]
 
 Le traité franco-russe prévoit que la Russie reconnaît officiellement la [[Confédération du Rhin (12 juillet 1806-1813)]].
 
@@ -451,7 +453,7 @@ Cette reconnaissance contribue à consolider la position française en Europe ce
 
 La [[Prusse]], de son côté, doit accepter la disparition de son ancienne influence sur plusieurs territoires allemands.
 
-## 9. Le Blocus continental et l'isolement du Royaume-Uni
+### 9. Le Blocus continental et l'isolement du Royaume-Uni
 
 Le rapprochement franco-russe permet à Napoléon d'étendre son projet de guerre économique contre le Royaume-Uni.
 
@@ -480,7 +482,7 @@ Les exportations russes sont perturbées et les relations commerciales avec plus
 
 Cette situation contribuera progressivement à détériorer les relations entre les deux empires.
 
-## 10. Les conditions imposées à la Prusse : indemnités et occupation française
+### 10. Les conditions imposées à la Prusse : indemnités et occupation française
 
 Le traité de Tilsit ne se limite pas aux pertes territoriales.
 
@@ -504,7 +506,7 @@ Cette situation empêche le royaume de retrouver rapidement son indépendance st
 
 Elle contribue également à encourager les réformes militaires, administratives et sociales qui seront entreprises en Prusse dans les années suivantes.
 
-## 11. La ratification et l'application des accords
+### 11. La ratification et l'application des accords
 
 Les deux principaux traités sont rapidement ratifiés.
 
@@ -526,9 +528,9 @@ L'Europe entre alors dans une période de relative stabilité diplomatique entre
 
 Cette stabilité reste toutefois fragile, car les deux puissances conservent des intérêts différents dans plusieurs régions du continent.
 
-# Conséquences
+## Conséquences
 
-## À court terme (1807-1809)
+### À court terme (1807-1809)
 
 - **Affaiblissement de la [[Prusse]] :** le royaume perd une grande partie de son territoire, de sa population et de ses ressources économiques.
 - **Alliance franco-russe :** [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] et [[Alexandre Ier de Russie (23 décembre 1777-1er décembre 1825)]] établissent une coopération diplomatique et militaire.
@@ -539,7 +541,7 @@ Cette stabilité reste toutefois fragile, car les deux puissances conservent des
 - **Consolidation de la [[Confédération du Rhin (12 juillet 1806-1813)|Confédération du Rhin]] :** la Russie reconnaît officiellement cette organisation politique allemande.
 - **Occupation française de la Prusse :** les troupes françaises restent présentes jusqu'à l'exécution des obligations imposées au royaume.
 
-### Les réformes prussiennes (1807-1813)
+#### Les réformes prussiennes (1807-1813)
 
 La défaite de 1806 et les conditions de Tilsit provoquent une profonde remise en question de l'organisation de la Prusse.
 
@@ -562,9 +564,9 @@ Les réformes concernent notamment :
 
 La Prusse cherche ainsi à transformer sa défaite en occasion de modernisation.
 
-## À moyen terme (1809-1812)
+### À moyen terme (1809-1812)
 
-### La guerre de la [[Cinquième Coalition]] (1809)
+#### La guerre de la [[Cinquième Coalition]] (1809)
 
 L'alliance de Tilsit ne signifie pas que les conflits européens sont terminés.
 
@@ -582,7 +584,7 @@ Le [[traité de Schönbrunn,]] signé le **14 octobre 1809**, impose de nouvelle
 
 Cette guerre révèle néanmoins les limites de l'alliance franco-russe : Alexandre Ier ne souhaite pas nécessairement soutenir toutes les ambitions militaires de Napoléon.
 
-### Le mariage de Napoléon avec Marie-Louise d'Autriche (1810)
+#### Le mariage de Napoléon avec Marie-Louise d'Autriche (1810)
 
 Les relations entre [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] et [[Alexandre Ier de Russie (23 décembre 1777-1er décembre 1825)]] se détériorent progressivement.
 
@@ -594,7 +596,7 @@ Ce mariage établit un lien dynastique entre les Bonaparte et les Habsbourg.
 
 Il marque également une évolution diplomatique : Napoléon ne cherche plus uniquement à s'appuyer sur la Russie pour organiser l'Europe, mais également à établir des relations avec l'ancienne puissance rivale autrichienne.
 
-### La dégradation des relations franco-russes (1810-1811)
+#### La dégradation des relations franco-russes (1810-1811)
 
 Plusieurs désaccords apparaissent entre Napoléon et Alexandre Ier.
 
@@ -617,9 +619,9 @@ D'autres différends apparaissent :
 
 L'alliance de Tilsit perd progressivement sa substance.
 
-## À long terme (1812-1815)
+### À long terme (1812-1815)
 
-### La campagne de Russie (1812)
+#### La campagne de Russie (1812)
 
 En 1812, les tensions entre la France et la Russie aboutissent à une nouvelle guerre.
 
@@ -642,7 +644,7 @@ La campagne de Russie constitue un tournant majeur dans les guerres napoléonien
 
 Elle met définitivement fin à l'alliance franco-russe instaurée à Tilsit.
 
-# Importance historique
+## Importance historique
 
 Le traité de Tilsit constitue l'un des moments essentiels de l'histoire napoléonienne.
 

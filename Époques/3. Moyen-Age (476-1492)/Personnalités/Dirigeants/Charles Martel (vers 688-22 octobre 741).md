@@ -1,4 +1,9 @@
-# Informations générales
+# Charles Martel (vers 688-22 octobre 741)
+
+![[assets/Steuben_-_Bataille_de_Poitiers.png|500]]
+*Charles Martel à la bataille de Poitiers, C. de Steuben, XIXe siècle*
+
+## Informations générales
 - **Nom complet :** Charles Martel
 - **Surnom :** Le Marteau
 - **Naissance :** Vers 688, à Andenne (actuelle Belgique)
@@ -11,13 +16,13 @@
 - **Mère :** Alpaïde
 - **Successeurs :** [[Carloman]] et [[Pépin III le Bref (vers 714-24 septembre 768)]], ses fils
 
-# 1. La prise du pouvoir (714–718)
+## 1. La prise du pouvoir (714–718)
 
 À la mort de son père, [[Pépin II de Herstal (635.640-16 décembre 714)]], en **714**, Charles Martel doit faire face à une importante crise de succession. Son statut de fils illégitime et les rivalités entre les différentes factions aristocratiques fragilisent sa position. Il est notamment emprisonné par ses adversaires, mais parvient à s'évader et rassemble progressivement des partisans.
 
 Après plusieurs affrontements contre les forces neustriennes, il finit par s'imposer. En **718**, il devient le principal détenteur de la fonction de maire du palais, une charge qui lui permet de diriger concrètement les royaumes francs. Les rois mérovingiens, toujours présents, ne disposent alors que d'une autorité largement symbolique.
 
-# 2. La consolidation du royaume franc (718–732)
+## 2. La consolidation du royaume franc (718–732)
 
 Une fois son pouvoir établi, Charles Martel entreprend de réunifier les territoires francs, divisés par les rivalités entre les différentes principautés et aristocraties régionales.
 
@@ -25,7 +30,7 @@ Il mène plusieurs campagnes militaires contre les peuples voisins et les pouvoi
 
 En **732**, il affronte une armée omeyyade dirigée par [[Abd al-Rahman al-Ghafiqi (-octobre 732)]], gouverneur d'[[Al-Andalus]], lors de la [[Bataille de Poitiers (octobre 732)]] (également appelée bataille de Tours). La victoire franque renforce considérablement son prestige militaire. Cet affrontement devient par la suite un événement majeur de la mémoire historique européenne, même si les conséquences stratégiques de la bataille ont parfois été exagérées.
 
-# 3. Les relations avec [[Eudes d'Aquitaine (vers 660-vers 735)]]
+## 3. Les relations avec [[Eudes d'Aquitaine (vers 660-vers 735)]]
 
 Charles Martel entretient des relations conflictuelles avec **[[Eudes d'Aquitaine (vers 660-vers 735)]]**, duc d'[[Aquitaine]] et de [[Vasconie]]. Ce dernier gouverne un vaste territoire du sud-ouest de la Gaule qui conserve une importante autonomie vis-à-vis du royaume franc.
 
@@ -41,7 +46,7 @@ Les deux anciens adversaires unissent leurs forces contre les Omeyyades. En **73
 
 Cette rivalité marque une étape importante dans l'intégration progressive de l'[[Aquitaine]] à l'espace politique franc.
 
-# 4. L'extension de son influence (732–737)
+## 4. L'extension de son influence (732–737)
 
 Charles Martel poursuit ses campagnes militaires après Poitiers. Il intervient notamment en Provence et dans la vallée du Rhône afin de soumettre les autorités locales qui lui résistent.
 
@@ -51,7 +56,7 @@ Il développe également ses relations avec l'Église. Il soutient notamment les
 
 Toutefois, sa politique religieuse est controversée. Pour financer ses campagnes et récompenser ses guerriers, Charles Martel attribue à certains de ses fidèles des terres appartenant à des établissements ecclésiastiques. Cette pratique lui permet de consolider son armée, mais lui vaut également l'hostilité d'une partie du clergé.
 
-# 5. Un pouvoir royal sans roi (737–741)
+## 5. Un pouvoir royal sans roi (737–741)
 
 En **737**, le roi mérovingien [[Thierry IV]] meurt. Charles Martel décide de ne pas lui désigner de successeur. Il gouverne dès lors les royaumes francs sans même maintenir un souverain mérovingien sur le trône.
 

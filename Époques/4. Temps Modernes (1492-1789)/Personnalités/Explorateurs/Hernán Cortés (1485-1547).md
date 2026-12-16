@@ -1,4 +1,6 @@
-# **Informations générales**
+# Hernán Cortés (1485-1547)
+
+## **Informations générales**
 
 - **Nom complet :** Hernán Cortés de Monroy y Pizarro Altamirano
 - **Nom usuel :** Hernán Cortés
@@ -22,9 +24,9 @@ Son expédition, initialement organisée sans autorisation définitive du gouver
 
 Son parcours est marqué par des alliances avec plusieurs peuples autochtones opposés à la domination aztèque, mais également par des massacres, des destructions et l'établissement d'un système colonial fondé sur la domination espagnole.
 
-## Biographie
+### Biographie
 
-## 1. Jeunesse et formation en Espagne (1485-1504)
+### 1. Jeunesse et formation en Espagne (1485-1504)
 
 Hernán Cortés naît en **1485** à Medellín, en Estrémadure, dans le [[royaume de Castille]]. Il appartient à une famille de petite noblesse, les _hidalgos_, qui possède un statut social honorable mais des ressources financières relativement modestes.
 
@@ -36,7 +38,7 @@ Il ne termine cependant pas ses études universitaires. Attiré par les perspect
 
 À cette époque, l'[[Espagne]] poursuit son expansion maritime après les voyages de [[Christophe Colomb (1451-20 mai 1506)]]. Les découvertes de nouveaux territoires alimentent les ambitions de nombreux jeunes nobles, qui espèrent obtenir des terres, des richesses et des titres.
 
-## 2. Départ pour les Amériques et installation à Cuba (1504-1518)
+### 2. Départ pour les Amériques et installation à Cuba (1504-1518)
 
 En **1504**, Hernán Cortés quitte l'Espagne et rejoint l'île d'[[Hispaniola]], dans les Caraïbes. Il participe progressivement à la colonisation espagnole de l'île et obtient des responsabilités administratives.
 
@@ -52,7 +54,7 @@ Hernán Cortés s'enrichit progressivement et acquiert une certaine influence da
 
 Ces informations attirent particulièrement l'attention des autorités espagnoles.
 
-## 3. Préparation de l'expédition et départ vers le Mexique (1518-1519)
+### 3. Préparation de l'expédition et départ vers le Mexique (1518-1519)
 
 En **1518**, [[Diego Velázquez de Cuéllar]] confie à Hernán Cortés la préparation d'une expédition destinée à explorer les territoires situés à l'ouest de [[Cuba]].
 
@@ -76,7 +78,7 @@ Cette fondation possède une importance politique majeure : Cortés fait reconna
 
 Il envoie ensuite plusieurs représentants en Espagne afin de présenter ses actions et de solliciter le soutien royal.
 
-## 4. Alliances autochtones et marche vers Tenochtitlan (1519)
+### 4. Alliances autochtones et marche vers Tenochtitlan (1519)
 
 Hernán Cortés comprend rapidement qu'il ne pourra pas conquérir les territoires intérieurs avec ses seules forces espagnoles.
 
@@ -100,7 +102,7 @@ La capitale aztèque, [[Tenochtitlan]], impressionne considérablement les Espag
 
 Les deux dirigeants entretiennent initialement des relations diplomatiques, mais Cortés cherche rapidement à exercer une influence directe sur le pouvoir impérial.
 
-## 5. Capture de [[Moctezuma II]] et soulèvement de Tenochtitlan (1520)
+### 5. Capture de [[Moctezuma II]] et soulèvement de Tenochtitlan (1520)
 
 En **novembre 1519**, Hernán Cortés fait placer [[Moctezuma II]] sous surveillance espagnole dans son propre palais.
 
@@ -128,7 +130,7 @@ Le **7 juillet 1520**, il remporte la [[Bataille d'Otumba (1520)]], qui lui perm
 
 La conquête de l'Empire aztèque semble alors compromise, mais Cortés décide de préparer une nouvelle offensive.
 
-## 6. Reconquête de Tenochtitlan et chute de l'Empire aztèque (1520-1521)
+### 6. Reconquête de Tenochtitlan et chute de l'Empire aztèque (1520-1521)
 
 Après avoir trouvé refuge à [[Tlaxcala]], Hernán Cortés entreprend de reconstituer son armée et de préparer une nouvelle attaque contre [[Tenochtitlan]].
 
@@ -154,7 +156,7 @@ La capitale est profondément détruite pendant les combats. Hernán Cortés dé
 
 La conquête ne signifie toutefois pas la soumission immédiate de l'ensemble du territoire mexicain. Plusieurs régions continuent de résister et doivent faire l'objet de nouvelles expéditions militaires.
 
-## 7. Gouverneur de la Nouvelle-Espagne et consolidation du pouvoir (1521-1524)
+### 7. Gouverneur de la Nouvelle-Espagne et consolidation du pouvoir (1521-1524)
 
 Après la chute de [[Tenochtitlan]], Hernán Cortés doit transformer ses conquêtes militaires en une véritable administration coloniale.
 
@@ -172,7 +174,7 @@ Cependant, son pouvoir suscite des oppositions. Plusieurs responsables espagnols
 
 En **1524**, Hernán Cortés décide de conduire personnellement une expédition vers le Honduras, afin de reprendre le contrôle de territoires où l'un de ses anciens lieutenants, [[Cristóbal de Olid]], s'est rebellé contre son autorité.
 
-## 8. L'expédition au [[Honduras]] et la mort de [[Cuauhtémoc]] (1524-1526)
+### 8. L'expédition au [[Honduras]] et la mort de [[Cuauhtémoc]] (1524-1526)
 
 En **octobre 1524**, Hernán Cortés quitte Mexico pour entreprendre une longue expédition vers les territoires de l'actuel [[Honduras]], alors appelés Hibueras.
 
@@ -192,7 +194,7 @@ Pendant ce temps, la situation politique de la [[Nouvelle-Espagne]] se dégrade 
 
 Il doit désormais défendre ses intérêts devant les autorités royales.
 
-## 9. Retour en Espagne et titre de marquis (1528-1530)
+### 9. Retour en Espagne et titre de marquis (1528-1530)
 
 En **1528**, Hernán Cortés décide de retourner en Espagne afin de rencontrer directement le roi [[Charles Ier d'Espagne]] et de défendre ses conquêtes.
 
@@ -214,7 +216,7 @@ Il y retrouve une situation politique profondément transformée. La Couronne es
 
 Cortés conserve néanmoins ses immenses propriétés et son titre de marquis.
 
-## 10. Les explorations du Pacifique et de la Californie (1530-1540)
+### 10. Les explorations du Pacifique et de la Californie (1530-1540)
 
 Après son retour en Nouvelle-Espagne, Hernán Cortés se consacre davantage à ses propriétés, à ses activités économiques et à de nouvelles entreprises d'exploration.
 
@@ -232,7 +234,7 @@ Malgré ces entreprises, Hernán Cortés ne parvient pas à retrouver l'influenc
 
 Il reste toutefois un personnage extrêmement riche et influent dans les possessions espagnoles d'Amérique.
 
-## 11. Retour définitif en Espagne et dernières années (1540-1547)
+### 11. Retour définitif en Espagne et dernières années (1540-1547)
 
 En **1540**, Hernán Cortés retourne en Espagne. Il souhaite notamment défendre ses intérêts auprès de la Couronne et obtenir une meilleure reconnaissance de ses services.
 
@@ -252,7 +254,7 @@ Il laisse derrière lui une immense fortune, un titre de noblesse et une famille
 
 Son corps sera transféré à plusieurs reprises au cours des siècles avant d'être finalement inhumé dans l'église de l'Hôpital de Jésus-Nazareno, à [[Mexico]].
 
-## 12. Héritage historique et conséquences de la conquête
+### 12. Héritage historique et conséquences de la conquête
 
 La conquête menée par Hernán Cortés constitue un tournant majeur dans l'histoire de l'Amérique et de l'Europe.
 

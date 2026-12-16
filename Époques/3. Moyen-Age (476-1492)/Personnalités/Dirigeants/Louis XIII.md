@@ -1,4 +1,6 @@
-# Informations générales
+# Louis XIII
+
+## Informations générales
 
 - Nom complet : Louis XIII de Bourbon
 - Surnom : Louis le Juste
@@ -10,7 +12,7 @@
 - Mère : [[Marie de Médicis]]
 - Successeur : [[Louis XIV]]
 
-## Biographie
+### Biographie
 
 Louis XIII devient roi de France en 1610, à seulement 8 ans, après l'assassinat de son père [[Henri IV]]. Durant son enfance, sa mère [[Marie de Médicis]] assure la régence du royaume.
 
@@ -20,7 +22,7 @@ Son règne est marqué par la participation de la France à la guerre de Trente 
 
 Il meurt en 1643, laissant le trône à son fils [[Louis XIV]], âgé de seulement 4 ans.
 
-## Ses principales réalisations
+### Ses principales réalisations
 
 - Renforcement de la monarchie : Il augmente l'autorité du roi et limite le pouvoir des grands nobles.
 - Richelieu comme principal conseiller : Il s'appuie sur le cardinal [[Armand Jean du Plessis de Richelieu]] pour gouverner et renforcer l'État.

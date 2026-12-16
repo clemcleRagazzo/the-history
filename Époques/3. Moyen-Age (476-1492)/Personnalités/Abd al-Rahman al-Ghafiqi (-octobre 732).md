@@ -1,4 +1,6 @@
-# Informations générales
+# Abd al-Rahman al-Ghafiqi (-octobre 732)
+
+## Informations générales
 - **Nom complet :** Abd al-Rahman ibn Abd Allah al-Ghafiqi
 - **Nom arabe :** عبد الرحمن الغافقي
 - **Naissance :** Date et lieu inconnus
@@ -11,7 +13,7 @@
 - **Prédécesseur :** [[Al-Haytham ibn Ubayd al-Kilabi]], lors de son second gouvernement
 - **Successeur :** [[Abd al-Malik ibn Qatan al-Fihri]]
 
-# 1. Les débuts et le premier gouvernement (721)
+## 1. Les débuts et le premier gouvernement (721)
 
 Abd al-Rahman al-Ghafiqi est un dirigeant et chef militaire musulman dont les origines précises et la jeunesse sont peu documentées. Il appartient au monde politique et militaire du [[Califat omeyyade]], qui étend alors son influence sur une grande partie du Moyen-Orient et de l'Afrique du Nord.
 
@@ -21,7 +23,7 @@ En **721**, Abd al-Rahman prend la direction d'[[Al-Andalus]] après la mort du 
 
 Il conserve néanmoins une place importante dans l'administration et l'organisation militaire de la province.
 
-# 2. Son retour au pouvoir (730–732)
+## 2. Son retour au pouvoir (730–732)
 
 En **730**, Abd al-Rahman al-Ghafiqi est de nouveau nommé gouverneur d'[[Al-Andalus]]. Cette nomination intervient dans un contexte de rivalités politiques et de tensions entre les différentes populations composant les armées musulmanes, notamment les Arabes et les Berbères.
 
@@ -29,7 +31,7 @@ Il cherche à rétablir l'autorité du gouvernement omeyyade et à renforcer la 
 
 Son objectif est notamment de poursuivre l'expansion militaire musulmane en [[Gaule]], où les armées omeyyades ont déjà établi plusieurs positions dans la région de [[Septimanie]], autour de [[Narbonne]].
 
-# 3. La campagne contre [[Eudes d'Aquitaine (vers 660-vers 735)]] (732)
+## 3. La campagne contre [[Eudes d'Aquitaine (vers 660-vers 735)]] (732)
 
 En **732**, Abd al-Rahman al-Ghafiqi organise une importante expédition militaire en direction de l'Aquitaine, territoire gouverné par le duc [[Eudes d'Aquitaine (vers 660-vers 735)]].
 
@@ -41,7 +43,7 @@ Face à cette situation, [[Eudes d'Aquitaine (vers 660-vers 735)]] se retrouve d
 
 Cette demande conduit à un rapprochement entre les deux dirigeants, qui unissent leurs forces face à l'armée omeyyade.
 
-# 4. La [[Bataille de Poitiers (octobre 732)]] (732)
+## 4. La [[Bataille de Poitiers (octobre 732)]] (732)
 
 Après sa victoire en [[Aquitaine]], Abd al-Rahman al-Ghafiqi poursuit son avancée vers le nord. Ses troupes progressent notamment en direction de [[Poitiers]] et de [[Tours]], où se trouve la basilique Saint-Martin, un important centre religieux et un lieu particulièrement riche.
 
@@ -57,7 +59,7 @@ Cette défaite marque un coup d'arrêt à cette grande expédition militaire en 
 
 La bataille est restée célèbre sous plusieurs appellations : [[Bataille de Poitiers (octobre 732)]], [[Bataille de Poitiers (octobre 732)|Bataille de Tours]] ou encore [[Bataille de Poitiers (octobre 732)|Bataille du Pavé des Martyrs]] dans certaines traditions musulmanes.
 
-# 5. Héritage et conséquences
+## 5. Héritage et conséquences
 
 La mort d'Abd al-Rahman al-Ghafiqi entraîne la fin de son gouvernement et ouvre une nouvelle période d'instabilité politique en [[Al-Andalus]].
 

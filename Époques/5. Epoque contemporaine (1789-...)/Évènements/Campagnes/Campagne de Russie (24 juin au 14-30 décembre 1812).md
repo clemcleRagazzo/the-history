@@ -1,4 +1,9 @@
-# Informations générales
+# Campagne de Russie (24 juin au 14-30 décembre 1812)
+
+![[assets/Napoleons_retreat_from_moscow.jpg|600]]
+*La retraite de Russie, A. Northen, XIXe siècle*
+
+## Informations générales
 
 - **Nom :** Campagne de Russie
 - **Autre appellation :** Campagne de 1812 / Invasion française de la Russie
@@ -23,7 +28,7 @@
     - Formation de la Sixième Coalition en 1813.
     - Début du déclin militaire de l'Empire napoléonien en Europe.
 
-## Le blocus continental et les tensions avec la Russie
+### Le blocus continental et les tensions avec la Russie
 
 Depuis plusieurs années, Napoléon Ier cherche à affaiblir économiquement le Royaume-Uni, son principal adversaire.
 
@@ -53,7 +58,7 @@ L'[[alliance de Tilsit]] est désormais pratiquement rompue.
 
 La guerre devient inévitable.
 
-## La préparation de la Grande Armée et le rassemblement des forces (1811-juin 1812)
+### La préparation de la Grande Armée et le rassemblement des forces (1811-juin 1812)
 
 [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] prépare une campagne d'une ampleur exceptionnelle.
 
@@ -81,7 +86,7 @@ Il imagine une campagne relativement courte, au cours de laquelle la Russie sera
 
 Mais la distance, le climat et les difficultés de ravitaillement vont rapidement bouleverser ses plans.
 
-## Le franchissement du Niémen et l'invasion de la Russie (juin-juillet 1812)
+### Le franchissement du Niémen et l'invasion de la Russie (juin-juillet 1812)
 
 Le **24 juin 1812**, la Grande Armée franchit le fleuve Niémen et pénètre sur le territoire de l'Empire russe.
 
@@ -105,7 +110,7 @@ La Grande Armée perd progressivement une partie importante de ses effectifs, sa
 
 [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] comprend qu'il ne pourra probablement pas obtenir la victoire aussi rapidement qu'il l'avait prévu.
 
-## La [[campagne de Biélorussie]] et les premières difficultés (juillet-août 1812)
+### La [[campagne de Biélorussie]] et les premières difficultés (juillet-août 1812)
 
 Au début de juillet, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] poursuit son avancée vers l'est.
 
@@ -133,7 +138,7 @@ Cette politique de terre brûlée, combinée aux distances et aux difficultés l
 
 Il décide de continuer vers [[Smolensk]], où les armées russes viennent de se regrouper.
 
-## La [[Bataille de Smolensk (16-18 août 1812)]]
+### La [[Bataille de Smolensk (16-18 août 1812)]]
 
 Au début du mois d'août, les armées russes de [[Mikhaïl Barclay de Tolly]] et de [[Piotr Ivanovitch Bagration]] parviennent finalement à se rejoindre dans la région de Smolensk.
 
@@ -159,7 +164,7 @@ La Grande Armée a remporté une victoire territoriale, mais elle n'a pas attein
 
 Napoléon doit maintenant poursuivre son adversaire toujours plus profondément en Russie.
 
-## La nomination de [[Mikhaïl Koutouzov]] et la marche vers Moscou (août-septembre 1812)
+### La nomination de [[Mikhaïl Koutouzov]] et la marche vers Moscou (août-septembre 1812)
 
 Les retraites successives des armées russes provoquent une forte insatisfaction au sein de la population et de l'armée.
 
@@ -179,7 +184,7 @@ Les soldats sont épuisés, les effectifs ont diminué et les difficultés de ra
 
 L'empereur sait qu'une nouvelle bataille pourrait déterminer le sort de toute la campagne.
 
-## La [[Bataille de la Moskova (7 septembre 1812)]]
+### La [[Bataille de la Moskova (7 septembre 1812)]]
 
 Le **7 septembre 1812**, les armées françaises et russes s'affrontent lors de la bataille de Borodino, également appelée [[Bataille de la Moskova (7 septembre 1812)]].
 
@@ -209,7 +214,7 @@ L'armée russe conserve suffisamment de forces pour poursuivre la guerre.
 
 [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] peut désormais avancer vers Moscou.
 
-## La prise de Moscou et l'incendie de la ville (septembre-octobre 1812)
+### La prise de Moscou et l'incendie de la ville (septembre-octobre 1812)
 
 Le **14 septembre 1812**, les troupes françaises entrent dans Moscou.
 
@@ -241,7 +246,7 @@ Mais aucune négociation sérieuse n'aboutit.
 
 L'empereur français doit finalement se résoudre à quitter Moscou.
 
-## La retraite de Russie (octobre-novembre 1812)
+### La retraite de Russie (octobre-novembre 1812)
 
 Le **19 octobre 1812**, [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] ordonne le départ de ses troupes de Moscou.
 
@@ -279,7 +284,7 @@ Quelques jours plus tard, du **14 au 18 novembre**, les combats de Krasnoïe inf
 
 Napoléon réussit à préserver une partie de ses forces, mais son armée n'est désormais plus que l'ombre de celle qui avait franchi le Niémen quelques mois auparavant.
 
-## Le passage de la Bérézina (26-29 novembre 1812)
+### Le passage de la Bérézina (26-29 novembre 1812)
 
 À la fin du mois de novembre, les restes de la Grande Armée atteignent la rivière Bérézina, en [[Biélorussie]].
 
@@ -307,7 +312,7 @@ Le passage de la Bérézina est souvent considéré comme l'un des épisodes les
 
 Il constitue également un succès militaire relatif pour [[Napoléon Bonaparte (15 août 1769-5 mai 1821)|Napoléon Ier]] : malgré les pertes considérables, une partie de son armée échappe à la destruction immédiate.
 
-## L'effondrement de la Grande Armée et la fin de la campagne (décembre 1812)
+### L'effondrement de la Grande Armée et la fin de la campagne (décembre 1812)
 
 Après le passage de la Bérézina, les survivants poursuivent leur retraite vers l'ouest.
 
@@ -337,7 +342,7 @@ Les pertes sont dues aux combats, mais également aux maladies, aux désertions,
 
 Napoléon vient de subir le plus grand revers militaire de son règne.
 
-## Les conséquences de la campagne de Russie
+### Les conséquences de la campagne de Russie
 
 La catastrophe de 1812 bouleverse profondément l'équilibre politique et militaire européen.
 

@@ -1,4 +1,6 @@
-# Informations générales
+# Siège de Narbonne (752-759)
+
+## Informations générales
 
 - **Date :** 752-759
 - **Lieu :** Narbonne, en Septimanie (actuelle France)
@@ -8,9 +10,9 @@
 - **Issue :** Échec initial des opérations franques à prendre directement la ville ; siège prolongé jusqu'à sa chute en 759
 - **Conséquence immédiate :** Affaiblissement progressif de la présence musulmane en Septimanie et isolement de Narbonne
 
-# Contexte historique
+## Contexte historique
 
-## La présence musulmane en [[Septimanie]]
+### La présence musulmane en [[Septimanie]]
 
 En **719**, les forces musulmanes dirigées par Al-Samh ibn Malik al-Khawlani s'emparent de Narbonne. La ville devient alors un important centre militaire et administratif de leur présence dans le sud de la Gaule.
 
@@ -18,7 +20,7 @@ Sa position géographique en fait un point d'appui stratégique pour les opérat
 
 La Septimanie demeure ainsi sous domination musulmane pendant plusieurs décennies, malgré les campagnes militaires entreprises par les souverains francs.
 
-## Les premières tentatives de [[Charles Martel (vers 688-22 octobre 741)]]
+### Les premières tentatives de [[Charles Martel (vers 688-22 octobre 741)]]
 
 En **737**, [[Charles Martel (vers 688-22 octobre 741)]] mène une importante campagne militaire dans le sud de la Gaule. Il reprend notamment Avignon et affronte une armée musulmane venue porter secours à Narbonne, près de la rivière Berre.
 
@@ -26,7 +28,7 @@ Malgré cette victoire, il ne parvient pas à prendre la ville. Narbonne conserv
 
 À la mort de [[Charles Martel (vers 688-22 octobre 741)]], en **741**, la situation demeure donc inchangée sur ce point.
 
-## L'arrivée au pouvoir de [[Pépin III le Bref (vers 714-24 septembre 768)]]
+### L'arrivée au pouvoir de [[Pépin III le Bref (vers 714-24 septembre 768)]]
 
 En **751**, [[Pépin III le Bref (vers 714-24 septembre 768)]] devient roi des Francs après avoir écarté le dernier souverain mérovingien, [[Childéric III]].
 
@@ -36,9 +38,9 @@ La reconquête de la [[Septimanie]] représente un objectif stratégique importa
 
 En **752**, [[Pépin III le Bref (vers 714-24 septembre 768)]] entreprend une nouvelle campagne militaire afin de reprendre la région.
 
-# Déroulement du siège
+## Déroulement du siège
 
-## **La conquête des villes de Septimanie**
+### **La conquête des villes de Septimanie**
 
 [[Pépin III le Bref (vers 714-24 septembre 768)]] bénéficie du soutien d'une partie de l'aristocratie wisigothique locale, notamment d'Ansemund.
 
@@ -48,7 +50,7 @@ Ces ralliements permettent aux Francs de contrôler progressivement une grande p
 
 Narbonne demeure toutefois un obstacle majeur. Sa garnison musulmane refuse de se soumettre et la ville résiste à l'avancée franque.
 
-## L'encerclement de Narbonne
+### L'encerclement de Narbonne
 
 À partir de 752, [[Pépin III le Bref (vers 714-24 septembre 768)]] entreprend le siège de la ville.
 
@@ -58,7 +60,7 @@ La résistance de la garnison rend cependant la conquête difficile. La ville di
 
 Le siège se prolonge pendant plusieurs années, sans que les Francs parviennent à obtenir une capitulation immédiate.
 
-## L'évolution de la situation politique
+### L'évolution de la situation politique
 
 Pendant le siège, le monde musulman connaît d'importants bouleversements politiques.
 
@@ -68,7 +70,7 @@ Ces changements contribuent à transformer les rapports politiques entre les ter
 
 [[Pépin III le Bref (vers 714-24 septembre 768)]] poursuit néanmoins ses opérations autour de Narbonne. La ville reste le dernier grand obstacle à la domination franque sur la Septimanie.
 
-# Conséquences
+## Conséquences
 
 **L'isolement de Narbonne :** La conquête progressive des autres villes de Septimanie prive Narbonne d'une partie de ses soutiens territoriaux. La ville se retrouve de plus en plus isolée.
 
@@ -78,7 +80,7 @@ Ces changements contribuent à transformer les rapports politiques entre les ter
 
 **La préparation de la reconquête :** Malgré plusieurs années de résistance, la situation de Narbonne devient progressivement difficile à maintenir. Les négociations avec les habitants ouvrent finalement la voie à sa prise en 759.
 
-# Une conquête progressive
+## Une conquête progressive
 
 Le siège de Narbonne illustre les difficultés rencontrées par les souverains francs pour reprendre les territoires méridionaux de l'ancienne Gaule wisigothique.
 
