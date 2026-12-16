@@ -2,8 +2,9 @@
 aliases:
   - Flèches de Semionovskoïe
 ---
+# Flèches de Bagration
 
-# Informations générales
+## Informations générales
 
 -   **Nom :** Flèches de Bagration, également appelées Flèches de Semionovskoïe.
 -   **Date de construction :** quelques jours avant la [[Bataille de la Moskova (7 septembre 1812)|Bataille de la Moskova]], au début de septembre 1812.
@@ -15,7 +16,7 @@ aliases:
       renforcer une position exposée.
 -   **Rôle :** protéger l'aile gauche russe et soutenir sa défense par des tirs d'infanterie et d'artillerie.
 
-## Description
+### Description
 
 Les flèches de Bagration étaient un ensemble de trois ouvrages de défense en terre construits sur une hauteur proche du village de Semionovskoïe. Ils ne formaient pas une forteresse permanente : il s'agissait de fortifications de campagne, édifiées rapidement avant l'arrivée des Français.
 
@@ -25,7 +26,7 @@ Les trois ouvrages étaient disposés en échelon, c'est-à-dire décalés les u
 
 **Précision sur leur forme :** l'appellation collective « flèches » est couramment utilisée, mais les descriptions techniques distinguent les ouvrages. Deux des fortifications avancées étaient plutôt des lunettes --- des ouvrages ouverts à l'arrière, avec plusieurs côtés --- tandis que le troisième, placé en retrait, correspondait plus strictement à une flèche en V. Les plans et les descriptions ne sont pas tous identiques dans leurs détails.
 
-## Construction et aménagement
+### Construction et aménagement
 
 Les ouvrages furent construits dans l'urgence, principalement avec de la terre prélevée sur place. Des fossés et des parapets formaient une protection contre les tirs ennemis. Des ouvertures permettaient de faire tirer les canons depuis les positions fortifiées.
 
@@ -33,7 +34,7 @@ Les travaux furent réalisés en quelques jours, avec des moyens limités. Les f
 
 Les flèches pouvaient accueillir des pièces d'artillerie et protéger des unités d'infanterie. Leur disposition devait permettre aux ouvrages de se soutenir mutuellement par des tirs croisés, plutôt que de défendre chacun un secteur isolé.
 
-## Rôle pendant la bataille de la Moskova (7 septembre 1812)
+### Rôle pendant la bataille de la Moskova (7 septembre 1812)
 
 Les flèches se trouvaient sur l'aile gauche russe, dans le secteur confié au général Piotr Bagration. Cette partie de la ligne était considérée comme vulnérable ; les ouvrages avaient précisément pour fonction de la renforcer.
 
@@ -45,7 +46,7 @@ Les Français finirent par s'emparer des ouvrages, mais au prix de lourdes perte
 
 La prise des flèches ne provoqua pas à elle seule l'effondrement de l'armée russe. Les forces de Koutouzov poursuivirent le combat sur d'autres positions avant de se retirer du champ de bataille.
 
-## Importance historique
+### Importance historique
 
 Les flèches de Bagration sont l'un des principaux points de mémoire de la [[Bataille de la Moskova (7 septembre 1812)]]. Elles illustrent l'emploi de fortifications de campagne pour compenser la faiblesse d'un secteur défensif et concentrer les tirs sur les approches ennemies.
 
@@ -53,7 +54,7 @@ Elles ne doivent pas être confondues avec la grande redoute de Raïevski, autre
 
 Les deux positions avaient des emplacements, des dimensions et des fonctions tactiques distincts.
 
-## Vocabulaire
+### Vocabulaire
 
 -   **Fortification de campagne :** ouvrage défensif construit
       rapidement pour une opération militaire, souvent avec de la terre,  du bois et des fossés.
